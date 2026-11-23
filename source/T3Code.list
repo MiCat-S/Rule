@@ -1,0 +1,18 @@
+# NAME: T3 Code
+# DESC: T3 Code 遥测、T3 Connect 中转与账号相关域名（不含 app.t3.codes、nightly.app.t3.codes、t3.codes）
+# UPDATED: 2026-11-23
+# FORMAT: Surge Rule Set / 规则集格式，不包含策略组
+# Use as: RULE-SET,https://raw.githubusercontent.com/MiCat-S/Rule/main/rules/surge/T3Code.list,REJECT
+
+# T3 Code 使用统计上报，T3 的服务器收到后再转给 PostHog
+DOMAIN,ingest.t3.codes
+# T3 Connect 中转服务器：负责远程连接和手机推送，Publish agent activity 的数据也发到这里
+DOMAIN,relay.t3.codes
+# T3 账号登录（由 Clerk 提供）
+DOMAIN,clerk.t3.codes
+# T3 Chat 网站（关联账号、订阅页面）
+DOMAIN,t3.chat
+# 远程连接诊断数据，发到第三方服务 Axiom
+DOMAIN,us-east-1.aws.edge.axiom.co
+# 登录服务 Clerk 自带的统计
+DOMAIN,clerk-telemetry.com

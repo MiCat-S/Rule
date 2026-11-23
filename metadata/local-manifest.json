@@ -41,6 +41,10 @@
       "rules": 46
     },
     {
+      "source": "T3Code.list",
+      "rules": 6
+    },
+    {
       "source": "UKBank.Conf",
       "rules": 60
     },

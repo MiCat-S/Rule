@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ingest.t3.codes",
+        "relay.t3.codes",
+        "clerk.t3.codes",
+        "t3.chat",
+        "us-east-1.aws.edge.axiom.co",
+        "clerk-telemetry.com"
+      ]
+    }
+  ]
+}
