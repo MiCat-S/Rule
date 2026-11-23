@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -23,6 +23,7 @@
         "aboutbeautifulgallopinghorsesinthegreenpasture.online",
         "academic-p2p.appspot.com",
         "aegir.sexy",
+        "all4nothin.net",
         "alltorrents.net",
         "amigacity.xyz",
         "anidex.moe",
@@ -81,6 +82,7 @@
         "deviloid.net",
         "ed2k.vip",
         "ehtracker.org",
+        "elitezones.ro",
         "epider.me",
         "evan.im",
         "exodus.desync.com",
@@ -89,6 +91,7 @@
         "fh2.cmp-gaming.com",
         "finbytes.org",
         "free.publictracker.xyz",
+        "freerainbowtables.com",
         "funfile.org",
         "git.vulnix.sh",
         "h4.trakx.nibba.trade",
@@ -114,6 +117,8 @@
         "moonburrow.club",
         "movies.zsw.ca",
         "music-torrent.net",
+        "mvgforumtracker.mvgroup.org",
+        "mvgroup.org",
         "new-line.net",
         "nyaa.tracker.wf",
         "odd-hd.fr",
@@ -347,6 +352,7 @@
         "tracker.tiny-vps.com",
         "tracker.tntvillage.scambioetico.org",
         "tracker.token.ro",
+        "tracker.torrent.eu.org",
         "tracker.torrentbytes.net",
         "tracker.torrentleech.org",
         "tracker.torrentsnows.com",

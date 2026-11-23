@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -28,6 +28,7 @@
         "marketing-info.wildberries.ru",
         "marketplace-sentry.wb.ru",
         "new-adv.ozon.ru",
+        "pchomeonline.com.tw",
         "prodvizhenie-adv.ozon.ru",
         "questions-adv.ozon.ru",
         "sentry.ozon.ru",
@@ -575,6 +576,7 @@
         "ewisdom.us.kg",
         "expertmaker.com",
         "fairmarket.com",
+        "fanza.jp",
         "farfetch-apps.com",
         "farfetch-contents.com",
         "farfetch.cn",
@@ -1109,6 +1111,7 @@
         "rwbautomation.ru",
         "rwbautomation.tech",
         "rwbgeo.ru",
+        "s-bid.rmp.rakuten.com",
         "sale-nikeshoes.com",
         "sfunpay.com",
         "shop.app",

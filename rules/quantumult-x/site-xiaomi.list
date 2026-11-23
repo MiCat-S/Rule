@@ -1,4 +1,5 @@
 host-suffix,a.market.xiaomi.com,proxy
+host-suffix,account.xiaomi.com,proxy
 host-suffix,ad.intl.xiaomi.com,proxy
 host-suffix,ad.mi.com,proxy
 host-suffix,ad.xiaomi.com,proxy
@@ -8,6 +9,7 @@ host-suffix,adv.sec.intl.miui.com,proxy
 host-suffix,adv.sec.miui.com,proxy
 host-suffix,airstarfinance.net,proxy
 host-suffix,c.mi.com,proxy
+host-suffix,cn-ha.mqtt.io.mi.com,proxy
 host-suffix,data.mistat.india.xiaomi.com,proxy
 host-suffix,data.mistat.intl.xiaomi.com,proxy
 host-suffix,data.mistat.rus.xiaomi.com,proxy
@@ -15,6 +17,7 @@ host-suffix,data.mistat.xiaomi.com,proxy
 host-suffix,duokan.com,proxy
 host-suffix,duokanbox.com,proxy
 host-suffix,global.market.xiaomi.com,proxy
+host-suffix,ha.api.io.mi.com,proxy
 host-suffix,logupdate.avlyun.sec.miui.com,proxy
 host-suffix,mgslb.com,proxy
 host-suffix,mi-dun.com,proxy

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -52,7 +52,9 @@
         "gogettaxi.org",
         "goup.ai",
         "hayya.ae",
+        "kinopoisk-ru.clstorage.net",
         "kinopoisk.ru",
+        "kp.yandex.net",
         "market.ru",
         "mc.yandex.ru",
         "meteum.ai",

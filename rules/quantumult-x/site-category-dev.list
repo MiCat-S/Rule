@@ -16,8 +16,10 @@ host,cdn1.apple-mapkit.com,proxy
 host,cdn2.apple-mapkit.com,proxy
 host,cdn3.apple-mapkit.com,proxy
 host,cdn4.apple-mapkit.com,proxy
+host,copilot-proxy.githubusercontent.com,proxy
 host,copilot-telemetry-service.githubusercontent.com,proxy
 host,copilot-telemetry.githubusercontent.com,proxy
+host,copilot-workspace.githubnext.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,crashlyticsreports-pa.googleapis.com,proxy
 host,d29vzk4ow07wi7.cloudfront.net,proxy
@@ -52,6 +54,8 @@ host,github-production-repository-image-32fea6.s3.amazonaws.com,proxy
 host,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,proxy
 host,github-production-user-asset-6210df.s3.amazonaws.com,proxy
 host,gitlab-assets.oss-cn-hongkong.aliyuncs.com,proxy
+host,homebrew.bintray.com,proxy
+host,nix-community.github.io,proxy
 host,notary-submissions-prod.s3-accelerate.amazonaws.com,proxy
 host,notary-submissions-prod.s3.us-west-2.amazonaws.com,proxy
 host,p-events-delivery.akamaized.net,proxy
@@ -318,6 +322,7 @@ host-suffix,grafana.com,proxy
 host-suffix,grafana.net,proxy
 host-suffix,graphengine.io,proxy
 host-suffix,grazie.ai,proxy
+host-suffix,grazie.aws.intellij.net,proxy
 host-suffix,greenend.org.uk,proxy
 host-suffix,hacklang.org,proxy
 host-suffix,hashicorp.com,proxy
@@ -484,6 +489,7 @@ host-suffix,parse.com,proxy
 host-suffix,pcre.org,proxy
 host-suffix,perf-events.cloud.unity3d.com,proxy
 host-suffix,perf.cloud.unity3d.com,proxy
+host-suffix,perl.apache.org,proxy
 host-suffix,perl.org,proxy
 host-suffix,phantomjs.org,proxy
 host-suffix,php.net,proxy
@@ -529,8 +535,11 @@ host-suffix,redhat.org,proxy
 host-suffix,redis.io,proxy
 host-suffix,redislabs.com,proxy
 host-suffix,regex101.com,proxy
+host-suffix,registry.gitlab.com,proxy
+host-suffix,registry.k8s.io,proxy
 host-suffix,remirepo.net,proxy
 host-suffix,renderingtoolkit.org,proxy
+host-suffix,replit.com,proxy
 host-suffix,repo.new,proxy
 host-suffix,researchandcare.org,proxy
 host-suffix,researchkit.cn,proxy
@@ -617,6 +626,7 @@ host-suffix,timelinestoryteller.com,proxy
 host-suffix,timestamp.apple.com,proxy
 host-suffix,tmimgcdn.com,proxy
 host-suffix,topcoder.com,proxy
+host-suffix,tortoisegit.org,proxy
 host-suffix,ubuntu-touch.io,proxy
 host-suffix,ubuntu.com,proxy
 host-suffix,ubuntu.net,proxy

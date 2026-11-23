@@ -11,6 +11,7 @@ host-suffix,line-cdn.net,proxy
 host-suffix,line-scdn.net,proxy
 host-suffix,line.biz,proxy
 host-suffix,line.me,proxy
+host-suffix,line.naver.jp,proxy
 host-suffix,linecorp.com,proxy
 host-suffix,linefriends.com,proxy
 host-suffix,linefriends.com.tw,proxy

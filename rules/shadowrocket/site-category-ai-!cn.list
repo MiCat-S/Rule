@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,api.githubcopilot.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,cdn.usefathom.com
+DOMAIN-SUFFIX,chat.mistral.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude-code.mintlify.app
@@ -37,6 +38,7 @@ DOMAIN-SUFFIX,coderabbit.ai
 DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
 DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,console.mistral.ai
 DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,deepmind.com
@@ -62,6 +64,7 @@ DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com

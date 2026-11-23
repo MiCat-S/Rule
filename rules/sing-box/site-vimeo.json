@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -19,7 +19,8 @@
         "vimeogoods.com",
         "vimeoondemand.com",
         "vimeostatus.com"
-      ]
+      ],
+      "domain_regex": "^[0-9]+vod-adaptive\\.akamaized\\.net$"
     }
   ]
 }

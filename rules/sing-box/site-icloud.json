@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": "www-cdn.icloud.com.akadns.net",
@@ -51,6 +51,9 @@
         "icloudsecure.net",
         "icloudsetup.com",
         "ios-icloud.com",
+        "mask-api.icloud.com",
+        "mask-h2.icloud.com",
+        "mask.icloud.com",
         "me.com",
         "myicloud.net",
         "mylcloud.net",

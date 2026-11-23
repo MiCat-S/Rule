@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -7,6 +7,7 @@
         "ads.mozilla.org",
         "incoming-telemetry.thunderbird.net",
         "incoming.telemetry.mozilla.org",
+        "mdn.mozillademos.org",
         "mozilla-ohttp.fastly-edge.com",
         "mozilla.map.fastly.net"
       ],
@@ -15,6 +16,8 @@
         "allizom.org",
         "bugzilla.org",
         "detodosparatodos.org",
+        "developer.allizom.org",
+        "developer.mozilla.org",
         "discovershiretoko.org",
         "ecmascript.org",
         "extendfirefox.com",
@@ -34,7 +37,10 @@
         "itisatrap.org",
         "learningfreedomandtheweb.org",
         "lizardwrangler.com",
+        "mdn.allizom.net",
         "mdn.dev",
+        "mdn.mozilla.net",
+        "mdn.mozit.cloud",
         "mdnplay.dev",
         "mdnyalp.dev",
         "mecha-mozilla.org",

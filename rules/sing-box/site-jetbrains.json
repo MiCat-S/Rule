@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
         "cdn.jetbrains.com",
         "datalore.io",
         "grazie.ai",
+        "grazie.aws.intellij.net",
         "intellij.com",
         "intellij.net",
         "intellij.org",

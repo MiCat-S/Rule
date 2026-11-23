@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -135,9 +135,11 @@
         "hawzahnews.com",
         "hibank24.com",
         "hiweb.ir",
+        "iau.ac.ir",
         "ibena.ir",
         "ibna.ir",
         "ifb.ir",
+        "ihio.gov.ir",
         "ikco.ir",
         "ilna.ir",
         "ime.co.ir",

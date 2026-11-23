@@ -1,8 +1,9 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
+        "api.viu.now.com",
         "d1k2us671qcoau.cloudfront.net",
         "d2anahhhmp1ffz.cloudfront.net",
         "dfp6rglgjqszk.cloudfront.net"
@@ -11,6 +12,7 @@
         "1010.com.hk",
         "esmarthealth.com",
         "hkcsl.com",
+        "hkt",
         "hkt-enterprise.com",
         "hkt-eye.com",
         "hkt.com",
@@ -25,6 +27,7 @@
         "now.com.hk",
         "nowe.com",
         "nowe.hk",
+        "pccw",
         "pccw.com",
         "pccwglobal.com",
         "pccwsolutions.com",
@@ -32,7 +35,8 @@
         "uhub.com",
         "viu.com",
         "viu.tv"
-      ]
+      ],
+      "domain_regex": "^ewcdn[0-9]+\\.nowe\\.com$"
     }
   ]
 }

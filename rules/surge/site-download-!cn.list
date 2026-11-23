@@ -62,6 +62,7 @@ DOMAIN-SUFFIX,artfiles.org
 DOMAIN-SUFFIX,artifacts.electronjs.org
 DOMAIN-SUFFIX,artifacts.nixos.org
 DOMAIN-SUFFIX,artifacts.ui.com
+DOMAIN-SUFFIX,assets-production.packagecloud.io
 DOMAIN-SUFFIX,assets-tcpviewer.proxyman.com
 DOMAIN-SUFFIX,assets.dataflare.app
 DOMAIN-SUFFIX,assets1.xboxlive.com
@@ -146,6 +147,7 @@ DOMAIN-SUFFIX,ciscobinary.openh264.org
 DOMAIN-SUFFIX,cloud-object-storage.appdomain.cloud
 DOMAIN-SUFFIX,cloud.daporkchop.net
 DOMAIN-SUFFIX,cloudflare.docker.com
+DOMAIN-SUFFIX,cloudflare.f-droid.org
 DOMAIN-SUFFIX,cloudflaremirrors.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 DOMAIN-SUFFIX,cloudfront.debian.net
@@ -327,6 +329,8 @@ DOMAIN-SUFFIX,dl.motrix.app
 DOMAIN-SUFFIX,dl.nssurge.com
 DOMAIN-SUFFIX,dl.nwjs.io
 DOMAIN-SUFFIX,dl.orangefox.download
+DOMAIN-SUFFIX,dl.pikpak.io
+DOMAIN-SUFFIX,dl.pikpak.site
 DOMAIN-SUFFIX,dl.playstation.net
 DOMAIN-SUFFIX,dl.pstmn.io
 DOMAIN-SUFFIX,dl.snipaste.com
@@ -588,6 +592,7 @@ DOMAIN-SUFFIX,ftp.meisei-u.ac.jp
 DOMAIN-SUFFIX,ftp.mirror.tw
 DOMAIN-SUFFIX,ftp.mpi-inf.mpg.de
 DOMAIN-SUFFIX,ftp.mpi-sb.mpg.de
+DOMAIN-SUFFIX,ftp.muug.ca
 DOMAIN-SUFFIX,ftp.nara.wide.ad.jp
 DOMAIN-SUFFIX,ftp.nc.debian.org
 DOMAIN-SUFFIX,ftp.nl.debian.org
@@ -704,6 +709,7 @@ DOMAIN-SUFFIX,http.krfoss.org
 DOMAIN-SUFFIX,httpd-mirror.sergal.org
 DOMAIN-SUFFIX,i18n.prismlauncher.org
 DOMAIN-SUFFIX,index.golang.org
+DOMAIN-SUFFIX,index.rubygems.org
 DOMAIN-SUFFIX,install.virtfusion.net
 DOMAIN-SUFFIX,invent.kde.org
 DOMAIN-SUFFIX,ir.ubuntu.sindad.cloud
@@ -1474,6 +1480,7 @@ DOMAIN-SUFFIX,repo.gradle.org
 DOMAIN-SUFFIX,repo.hex.pm
 DOMAIN-SUFFIX,repo.ialab.dsu.edu
 DOMAIN-SUFFIX,repo.ifca.es
+DOMAIN-SUFFIX,repo.jing.rocks
 DOMAIN-SUFFIX,repo.jztkft.hu
 DOMAIN-SUFFIX,repo.linuxmirrors.ir
 DOMAIN-SUFFIX,repo.maven.apache.org
@@ -1954,6 +1961,7 @@ DOMAIN-SUFFIX,vfat.classicreload.com
 DOMAIN-SUFFIX,vn-mirrors.techhost.vn
 DOMAIN-SUFFIX,vn-mirrors.vhost.vn
 DOMAIN-SUFFIX,vultrobjects.com
+DOMAIN-SUFFIX,worldwide.omtmapupdate.garmin.com
 DOMAIN-SUFFIX,wup.eshop.nintendo.net
 DOMAIN-SUFFIX,wup.shop.nintendo.net
 DOMAIN-SUFFIX,www-ftp.lip6.fr

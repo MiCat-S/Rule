@@ -1,5 +1,6 @@
 host,res-1.cdn.office.net,proxy
 host,res-2.cdn.office.net,proxy
+host,res-h3.public.cdn.office.net,proxy
 host,res.cdn.office.net,proxy
 host,statics.teams.cdn.office.net,proxy
 host-suffix,0x0.st,proxy
@@ -520,6 +521,7 @@ host-suffix,bdzybf7.com,proxy
 host-suffix,before.good-apps.co,proxy
 host-suffix,bestfreecdn.com,proxy
 host-suffix,bestjavcdn.com,proxy
+host-suffix,beta.eslint-react.xyz,proxy
 host-suffix,betterstackcdn.com,proxy
 host-suffix,bftuvip.com,proxy
 host-suffix,bfzypic.com,proxy
@@ -1031,6 +1033,7 @@ host-suffix,cdn.onesignal.com,proxy
 host-suffix,cdn.onetime.dog,proxy
 host-suffix,cdn.onfastspring.com,proxy
 host-suffix,cdn.openai.com,proxy
+host-suffix,cdn.optimizely.com,proxy
 host-suffix,cdn.osxdaily.com,proxy
 host-suffix,cdn.paddle.com,proxy
 host-suffix,cdn.pagefly.io,proxy
@@ -1124,6 +1127,7 @@ host-suffix,cdn.shoplineapp.com,proxy
 host-suffix,cdn.shoppinggives.com,proxy
 host-suffix,cdn.sift.com,proxy
 host-suffix,cdn.signalfx.com,proxy
+host-suffix,cdn.simpleicons.org,proxy
 host-suffix,cdn.simplelocalize.io,proxy
 host-suffix,cdn.simplesat.io,proxy
 host-suffix,cdn.sitesearch360.com,proxy
@@ -1515,6 +1519,7 @@ host-suffix,connect.getflowbox.com,proxy
 host-suffix,connect.nosto.com,proxy
 host-suffix,connectcache20.azureedge.net,proxy
 host-suffix,connectivitycheck.android.com,proxy
+host-suffix,connectivitycheck.gstatic.com,proxy
 host-suffix,consent-manager.ft.com,proxy
 host-suffix,consent-notice.ft.com,proxy
 host-suffix,consent.dw.com,proxy
@@ -1681,6 +1686,7 @@ host-suffix,dnvodcdn.me,proxy
 host-suffix,do.featurebase.app,proxy
 host-suffix,docker.io,proxy
 host-suffix,dockerstatic.com,proxy
+host-suffix,docs.brew.sh,proxy
 host-suffix,docs.mrchromebox.tech,proxy
 host-suffix,docs.rs,proxy
 host-suffix,documenter-assets.pstmn.io,proxy
@@ -1776,6 +1782,14 @@ host-suffix,emoji-css.afeld.me,proxy
 host-suffix,emos.plurk.com,proxy
 host-suffix,emotivecdn.io,proxy
 host-suffix,emp.bbci.co.uk,proxy
+host-suffix,encrypted-tbn0.gstatic.com,proxy
+host-suffix,encrypted-tbn1.gstatic.com,proxy
+host-suffix,encrypted-tbn2.gstatic.com,proxy
+host-suffix,encrypted-tbn3.gstatic.com,proxy
+host-suffix,encrypted-vtbn0.gstatic.com,proxy
+host-suffix,encrypted-vtbn1.gstatic.com,proxy
+host-suffix,encrypted-vtbn2.gstatic.com,proxy
+host-suffix,encrypted-vtbn3.gstatic.com,proxy
 host-suffix,ensighten.com,proxy
 host-suffix,envato-static.com,proxy
 host-suffix,envatousercontent.com,proxy
@@ -1942,6 +1956,7 @@ host-suffix,fonts.garmin.com,proxy
 host-suffix,fonts.gishan.cc,proxy
 host-suffix,fonts.googleapis.com,proxy
 host-suffix,fonts.gsma.com,proxy
+host-suffix,fonts.gstatic.com,proxy
 host-suffix,fonts.loox.io,proxy
 host-suffix,fonts.mailerlite.com,proxy
 host-suffix,fonts.net,proxy
@@ -2118,6 +2133,7 @@ host-suffix,himg.nl,proxy
 host-suffix,hips.hearstapps.com,proxy
 host-suffix,hits.b3log.org,proxy
 host-suffix,hiveplayer-static.bamgrid.com,proxy
+host-suffix,hls-svod.itunes.apple.com,proxy
 host-suffix,hls.hentaicity.com,proxy
 host-suffix,home.integrate.com,proxy
 host-suffix,hommec.com,proxy
@@ -2404,13 +2420,17 @@ host-suffix,images.wsj.net,proxy
 host-suffix,images.wsjcommerce.net,proxy
 host-suffix,images.wurstclient.net,proxy
 host-suffix,images.youracclaim.com,proxy
+host-suffix,images1.cmp.optimizely.com,proxy
 host-suffix,images1.vinted.net,proxy
 host-suffix,images1.welcomesoftware.com,proxy
 host-suffix,images10.newegg.com,proxy
+host-suffix,images2.cmp.optimizely.com,proxy
 host-suffix,images2.giant-bicycles.com,proxy
 host-suffix,images2.vudu.com,proxy
 host-suffix,images2.welcomesoftware.com,proxy
+host-suffix,images3.cmp.optimizely.com,proxy
 host-suffix,images3.welcomesoftware.com,proxy
+host-suffix,images4.cmp.optimizely.com,proxy
 host-suffix,images4.welcomesoftware.com,proxy
 host-suffix,images7.design-editor.com,proxy
 host-suffix,images8.design-editor.com,proxy
@@ -2816,6 +2836,7 @@ host-suffix,lbpictupian.com,proxy
 host-suffix,lc.nssurge.com,proxy
 host-suffix,ldstatic.com,proxy
 host-suffix,learn-attachment.microsoft.com,proxy
+host-suffix,learn.optimizely.com,proxy
 host-suffix,lecontent.sololearn.com,proxy
 host-suffix,ledger-wp-website-s3-prd.ledger.com,proxy
 host-suffix,legacy-us-images.foundryco.app,proxy
@@ -2897,6 +2918,7 @@ host-suffix,map.vesselfinder.net,proxy
 host-suffix,mapi.4kvm.net,proxy
 host-suffix,maps-api-cdn.meteoblue.com,proxy
 host-suffix,maps.geoapify.com,proxy
+host-suffix,maps.gstatic.com,proxy
 host-suffix,maps.hereapi.com,proxy
 host-suffix,maps.wikimedia.org,proxy
 host-suffix,maps.wplace.live,proxy
@@ -3036,6 +3058,7 @@ host-suffix,mesu-cdn.apple.com.akadns.net,proxy
 host-suffix,mesu-china.apple.com.akadns.net,proxy
 host-suffix,mesu.apple.com,proxy
 host-suffix,meteorclient.com,proxy
+host-suffix,metric.gstatic.com,proxy
 host-suffix,metrics.kapa.ai,proxy
 host-suffix,metrics.manus.im,proxy
 host-suffix,mfcimg.com,proxy
@@ -3846,6 +3869,7 @@ host-suffix,ss-cdn.com,proxy
 host-suffix,ss-domain.com,proxy
 host-suffix,ss7.vzw.com,proxy
 host-suffix,ssl-images-amazon.com,proxy
+host-suffix,ssl.gstatic.com,proxy
 host-suffix,sso-static.razer.com,proxy
 host-suffix,sstatic.net,proxy
 host-suffix,st-eu.dynamicyield.com,proxy
@@ -4371,9 +4395,13 @@ host-suffix,szjal.cn,proxy
 host-suffix,t-assets.net,proxy
 host-suffix,t.betterstack.com,proxy
 host-suffix,t.nhentai.net,proxy
+host-suffix,t0.gstatic.com,proxy
+host-suffix,t1.gstatic.com,proxy
 host-suffix,t1.picb.cc,proxy
+host-suffix,t2.gstatic.com,proxy
 host-suffix,t2.nhentai.net,proxy
 host-suffix,t2.picb.cc,proxy
+host-suffix,t3.gstatic.com,proxy
 host-suffix,t3.picb.cc,proxy
 host-suffix,t4.picb.cc,proxy
 host-suffix,t8cdn.com,proxy
@@ -4833,6 +4861,7 @@ host-suffix,www.apple.com.edgekey.net.globalredir.akadns.net,proxy
 host-suffix,www.bbthat.com,proxy
 host-suffix,www.envoyproxy.io,proxy
 host-suffix,www.fumadocs.dev,proxy
+host-suffix,www.gstatic.com,proxy
 host-suffix,www.pngmart.com,proxy
 host-suffix,www.s81c.com,proxy
 host-suffix,www.tbstat.com,proxy

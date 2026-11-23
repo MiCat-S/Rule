@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
         "ac.dun.163yun.com",
         "acstatic-dun.126.net",
         "httpdns.n.netease.com",
+        "interface3.music.163.com.163jiasu.com",
         "netease.ugcvideoss.ourdvs.com"
       ],
       "domain_suffix": [

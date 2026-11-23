@@ -34,6 +34,7 @@ host-suffix,apaas-zone-test.com,proxy
 host-suffix,apdcdn.com,proxy
 host-suffix,apdcdn.net,proxy
 host-suffix,apigwtencent.com,proxy
+host-suffix,bj.file.myqcloud.com,proxy
 host-suffix,bkapigw.com,proxy
 host-suffix,bkapps.com,proxy
 host-suffix,bkclouds.cc,proxy
@@ -41,6 +42,7 @@ host-suffix,bktencent.com,proxy
 host-suffix,build9s.io,proxy
 host-suffix,byodonline.com,proxy
 host-suffix,ca.file.myqcloud.com,proxy
+host-suffix,cd.file.myqcloud.com,proxy
 host-suffix,cdn-go.cn,proxy
 host-suffix,cdndoctor.com,proxy
 host-suffix,cdngot.com,proxy
@@ -59,10 +61,15 @@ host-suffix,cncqcloud.com,proxy
 host-suffix,computeinit.com,proxy
 host-suffix,comsenz.com,proxy
 host-suffix,coolsite.vip,proxy
+host-suffix,cosbj.myqcloud.com,proxy
 host-suffix,cosca.myqcloud.com,proxy
+host-suffix,coscd.myqcloud.com,proxy
 host-suffix,cosger.myqcloud.com,proxy
+host-suffix,cosgz.myqcloud.com,proxy
 host-suffix,coshk.myqcloud.com,proxy
 host-suffix,cossgp.myqcloud.com,proxy
+host-suffix,cossh.myqcloud.com,proxy
+host-suffix,costj.myqcloud.com,proxy
 host-suffix,dcloudlive.com,proxy
 host-suffix,dcloudlive.net,proxy
 host-suffix,dcloudsp.com,proxy
@@ -124,6 +131,7 @@ host-suffix,gmedev.cn,proxy
 host-suffix,govqcloud.com,proxy
 host-suffix,gsadds.com,proxy
 host-suffix,gtm.pub,proxy
+host-suffix,gz.file.myqcloud.com,proxy
 host-suffix,hk.file.myqcloud.com,proxy
 host-suffix,hr-welink.com,proxy
 host-suffix,idcgcloudcs.com,proxy
@@ -202,6 +210,7 @@ host-suffix,sa-saopaulo.tencentcos.com,proxy
 host-suffix,sa-saopaulo.tencentcos.com.cn,proxy
 host-suffix,serverlesscloud.cn,proxy
 host-suffix,sgp.file.myqcloud.com,proxy
+host-suffix,sh.file.myqcloud.com,proxy
 host-suffix,smtcdns.com,proxy
 host-suffix,smtcdns.net,proxy
 host-suffix,spcdntip.com,proxy
@@ -317,6 +326,7 @@ host-suffix,tgovcloud.com,proxy
 host-suffix,tidaas.com,proxy
 host-suffix,timatrix.com.cn,proxy
 host-suffix,timmerse.com,proxy
+host-suffix,tj.file.myqcloud.com,proxy
 host-suffix,tlivecdn.com,proxy
 host-suffix,tlivemcdn.com,proxy
 host-suffix,tlivepush.com,proxy

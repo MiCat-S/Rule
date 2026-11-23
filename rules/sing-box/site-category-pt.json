@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -92,6 +92,7 @@
         "privatehd.to",
         "pt.0ff.cc",
         "pt.btschool.club",
+        "pt.eastgame.org",
         "pt.hd4fans.org",
         "pt.hdupt.com",
         "pt.nwsuaf6.edu.cn",

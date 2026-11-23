@@ -1,6 +1,7 @@
 host-suffix,cdn.jetbrains.com,proxy
 host-suffix,datalore.io,proxy
 host-suffix,grazie.ai,proxy
+host-suffix,grazie.aws.intellij.net,proxy
 host-suffix,intellij.com,proxy
 host-suffix,intellij.net,proxy
 host-suffix,intellij.org,proxy

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -50,8 +50,10 @@
         "roblox-load-generator-configuration.s3.us-east-2.amazonaws.com",
         "roblox-poc.global.ssl.fastly.net",
         "robloxcorp.s.llnwi.net",
+        "rtm.tnt-ea.com",
         "sentry.ppy.sh",
         "spectator.ppy.sh",
+        "ssl-lvlt.cdn.ea.com",
         "steambroadcast.akamaized.net",
         "steamcdn-a.akamaihd.net",
         "steamcloudsweden.blob.core.windows.net",
@@ -120,6 +122,7 @@
         "anthemgame.com",
         "anthemthegame.com",
         "apexlegends.com",
+        "api-priconne-redive.cygames.jp",
         "arcraiders.com",
         "arma3.com",
         "armaplatform.com",
@@ -157,6 +160,7 @@
         "blox.com",
         "bluearchive-cn.com",
         "bluearchive.jp",
+        "bluearchive.nexon.com",
         "blz-contentstack.com",
         "bohemia.net",
         "boombeach.com",
@@ -533,6 +537,7 @@
         "noxygames.com",
         "offworldindustries.com",
         "offworldindustries.net",
+        "omotenashi.cygames.jp",
         "op.gg",
         "optifine.net",
         "origin.com",
@@ -885,6 +890,11 @@
         "zynga.com",
         "zyngaplayersupport.com",
         "zyngapoker.com"
+      ],
+      "domain_regex": [
+        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+        "^epicgames-download\\d\\.akamaized\\.net$"
       ]
     }
   ]

@@ -23,6 +23,7 @@ host,loyalnost-adv.ozon.ru,proxy
 host,marketing-info.wildberries.ru,proxy
 host,marketplace-sentry.wb.ru,proxy
 host,new-adv.ozon.ru,proxy
+host,pchomeonline.com.tw,proxy
 host,prodvizhenie-adv.ozon.ru,proxy
 host,questions-adv.ozon.ru,proxy
 host,sentry.ozon.ru,proxy
@@ -568,6 +569,7 @@ host-suffix,eu-consumer-empowerment.com,proxy
 host-suffix,ewisdom.us.kg,proxy
 host-suffix,expertmaker.com,proxy
 host-suffix,fairmarket.com,proxy
+host-suffix,fanza.jp,proxy
 host-suffix,farfetch-apps.com,proxy
 host-suffix,farfetch-contents.com,proxy
 host-suffix,farfetch.cn,proxy
@@ -1102,6 +1104,7 @@ host-suffix,rwb.ru,proxy
 host-suffix,rwbautomation.ru,proxy
 host-suffix,rwbautomation.tech,proxy
 host-suffix,rwbgeo.ru,proxy
+host-suffix,s-bid.rmp.rakuten.com,proxy
 host-suffix,sale-nikeshoes.com,proxy
 host-suffix,sfunpay.com,proxy
 host-suffix,shop.app,proxy

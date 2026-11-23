@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -10,6 +10,7 @@
         "inosmi.ru",
         "jinrieluosi.cn",
         "pressria.ru",
+        "radiosputnik.ria.ru",
         "radiosputnik.ru",
         "ria.ru",
         "rossiyasegodnya.com",

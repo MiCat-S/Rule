@@ -1,12 +1,11 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
         "cnbc.com",
-        "cnbcfm.com",
-        "nbcudigitaladops.com",
-        "nbcuni.com"
+        "cnbccouncils.com",
+        "cnbcfm.com"
       ]
     }
   ]

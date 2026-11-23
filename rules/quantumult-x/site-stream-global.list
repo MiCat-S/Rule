@@ -1,6 +1,7 @@
 host,abematv.akamaized.net,proxy
 host,akmcdnoversea-tw.inter.ptqy.gitv.tv,proxy
 host,aod-pod-uk-live.akamaized.net,proxy
+host,api-p.videomarket.jp,proxy
 host,api.viu.now.com,proxy
 host,apple-tv-plus-press.apple.com,proxy
 host,as-dash-uk-live.akamaized.net,proxy
@@ -14,13 +15,18 @@ host,disney.my.sentry.io,proxy
 host,disneyplus.com.ssl.sc.omtrdc.net,proxy
 host,ds-linear-abematv.akamaized.net,proxy
 host,ds-vod-abematv.akamaized.net,proxy
+host,espn.api.edge.bamgrid.com,proxy
 host,espn.hb.omtrdc.net,proxy
 host,espndotcom.tt.omtrdc.net,proxy
 host,foxnewsplayer-a.akamaihd.net,proxy
+host,gamer-cds.cdn.hinet.net,proxy
+host,gamer2-cds.cdn.hinet.net,proxy
 host,hls-amt.itunes.apple.com,proxy
 host,hls.itunes.apple.com,proxy
+host,hulu.playback.edge.bamgrid.com,proxy
 host,itvpnpmobile-a.akamaihd.net,proxy
 host,linear-abematv.akamaized.net,proxy
+host,linear.tv.apple.com,proxy
 host,np-edge.itunes.apple.com,proxy
 host,ocvideo.apple.com,proxy
 host,play-edge.itunes.apple.com,proxy
@@ -47,6 +53,10 @@ host-suffix,20thcenturystudios.com.au,proxy
 host-suffix,20thcenturystudios.com.br,proxy
 host-suffix,20thcenturystudios.jp,proxy
 host-suffix,4gtv.tv,proxy
+host-suffix,4gtvfreepc-cds.cdn.hinet.net,proxy
+host-suffix,4gtvfreepcvod-cds.cdn.hinet.net,proxy
+host-suffix,4gtvpc-cds.cdn.hinet.net,proxy
+host-suffix,4gtvpcvod-cds.cdn.hinet.net,proxy
 host-suffix,71.am,proxy
 host-suffix,71edge.com,proxy
 host-suffix,abc-studios.com,proxy
@@ -70,6 +80,7 @@ host-suffix,amebame.com,proxy
 host-suffix,amebaownd.com,proxy
 host-suffix,amebaowndme.com,proxy
 host-suffix,ameblo.jp,proxy
+host-suffix,ana.video.friday.tw,proxy
 host-suffix,animestore.docomo.ne.jp,proxy
 host-suffix,atv-ext-eu.amazon.com,proxy
 host-suffix,atv-ext-fe.amazon.com,proxy
@@ -255,6 +266,7 @@ host-suffix,espn.com,proxy
 host-suffix,espn.net,proxy
 host-suffix,espncdn.com,proxy
 host-suffix,espnqa.com,proxy
+host-suffix,fanza.jp,proxy
 host-suffix,fast.com,proxy
 host-suffix,findyourlimits.com,proxy
 host-suffix,forthethrone.com,proxy
@@ -473,6 +485,7 @@ host-suffix,nimg.jp,proxy
 host-suffix,nomadlandmovie.ch,proxy
 host-suffix,nowe.com,proxy
 host-suffix,nowestatic.com,proxy
+host-suffix,ntd-tgc.cdn.hinet.net,proxy
 host-suffix,originalhulu.com,proxy
 host-suffix,overcast.fm,proxy
 host-suffix,pandora.com,proxy
@@ -524,6 +537,10 @@ host-suffix,soundcloud.com,proxy
 host-suffix,spaindisney.com,proxy
 host-suffix,star-brasil.com,proxy
 host-suffix,star-latam.com,proxy
+host-suffix,star.api.edge.bamgrid.com,proxy
+host-suffix,star.connections.edge.bamgrid.com,proxy
+host-suffix,star.content.edge.bamgrid.com,proxy
+host-suffix,star.playback.edge.bamgrid.com,proxy
 host-suffix,starott.com,proxy
 host-suffix,starplus.com,proxy
 host-suffix,starwars.com,proxy
@@ -532,6 +549,7 @@ host-suffix,starwarskids.com,proxy
 host-suffix,stream.ne.jp,proxy
 host-suffix,streamingdisney.net,proxy
 host-suffix,telasa.jp,proxy
+host-suffix,theater-kktv.cdn.hinet.net,proxy
 host-suffix,thehulubraintrust.com,proxy
 host-suffix,themarvelexperiencetour.com,proxy
 host-suffix,thestationbymaker.com,proxy

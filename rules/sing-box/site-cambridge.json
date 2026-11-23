@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -8,6 +8,7 @@
         "cambridgedigital.net",
         "cambridgemaths.org",
         "cambridgeschoolshakespeare.com",
+        "ccdc.cam.ac.uk",
         "dlib.eastview.com"
       ]
     }

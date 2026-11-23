@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -21,7 +21,8 @@
         "support-kp.com",
         "teleos.club",
         "tsx.ovh"
-      ]
+      ],
+      "domain_regex": "(\\w+)-static-[0-9]+\\.cdntogo\\.net$"
     }
   ]
 }

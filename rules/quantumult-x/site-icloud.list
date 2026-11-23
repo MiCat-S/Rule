@@ -46,6 +46,9 @@ host-suffix,icloudpay.net,proxy
 host-suffix,icloudsecure.net,proxy
 host-suffix,icloudsetup.com,proxy
 host-suffix,ios-icloud.com,proxy
+host-suffix,mask-api.icloud.com,proxy
+host-suffix,mask-h2.icloud.com,proxy
+host-suffix,mask.icloud.com,proxy
 host-suffix,me.com,proxy
 host-suffix,myicloud.net,proxy
 host-suffix,mylcloud.net,proxy

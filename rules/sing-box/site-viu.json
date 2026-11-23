@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -11,7 +11,8 @@
       "domain_suffix": [
         "viu.com",
         "viu.tv"
-      ]
+      ],
+      "domain_regex": "^ewcdn[0-9]+\\.nowe\\.com$"
     }
   ]
 }

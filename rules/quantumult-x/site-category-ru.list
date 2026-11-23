@@ -60,8 +60,10 @@ host,api.dashly.app,proxy
 host,api.dashlytrack.app,proxy
 host,api.mindbox.cloud,proxy
 host,api.mindbox.ru,proxy
+host,arenda.yandex.ru,proxy
 host,b2.mail.ru,proxy
 host,beginners-adv.ozon.ru,proxy
+host,bilet.nspk.ru,proxy
 host,bs.mail.ru,proxy
 host,clck.yandex.com,proxy
 host,clck.yandex.net,proxy
@@ -94,6 +96,8 @@ host,dnl-17.geo.kaspersky.com,proxy
 host,dnl-18.geo.kaspersky.com,proxy
 host,dnl-19.geo.kaspersky.com,proxy
 host,edge.geo.kaspersky.com,proxy
+host,edu.tinkoff.ru,proxy
+host,education.tbank.ru,proxy
 host,error-tracking.megamarket.tech,proxy
 host,google-analytics-suite.ozon.ru,proxy
 host,informer.yandex.ru,proxy
@@ -133,6 +137,8 @@ host,mc.yango.com,proxy
 host,mdr.ksn.kaspersky-labs.com,proxy
 host,metrics.21-school.ru,proxy
 host,metrika.kontur.ru,proxy
+host,metro.spb.ru,proxy
+host,mos.transport.vtb.ru,proxy
 host,mvideo.edna.io,proxy
 host,new-adv.ozon.ru,proxy
 host,p00.upd.kaspersky.com,proxy
@@ -157,6 +163,7 @@ host,p18.upd.kaspersky.com,proxy
 host,p19.upd.kaspersky.com,proxy
 host,pixel.rustore.ru,proxy
 host,pixel.yandex.com,proxy
+host,podorozhnik.spb.ru,proxy
 host,prodvizhenie-adv.ozon.ru,proxy
 host,questions-adv.ozon.ru,proxy
 host,r0.mail.ru,proxy
@@ -201,6 +208,8 @@ host,sentry.viqeo.tv,proxy
 host,sentry.wb.ru,proxy
 host,sentry.x5.ru,proxy
 host,srch-telemeter10.g.smailru.net,proxy
+host,st-ok-pts.cdn-vk.ru,proxy
+host,st-ok.cdn-vk.ru,proxy
 host,stacks.vk-portal.net,proxy
 host,stats.avito.ru,proxy
 host,stats.dahlmessenger.com,proxy
@@ -210,8 +219,10 @@ host,stats.telega.info,proxy
 host,stats.vk-portal.net,proxy
 host,t.mail.ru,proxy
 host,target.vk.com,proxy
+host,taxi.yandex.ru,proxy
 host,top-staging.mail.ru,proxy
 host,tracing-http.megamarket.tech,proxy
+host,transport.mos.ru,proxy
 host,visor.sberbank.ru,proxy
 host,web-analytics.wildberries.ru,proxy
 host,whiteline.mail.ru,proxy
@@ -288,6 +299,9 @@ host-suffix,alfabank.ru,proxy
 host-suffix,alfabank.st,proxy
 host-suffix,alfadirect.ru,proxy
 host-suffix,algoritmika.org,proxy
+host-suffix,alice.yandex.net,proxy
+host-suffix,alice.yandex.ru,proxy
+host-suffix,alicepro.yandex.ru,proxy
 host-suffix,alt-ad.mail.ru,proxy
 host-suffix,altai.ru,proxy
 host-suffix,altaiobr04.ru,proxy
@@ -362,6 +376,7 @@ host-suffix,bancaintesa.ru,proxy
 host-suffix,bank-arzamas.ru,proxy
 host-suffix,bank-credit-suisse-moscow.ru,proxy
 host-suffix,bank-hlynov.ru,proxy
+host-suffix,bank.yandex.ru,proxy
 host-suffix,bank131.com,proxy
 host-suffix,bank131.ru,proxy
 host-suffix,bankermak.ru,proxy
@@ -622,6 +637,7 @@ host-suffix,eligens.com.br,proxy
 host-suffix,eligens.io,proxy
 host-suffix,emb.ru,proxy
 host-suffix,emias.info,proxy
+host-suffix,emias.mos.ru,proxy
 host-suffix,emias.ru,proxy
 host-suffix,energobank.ru,proxy
 host-suffix,energotransbank.com,proxy
@@ -664,6 +680,7 @@ host-suffix,farmlend.ru,proxy
 host-suffix,fasten.ru,proxy
 host-suffix,ferra.ru,proxy
 host-suffix,finambank.ru,proxy
+host-suffix,finance.ozon.ru,proxy
 host-suffix,finstarbank.ru,proxy
 host-suffix,finuslugi.ru,proxy
 host-suffix,fivepost.ru,proxy
@@ -726,6 +743,7 @@ host-suffix,gogettaxi.org,proxy
 host-suffix,goicq.org,proxy
 host-suffix,gorodpay.ru,proxy
 host-suffix,gorzdrav.org,proxy
+host-suffix,gorzdrav.spb.ru,proxy
 host-suffix,gosdolgi.ru,proxy
 host-suffix,goskey.ru,proxy
 host-suffix,gosuslugi.ru,proxy
@@ -943,6 +961,7 @@ host-suffix,khangar.net,proxy
 host-suffix,khv.ru,proxy
 host-suffix,killercb.ru,proxy
 host-suffix,kinescopecdn.net,proxy
+host-suffix,kinopoisk-ru.clstorage.net,proxy
 host-suffix,kinopoisk.ru,proxy
 host-suffix,kinorium.com,proxy
 host-suffix,kion.ru,proxy
@@ -959,6 +978,7 @@ host-suffix,koronapay.com,proxy
 host-suffix,koshelek.app,proxy
 host-suffix,koshelev-bank.ru,proxy
 host-suffix,kostroma.ru,proxy
+host-suffix,kp.yandex.net,proxy
 host-suffix,krasnodar.su,proxy
 host-suffix,krasnoeibeloe.ru,proxy
 host-suffix,krasnoyarsk.ru,proxy
@@ -1176,6 +1196,7 @@ host-suffix,okl.lt,proxy
 host-suffix,oknovrossiu.ru,proxy
 host-suffix,okolo.app,proxy
 host-suffix,oktech.ru,proxy
+host-suffix,oms.karelia.ru,proxy
 host-suffix,omsk.ru,proxy
 host-suffix,on-media.ru,proxy
 host-suffix,oneme.ru,proxy
@@ -1303,6 +1324,7 @@ host-suffix,r01.ru,proxy
 host-suffix,rabbitcounter.com,proxy
 host-suffix,rabota.by,proxy
 host-suffix,radar.imgsmail.ru,proxy
+host-suffix,radiosputnik.ria.ru,proxy
 host-suffix,radiosputnik.ru,proxy
 host-suffix,raiffeisen.ru,proxy
 host-suffix,rambler.ru,proxy

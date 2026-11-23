@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": "redirector.c.play.google.com",
@@ -11,6 +11,10 @@
         "play.google.com",
         "play.googleapis.com",
         "xn--ngstr-lra8j.com"
+      ],
+      "domain_regex": [
+        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
       ]
     }
   ]

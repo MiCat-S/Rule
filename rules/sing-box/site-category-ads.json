@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -852,7 +852,8 @@
         "zxid-api.mobileservice.cn",
         "zxid-m.mobileservice.cn",
         "zz.bdstatic.com"
-      ]
+      ],
+      "domain_regex": "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
     }
   ]
 }

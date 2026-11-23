@@ -23,6 +23,7 @@ host-suffix,api.githubcopilot.com,proxy
 host-suffix,bard.google.com,proxy
 host-suffix,browser-intake-us5-datadoghq.com,proxy
 host-suffix,cdn.usefathom.com,proxy
+host-suffix,chat.mistral.ai,proxy
 host-suffix,chatgpt.com,proxy
 host-suffix,clau.de,proxy
 host-suffix,claude-code.mintlify.app,proxy
@@ -37,6 +38,7 @@ host-suffix,coderabbit.ai,proxy
 host-suffix,coderabbit.gallery.vsassets.io,proxy
 host-suffix,cohere.ai,proxy
 host-suffix,cohere.com,proxy
+host-suffix,console.mistral.ai,proxy
 host-suffix,copilot-proxy.githubusercontent.com,proxy
 host-suffix,copilot.microsoft.com,proxy
 host-suffix,deepmind.com,proxy
@@ -62,6 +64,7 @@ host-suffix,mistral.ai,proxy
 host-suffix,moonshot.ai,proxy
 host-suffix,notebooklm.google,proxy
 host-suffix,notebooklm.google.com,proxy
+host-suffix,o33249.ingest.sentry.io,proxy
 host-suffix,oaistatic.com,proxy
 host-suffix,oaiusercontent.com,proxy
 host-suffix,openai.com,proxy

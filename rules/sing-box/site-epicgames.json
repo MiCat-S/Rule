@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -33,6 +33,11 @@
         "twinmotion.com",
         "unrealengine.com",
         "unrealtournament.com"
+      ],
+      "domain_regex": [
+        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+        "^epicgames-download\\d\\.akamaized\\.net$"
       ]
     }
   ]

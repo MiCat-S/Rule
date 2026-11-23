@@ -1,16 +1,27 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
+        "cityu.edu.hk",
         "cityu.hk",
+        "cpce-polyu.edu.hk",
+        "cuhk.edu.hk",
         "cuhk.hk",
         "edu.hk",
+        "eduhk.edu.hk",
         "eduhk.hk",
+        "hkbu.edu.hk",
         "hkbu.hk",
+        "hkcc-polyu.edu.hk",
+        "hku.edu.hk",
         "hku.hk",
+        "hkust.edu.hk",
         "hkust.hk",
+        "polyu.edu.hk",
         "polyu.hk",
+        "speed-polyu.edu.hk",
+        "xn----fr0b94b15d2ue8q7a1o3e.xn--wcvs22d.xn--j6w193g",
         "xn--fiq80y.hk",
         "xn--fiq80y.xn--j6w193g",
         "xn--fiq80y3xbiwr.hk",

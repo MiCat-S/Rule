@@ -19,6 +19,7 @@ payload:
     - DOMAIN,aboutbeautifulgallopinghorsesinthegreenpasture.online
     - DOMAIN,academic-p2p.appspot.com
     - DOMAIN,aegir.sexy
+    - DOMAIN,all4nothin.net
     - DOMAIN,alltorrents.net
     - DOMAIN,amigacity.xyz
     - DOMAIN,anidex.moe
@@ -77,6 +78,7 @@ payload:
     - DOMAIN,deviloid.net
     - DOMAIN,ed2k.vip
     - DOMAIN,ehtracker.org
+    - DOMAIN,elitezones.ro
     - DOMAIN,epider.me
     - DOMAIN,evan.im
     - DOMAIN,exodus.desync.com
@@ -85,6 +87,7 @@ payload:
     - DOMAIN,fh2.cmp-gaming.com
     - DOMAIN,finbytes.org
     - DOMAIN,free.publictracker.xyz
+    - DOMAIN,freerainbowtables.com
     - DOMAIN,funfile.org
     - DOMAIN,git.vulnix.sh
     - DOMAIN,h4.trakx.nibba.trade
@@ -110,6 +113,8 @@ payload:
     - DOMAIN,moonburrow.club
     - DOMAIN,movies.zsw.ca
     - DOMAIN,music-torrent.net
+    - DOMAIN,mvgforumtracker.mvgroup.org
+    - DOMAIN,mvgroup.org
     - DOMAIN,new-line.net
     - DOMAIN,nyaa.tracker.wf
     - DOMAIN,odd-hd.fr
@@ -343,6 +348,7 @@ payload:
     - DOMAIN,tracker.tiny-vps.com
     - DOMAIN,tracker.tntvillage.scambioetico.org
     - DOMAIN,tracker.token.ro
+    - DOMAIN,tracker.torrent.eu.org
     - DOMAIN,tracker.torrentbytes.net
     - DOMAIN,tracker.torrentleech.org
     - DOMAIN,tracker.torrentsnows.com

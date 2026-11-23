@@ -1,6 +1,7 @@
 payload:
     - DOMAIN,res-1.cdn.office.net
     - DOMAIN,res-2.cdn.office.net
+    - DOMAIN,res-h3.public.cdn.office.net
     - DOMAIN,res.cdn.office.net
     - DOMAIN,statics.teams.cdn.office.net
     - DOMAIN-SUFFIX,0x0.st
@@ -521,6 +522,7 @@ payload:
     - DOMAIN-SUFFIX,before.good-apps.co
     - DOMAIN-SUFFIX,bestfreecdn.com
     - DOMAIN-SUFFIX,bestjavcdn.com
+    - DOMAIN-SUFFIX,beta.eslint-react.xyz
     - DOMAIN-SUFFIX,betterstackcdn.com
     - DOMAIN-SUFFIX,bftuvip.com
     - DOMAIN-SUFFIX,bfzypic.com
@@ -1032,6 +1034,7 @@ payload:
     - DOMAIN-SUFFIX,cdn.onetime.dog
     - DOMAIN-SUFFIX,cdn.onfastspring.com
     - DOMAIN-SUFFIX,cdn.openai.com
+    - DOMAIN-SUFFIX,cdn.optimizely.com
     - DOMAIN-SUFFIX,cdn.osxdaily.com
     - DOMAIN-SUFFIX,cdn.paddle.com
     - DOMAIN-SUFFIX,cdn.pagefly.io
@@ -1125,6 +1128,7 @@ payload:
     - DOMAIN-SUFFIX,cdn.shoppinggives.com
     - DOMAIN-SUFFIX,cdn.sift.com
     - DOMAIN-SUFFIX,cdn.signalfx.com
+    - DOMAIN-SUFFIX,cdn.simpleicons.org
     - DOMAIN-SUFFIX,cdn.simplelocalize.io
     - DOMAIN-SUFFIX,cdn.simplesat.io
     - DOMAIN-SUFFIX,cdn.sitesearch360.com
@@ -1516,6 +1520,7 @@ payload:
     - DOMAIN-SUFFIX,connect.nosto.com
     - DOMAIN-SUFFIX,connectcache20.azureedge.net
     - DOMAIN-SUFFIX,connectivitycheck.android.com
+    - DOMAIN-SUFFIX,connectivitycheck.gstatic.com
     - DOMAIN-SUFFIX,consent-manager.ft.com
     - DOMAIN-SUFFIX,consent-notice.ft.com
     - DOMAIN-SUFFIX,consent.dw.com
@@ -1682,6 +1687,7 @@ payload:
     - DOMAIN-SUFFIX,do.featurebase.app
     - DOMAIN-SUFFIX,docker.io
     - DOMAIN-SUFFIX,dockerstatic.com
+    - DOMAIN-SUFFIX,docs.brew.sh
     - DOMAIN-SUFFIX,docs.mrchromebox.tech
     - DOMAIN-SUFFIX,docs.rs
     - DOMAIN-SUFFIX,documenter-assets.pstmn.io
@@ -1777,6 +1783,14 @@ payload:
     - DOMAIN-SUFFIX,emos.plurk.com
     - DOMAIN-SUFFIX,emotivecdn.io
     - DOMAIN-SUFFIX,emp.bbci.co.uk
+    - DOMAIN-SUFFIX,encrypted-tbn0.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-tbn1.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-tbn2.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-tbn3.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-vtbn0.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-vtbn1.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-vtbn2.gstatic.com
+    - DOMAIN-SUFFIX,encrypted-vtbn3.gstatic.com
     - DOMAIN-SUFFIX,ensighten.com
     - DOMAIN-SUFFIX,envato-static.com
     - DOMAIN-SUFFIX,envatousercontent.com
@@ -1943,6 +1957,7 @@ payload:
     - DOMAIN-SUFFIX,fonts.gishan.cc
     - DOMAIN-SUFFIX,fonts.googleapis.com
     - DOMAIN-SUFFIX,fonts.gsma.com
+    - DOMAIN-SUFFIX,fonts.gstatic.com
     - DOMAIN-SUFFIX,fonts.loox.io
     - DOMAIN-SUFFIX,fonts.mailerlite.com
     - DOMAIN-SUFFIX,fonts.net
@@ -2119,6 +2134,7 @@ payload:
     - DOMAIN-SUFFIX,hips.hearstapps.com
     - DOMAIN-SUFFIX,hits.b3log.org
     - DOMAIN-SUFFIX,hiveplayer-static.bamgrid.com
+    - DOMAIN-SUFFIX,hls-svod.itunes.apple.com
     - DOMAIN-SUFFIX,hls.hentaicity.com
     - DOMAIN-SUFFIX,home.integrate.com
     - DOMAIN-SUFFIX,hommec.com
@@ -2405,13 +2421,17 @@ payload:
     - DOMAIN-SUFFIX,images.wsjcommerce.net
     - DOMAIN-SUFFIX,images.wurstclient.net
     - DOMAIN-SUFFIX,images.youracclaim.com
+    - DOMAIN-SUFFIX,images1.cmp.optimizely.com
     - DOMAIN-SUFFIX,images1.vinted.net
     - DOMAIN-SUFFIX,images1.welcomesoftware.com
     - DOMAIN-SUFFIX,images10.newegg.com
+    - DOMAIN-SUFFIX,images2.cmp.optimizely.com
     - DOMAIN-SUFFIX,images2.giant-bicycles.com
     - DOMAIN-SUFFIX,images2.vudu.com
     - DOMAIN-SUFFIX,images2.welcomesoftware.com
+    - DOMAIN-SUFFIX,images3.cmp.optimizely.com
     - DOMAIN-SUFFIX,images3.welcomesoftware.com
+    - DOMAIN-SUFFIX,images4.cmp.optimizely.com
     - DOMAIN-SUFFIX,images4.welcomesoftware.com
     - DOMAIN-SUFFIX,images7.design-editor.com
     - DOMAIN-SUFFIX,images8.design-editor.com
@@ -2817,6 +2837,7 @@ payload:
     - DOMAIN-SUFFIX,lc.nssurge.com
     - DOMAIN-SUFFIX,ldstatic.com
     - DOMAIN-SUFFIX,learn-attachment.microsoft.com
+    - DOMAIN-SUFFIX,learn.optimizely.com
     - DOMAIN-SUFFIX,lecontent.sololearn.com
     - DOMAIN-SUFFIX,ledger-wp-website-s3-prd.ledger.com
     - DOMAIN-SUFFIX,legacy-us-images.foundryco.app
@@ -2898,6 +2919,7 @@ payload:
     - DOMAIN-SUFFIX,mapi.4kvm.net
     - DOMAIN-SUFFIX,maps-api-cdn.meteoblue.com
     - DOMAIN-SUFFIX,maps.geoapify.com
+    - DOMAIN-SUFFIX,maps.gstatic.com
     - DOMAIN-SUFFIX,maps.hereapi.com
     - DOMAIN-SUFFIX,maps.wikimedia.org
     - DOMAIN-SUFFIX,maps.wplace.live
@@ -3037,6 +3059,7 @@ payload:
     - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net
     - DOMAIN-SUFFIX,mesu.apple.com
     - DOMAIN-SUFFIX,meteorclient.com
+    - DOMAIN-SUFFIX,metric.gstatic.com
     - DOMAIN-SUFFIX,metrics.kapa.ai
     - DOMAIN-SUFFIX,metrics.manus.im
     - DOMAIN-SUFFIX,mfcimg.com
@@ -3847,6 +3870,7 @@ payload:
     - DOMAIN-SUFFIX,ss-domain.com
     - DOMAIN-SUFFIX,ss7.vzw.com
     - DOMAIN-SUFFIX,ssl-images-amazon.com
+    - DOMAIN-SUFFIX,ssl.gstatic.com
     - DOMAIN-SUFFIX,sso-static.razer.com
     - DOMAIN-SUFFIX,sstatic.net
     - DOMAIN-SUFFIX,st-eu.dynamicyield.com
@@ -4372,9 +4396,13 @@ payload:
     - DOMAIN-SUFFIX,t-assets.net
     - DOMAIN-SUFFIX,t.betterstack.com
     - DOMAIN-SUFFIX,t.nhentai.net
+    - DOMAIN-SUFFIX,t0.gstatic.com
+    - DOMAIN-SUFFIX,t1.gstatic.com
     - DOMAIN-SUFFIX,t1.picb.cc
+    - DOMAIN-SUFFIX,t2.gstatic.com
     - DOMAIN-SUFFIX,t2.nhentai.net
     - DOMAIN-SUFFIX,t2.picb.cc
+    - DOMAIN-SUFFIX,t3.gstatic.com
     - DOMAIN-SUFFIX,t3.picb.cc
     - DOMAIN-SUFFIX,t4.picb.cc
     - DOMAIN-SUFFIX,t8cdn.com
@@ -4834,6 +4862,7 @@ payload:
     - DOMAIN-SUFFIX,www.bbthat.com
     - DOMAIN-SUFFIX,www.envoyproxy.io
     - DOMAIN-SUFFIX,www.fumadocs.dev
+    - DOMAIN-SUFFIX,www.gstatic.com
     - DOMAIN-SUFFIX,www.pngmart.com
     - DOMAIN-SUFFIX,www.s81c.com
     - DOMAIN-SUFFIX,www.tbstat.com

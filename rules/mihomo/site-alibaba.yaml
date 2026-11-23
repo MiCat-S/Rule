@@ -3,6 +3,7 @@ payload:
     - DOMAIN,api.alibabacloud.com
     - DOMAIN,cn.alibabacloud.com
     - DOMAIN,status.alibabacloud.com
+    - DOMAIN,ykimg.alicdn.com
     - DOMAIN-SUFFIX,11222.cn
     - DOMAIN-SUFFIX,1688.com
     - DOMAIN-SUFFIX,25pp.com
@@ -459,6 +460,7 @@ payload:
     - DOMAIN-SUFFIX,yowhale.com
     - DOMAIN-SUFFIX,yunos-inc.com
     - DOMAIN-SUFFIX,yunos.com
+    - DOMAIN-SUFFIX,yunpan.aliyun.com
     - DOMAIN-SUFFIX,yushanfang.com
     - DOMAIN-SUFFIX,z.gds.cnzz.com
     - DOMAIN-SUFFIX,zhisheng.com

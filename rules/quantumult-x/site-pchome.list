@@ -1,4 +1,5 @@
 host,ecapi-pchome.cdn.hinet.net,proxy
+host,pchomeonline.com.tw,proxy
 host-suffix,ecimg.tw,proxy
 host-suffix,pchome.com.tw,proxy
 host-suffix,pchomeec.tw,proxy

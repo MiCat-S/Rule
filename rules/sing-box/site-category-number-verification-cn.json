@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -9,7 +9,8 @@
         "id6.me",
         "opencloud.wostore.cn"
       ],
-      "domain_suffix": "cmpassport.com"
+      "domain_suffix": "cmpassport.com",
+      "domain_regex": "^nis.+\\.10010\\.com$"
     }
   ]
 }

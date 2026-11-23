@@ -32,6 +32,7 @@ host-suffix,adsview.qq.com,proxy
 host-suffix,adsview2.qq.com,proxy
 host-suffix,adv.app.qq.com,proxy
 host-suffix,adver.qq.com,proxy
+host-suffix,aegis.qq.com,proxy
 host-suffix,aireads.cn,proxy
 host-suffix,aitransfy.com,proxy
 host-suffix,alloyteam.com,proxy
@@ -76,6 +77,7 @@ host-suffix,beacon.cdn.qq.com,proxy
 host-suffix,beacon.qq.com,proxy
 host-suffix,beaconcdn.qq.com,proxy
 host-suffix,binglianhuajianzhan.com,proxy
+host-suffix,bj.file.myqcloud.com,proxy
 host-suffix,bkapigw.com,proxy
 host-suffix,bkapps.com,proxy
 host-suffix,bkclouds.cc,proxy
@@ -86,6 +88,7 @@ host-suffix,bugly.qq.com,proxy
 host-suffix,build9s.io,proxy
 host-suffix,byodonline.com,proxy
 host-suffix,ca.file.myqcloud.com,proxy
+host-suffix,cd.file.myqcloud.com,proxy
 host-suffix,cdn-go.cn,proxy
 host-suffix,cdndoctor.com,proxy
 host-suffix,cdngot.com,proxy
@@ -117,10 +120,15 @@ host-suffix,codm.com,proxy
 host-suffix,computeinit.com,proxy
 host-suffix,comsenz.com,proxy
 host-suffix,coolsite.vip,proxy
+host-suffix,cosbj.myqcloud.com,proxy
 host-suffix,cosca.myqcloud.com,proxy
+host-suffix,coscd.myqcloud.com,proxy
 host-suffix,cosger.myqcloud.com,proxy
+host-suffix,cosgz.myqcloud.com,proxy
 host-suffix,coshk.myqcloud.com,proxy
 host-suffix,cossgp.myqcloud.com,proxy
+host-suffix,cossh.myqcloud.com,proxy
+host-suffix,costj.myqcloud.com,proxy
 host-suffix,dcloudlive.com,proxy
 host-suffix,dcloudlive.net,proxy
 host-suffix,dcloudsp.com,proxy
@@ -226,6 +234,7 @@ host-suffix,goto-game.mobi,proxy
 host-suffix,goto-game.net.cn,proxy
 host-suffix,goto-game.org,proxy
 host-suffix,gotolink.net,proxy
+host-suffix,gouhuo.qq.com,proxy
 host-suffix,govqcloud.com,proxy
 host-suffix,gsadds.com,proxy
 host-suffix,gtgres.com,proxy
@@ -233,6 +242,7 @@ host-suffix,gtimg.cn,proxy
 host-suffix,gtimg.com,proxy
 host-suffix,gtimg.com.cn,proxy
 host-suffix,gtm.pub,proxy
+host-suffix,gz.file.myqcloud.com,proxy
 host-suffix,happyhlddz.com,proxy
 host-suffix,haydaypop.cn,proxy
 host-suffix,hdyxgame.com,proxy
@@ -261,6 +271,7 @@ host-suffix,ispqcloud.com,proxy
 host-suffix,itopsdk.com,proxy
 host-suffix,ivweb.io,proxy
 host-suffix,jrzk.net.cn,proxy
+host-suffix,kg.qq.com,proxy
 host-suffix,kgimg.com,proxy
 host-suffix,kglink.cn,proxy
 host-suffix,koowo.cn,proxy
@@ -307,6 +318,7 @@ host-suffix,mszdld.com,proxy
 host-suffix,mszdld.net,proxy
 host-suffix,mting.info,proxy
 host-suffix,mtrace.qq.com,proxy
+host-suffix,music.qq.com,proxy
 host-suffix,my-imcloud.com,proxy
 host-suffix,my-qcloud.com,proxy
 host-suffix,myapp.com,proxy
@@ -402,7 +414,9 @@ host-suffix,report.tencentmusic.com,proxy
 host-suffix,rmonitor.qq.com,proxy
 host-suffix,rmwxgame.com,proxy
 host-suffix,roblox.cn,proxy
+host-suffix,roblox.qq.com,proxy
 host-suffix,robloxdev.cn,proxy
+host-suffix,roco.qq.com,proxy
 host-suffix,rongshuxia.com,proxy
 host-suffix,rtx.com.cn,proxy
 host-suffix,rumt-sg.com,proxy
@@ -424,6 +438,7 @@ host-suffix,sgp.file.myqcloud.com,proxy
 host-suffix,sgtmos.com,proxy
 host-suffix,sgyeyou.com,proxy
 host-suffix,sgyouxi.com,proxy
+host-suffix,sh.file.myqcloud.com,proxy
 host-suffix,skydweller.cn,proxy
 host-suffix,smtcdns.com,proxy
 host-suffix,smtcdns.net,proxy
@@ -599,6 +614,7 @@ host-suffix,timibase.com,proxy
 host-suffix,timmerse.com,proxy
 host-suffix,tingbook.com,proxy
 host-suffix,tingmall.com,proxy
+host-suffix,tj.file.myqcloud.com,proxy
 host-suffix,tjstats.com,proxy
 host-suffix,tlivecdn.com,proxy
 host-suffix,tlivemcdn.com,proxy
@@ -671,6 +687,7 @@ host-suffix,xs.cn,proxy
 host-suffix,xs8.cn,proxy
 host-suffix,xxsy.net,proxy
 host-suffix,xxsypro.com,proxy
+host-suffix,y.qq.com,proxy
 host-suffix,yeyousg.com,proxy
 host-suffix,yidianliulan.cn,proxy
 host-suffix,yidianliulan.com,proxy

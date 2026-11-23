@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -8,7 +8,8 @@
         "hotstar.com",
         "hotstarext.com",
         "hsprepack.akamaized.net"
-      ]
+      ],
+      "domain_regex": "^hses[1-7]?\\.akamaized\\.net$"
     }
   ]
 }

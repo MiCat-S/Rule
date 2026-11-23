@@ -35,6 +35,7 @@ payload:
     - DOMAIN-SUFFIX,apdcdn.com
     - DOMAIN-SUFFIX,apdcdn.net
     - DOMAIN-SUFFIX,apigwtencent.com
+    - DOMAIN-SUFFIX,bj.file.myqcloud.com
     - DOMAIN-SUFFIX,bkapigw.com
     - DOMAIN-SUFFIX,bkapps.com
     - DOMAIN-SUFFIX,bkclouds.cc
@@ -42,6 +43,7 @@ payload:
     - DOMAIN-SUFFIX,build9s.io
     - DOMAIN-SUFFIX,byodonline.com
     - DOMAIN-SUFFIX,ca.file.myqcloud.com
+    - DOMAIN-SUFFIX,cd.file.myqcloud.com
     - DOMAIN-SUFFIX,cdn-go.cn
     - DOMAIN-SUFFIX,cdndoctor.com
     - DOMAIN-SUFFIX,cdngot.com
@@ -60,10 +62,15 @@ payload:
     - DOMAIN-SUFFIX,computeinit.com
     - DOMAIN-SUFFIX,comsenz.com
     - DOMAIN-SUFFIX,coolsite.vip
+    - DOMAIN-SUFFIX,cosbj.myqcloud.com
     - DOMAIN-SUFFIX,cosca.myqcloud.com
+    - DOMAIN-SUFFIX,coscd.myqcloud.com
     - DOMAIN-SUFFIX,cosger.myqcloud.com
+    - DOMAIN-SUFFIX,cosgz.myqcloud.com
     - DOMAIN-SUFFIX,coshk.myqcloud.com
     - DOMAIN-SUFFIX,cossgp.myqcloud.com
+    - DOMAIN-SUFFIX,cossh.myqcloud.com
+    - DOMAIN-SUFFIX,costj.myqcloud.com
     - DOMAIN-SUFFIX,dcloudlive.com
     - DOMAIN-SUFFIX,dcloudlive.net
     - DOMAIN-SUFFIX,dcloudsp.com
@@ -125,6 +132,7 @@ payload:
     - DOMAIN-SUFFIX,govqcloud.com
     - DOMAIN-SUFFIX,gsadds.com
     - DOMAIN-SUFFIX,gtm.pub
+    - DOMAIN-SUFFIX,gz.file.myqcloud.com
     - DOMAIN-SUFFIX,hk.file.myqcloud.com
     - DOMAIN-SUFFIX,hr-welink.com
     - DOMAIN-SUFFIX,idcgcloudcs.com
@@ -203,6 +211,7 @@ payload:
     - DOMAIN-SUFFIX,sa-saopaulo.tencentcos.com.cn
     - DOMAIN-SUFFIX,serverlesscloud.cn
     - DOMAIN-SUFFIX,sgp.file.myqcloud.com
+    - DOMAIN-SUFFIX,sh.file.myqcloud.com
     - DOMAIN-SUFFIX,smtcdns.com
     - DOMAIN-SUFFIX,smtcdns.net
     - DOMAIN-SUFFIX,spcdntip.com
@@ -318,6 +327,7 @@ payload:
     - DOMAIN-SUFFIX,tidaas.com
     - DOMAIN-SUFFIX,timatrix.com.cn
     - DOMAIN-SUFFIX,timmerse.com
+    - DOMAIN-SUFFIX,tj.file.myqcloud.com
     - DOMAIN-SUFFIX,tlivecdn.com
     - DOMAIN-SUFFIX,tlivemcdn.com
     - DOMAIN-SUFFIX,tlivepush.com

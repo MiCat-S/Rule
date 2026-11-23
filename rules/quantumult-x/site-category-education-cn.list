@@ -1,3 +1,5 @@
+host,moocs.unipus.cn,proxy
+host,opencourse.pku.edu.cn,proxy
 host,study.163.com,proxy
 host-suffix,100tal.com,proxy
 host-suffix,17zuoye.cn,proxy

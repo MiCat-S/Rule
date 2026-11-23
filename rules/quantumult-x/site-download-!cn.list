@@ -62,6 +62,7 @@ host-suffix,artfiles.org,proxy
 host-suffix,artifacts.electronjs.org,proxy
 host-suffix,artifacts.nixos.org,proxy
 host-suffix,artifacts.ui.com,proxy
+host-suffix,assets-production.packagecloud.io,proxy
 host-suffix,assets-tcpviewer.proxyman.com,proxy
 host-suffix,assets.dataflare.app,proxy
 host-suffix,assets1.xboxlive.com,proxy
@@ -146,6 +147,7 @@ host-suffix,ciscobinary.openh264.org,proxy
 host-suffix,cloud-object-storage.appdomain.cloud,proxy
 host-suffix,cloud.daporkchop.net,proxy
 host-suffix,cloudflare.docker.com,proxy
+host-suffix,cloudflare.f-droid.org,proxy
 host-suffix,cloudflaremirrors.com,proxy
 host-suffix,cloudflarestorage.com,proxy
 host-suffix,cloudfront.debian.net,proxy
@@ -327,6 +329,8 @@ host-suffix,dl.motrix.app,proxy
 host-suffix,dl.nssurge.com,proxy
 host-suffix,dl.nwjs.io,proxy
 host-suffix,dl.orangefox.download,proxy
+host-suffix,dl.pikpak.io,proxy
+host-suffix,dl.pikpak.site,proxy
 host-suffix,dl.playstation.net,proxy
 host-suffix,dl.pstmn.io,proxy
 host-suffix,dl.snipaste.com,proxy
@@ -588,6 +592,7 @@ host-suffix,ftp.meisei-u.ac.jp,proxy
 host-suffix,ftp.mirror.tw,proxy
 host-suffix,ftp.mpi-inf.mpg.de,proxy
 host-suffix,ftp.mpi-sb.mpg.de,proxy
+host-suffix,ftp.muug.ca,proxy
 host-suffix,ftp.nara.wide.ad.jp,proxy
 host-suffix,ftp.nc.debian.org,proxy
 host-suffix,ftp.nl.debian.org,proxy
@@ -704,6 +709,7 @@ host-suffix,http.krfoss.org,proxy
 host-suffix,httpd-mirror.sergal.org,proxy
 host-suffix,i18n.prismlauncher.org,proxy
 host-suffix,index.golang.org,proxy
+host-suffix,index.rubygems.org,proxy
 host-suffix,install.virtfusion.net,proxy
 host-suffix,invent.kde.org,proxy
 host-suffix,ir.ubuntu.sindad.cloud,proxy
@@ -1474,6 +1480,7 @@ host-suffix,repo.gradle.org,proxy
 host-suffix,repo.hex.pm,proxy
 host-suffix,repo.ialab.dsu.edu,proxy
 host-suffix,repo.ifca.es,proxy
+host-suffix,repo.jing.rocks,proxy
 host-suffix,repo.jztkft.hu,proxy
 host-suffix,repo.linuxmirrors.ir,proxy
 host-suffix,repo.maven.apache.org,proxy
@@ -1954,6 +1961,7 @@ host-suffix,vfat.classicreload.com,proxy
 host-suffix,vn-mirrors.techhost.vn,proxy
 host-suffix,vn-mirrors.vhost.vn,proxy
 host-suffix,vultrobjects.com,proxy
+host-suffix,worldwide.omtmapupdate.garmin.com,proxy
 host-suffix,wup.eshop.nintendo.net,proxy
 host-suffix,wup.shop.nintendo.net,proxy
 host-suffix,www-ftp.lip6.fr,proxy

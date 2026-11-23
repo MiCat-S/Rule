@@ -61,8 +61,10 @@ payload:
     - DOMAIN,api.dashlytrack.app
     - DOMAIN,api.mindbox.cloud
     - DOMAIN,api.mindbox.ru
+    - DOMAIN,arenda.yandex.ru
     - DOMAIN,b2.mail.ru
     - DOMAIN,beginners-adv.ozon.ru
+    - DOMAIN,bilet.nspk.ru
     - DOMAIN,bs.mail.ru
     - DOMAIN,clck.yandex.com
     - DOMAIN,clck.yandex.net
@@ -95,6 +97,8 @@ payload:
     - DOMAIN,dnl-18.geo.kaspersky.com
     - DOMAIN,dnl-19.geo.kaspersky.com
     - DOMAIN,edge.geo.kaspersky.com
+    - DOMAIN,edu.tinkoff.ru
+    - DOMAIN,education.tbank.ru
     - DOMAIN,error-tracking.megamarket.tech
     - DOMAIN,google-analytics-suite.ozon.ru
     - DOMAIN,informer.yandex.ru
@@ -134,6 +138,8 @@ payload:
     - DOMAIN,mdr.ksn.kaspersky-labs.com
     - DOMAIN,metrics.21-school.ru
     - DOMAIN,metrika.kontur.ru
+    - DOMAIN,metro.spb.ru
+    - DOMAIN,mos.transport.vtb.ru
     - DOMAIN,mvideo.edna.io
     - DOMAIN,new-adv.ozon.ru
     - DOMAIN,p00.upd.kaspersky.com
@@ -158,6 +164,7 @@ payload:
     - DOMAIN,p19.upd.kaspersky.com
     - DOMAIN,pixel.rustore.ru
     - DOMAIN,pixel.yandex.com
+    - DOMAIN,podorozhnik.spb.ru
     - DOMAIN,prodvizhenie-adv.ozon.ru
     - DOMAIN,questions-adv.ozon.ru
     - DOMAIN,r0.mail.ru
@@ -202,6 +209,8 @@ payload:
     - DOMAIN,sentry.wb.ru
     - DOMAIN,sentry.x5.ru
     - DOMAIN,srch-telemeter10.g.smailru.net
+    - DOMAIN,st-ok-pts.cdn-vk.ru
+    - DOMAIN,st-ok.cdn-vk.ru
     - DOMAIN,stacks.vk-portal.net
     - DOMAIN,stats.avito.ru
     - DOMAIN,stats.dahlmessenger.com
@@ -211,8 +220,10 @@ payload:
     - DOMAIN,stats.vk-portal.net
     - DOMAIN,t.mail.ru
     - DOMAIN,target.vk.com
+    - DOMAIN,taxi.yandex.ru
     - DOMAIN,top-staging.mail.ru
     - DOMAIN,tracing-http.megamarket.tech
+    - DOMAIN,transport.mos.ru
     - DOMAIN,visor.sberbank.ru
     - DOMAIN,web-analytics.wildberries.ru
     - DOMAIN,whiteline.mail.ru
@@ -289,6 +300,9 @@ payload:
     - DOMAIN-SUFFIX,alfabank.st
     - DOMAIN-SUFFIX,alfadirect.ru
     - DOMAIN-SUFFIX,algoritmika.org
+    - DOMAIN-SUFFIX,alice.yandex.net
+    - DOMAIN-SUFFIX,alice.yandex.ru
+    - DOMAIN-SUFFIX,alicepro.yandex.ru
     - DOMAIN-SUFFIX,alt-ad.mail.ru
     - DOMAIN-SUFFIX,altai.ru
     - DOMAIN-SUFFIX,altaiobr04.ru
@@ -363,6 +377,7 @@ payload:
     - DOMAIN-SUFFIX,bank-arzamas.ru
     - DOMAIN-SUFFIX,bank-credit-suisse-moscow.ru
     - DOMAIN-SUFFIX,bank-hlynov.ru
+    - DOMAIN-SUFFIX,bank.yandex.ru
     - DOMAIN-SUFFIX,bank131.com
     - DOMAIN-SUFFIX,bank131.ru
     - DOMAIN-SUFFIX,bankermak.ru
@@ -623,6 +638,7 @@ payload:
     - DOMAIN-SUFFIX,eligens.io
     - DOMAIN-SUFFIX,emb.ru
     - DOMAIN-SUFFIX,emias.info
+    - DOMAIN-SUFFIX,emias.mos.ru
     - DOMAIN-SUFFIX,emias.ru
     - DOMAIN-SUFFIX,energobank.ru
     - DOMAIN-SUFFIX,energotransbank.com
@@ -665,6 +681,7 @@ payload:
     - DOMAIN-SUFFIX,fasten.ru
     - DOMAIN-SUFFIX,ferra.ru
     - DOMAIN-SUFFIX,finambank.ru
+    - DOMAIN-SUFFIX,finance.ozon.ru
     - DOMAIN-SUFFIX,finstarbank.ru
     - DOMAIN-SUFFIX,finuslugi.ru
     - DOMAIN-SUFFIX,fivepost.ru
@@ -727,6 +744,7 @@ payload:
     - DOMAIN-SUFFIX,goicq.org
     - DOMAIN-SUFFIX,gorodpay.ru
     - DOMAIN-SUFFIX,gorzdrav.org
+    - DOMAIN-SUFFIX,gorzdrav.spb.ru
     - DOMAIN-SUFFIX,gosdolgi.ru
     - DOMAIN-SUFFIX,goskey.ru
     - DOMAIN-SUFFIX,gosuslugi.ru
@@ -944,6 +962,7 @@ payload:
     - DOMAIN-SUFFIX,khv.ru
     - DOMAIN-SUFFIX,killercb.ru
     - DOMAIN-SUFFIX,kinescopecdn.net
+    - DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net
     - DOMAIN-SUFFIX,kinopoisk.ru
     - DOMAIN-SUFFIX,kinorium.com
     - DOMAIN-SUFFIX,kion.ru
@@ -960,6 +979,7 @@ payload:
     - DOMAIN-SUFFIX,koshelek.app
     - DOMAIN-SUFFIX,koshelev-bank.ru
     - DOMAIN-SUFFIX,kostroma.ru
+    - DOMAIN-SUFFIX,kp.yandex.net
     - DOMAIN-SUFFIX,krasnodar.su
     - DOMAIN-SUFFIX,krasnoeibeloe.ru
     - DOMAIN-SUFFIX,krasnoyarsk.ru
@@ -1177,6 +1197,7 @@ payload:
     - DOMAIN-SUFFIX,oknovrossiu.ru
     - DOMAIN-SUFFIX,okolo.app
     - DOMAIN-SUFFIX,oktech.ru
+    - DOMAIN-SUFFIX,oms.karelia.ru
     - DOMAIN-SUFFIX,omsk.ru
     - DOMAIN-SUFFIX,on-media.ru
     - DOMAIN-SUFFIX,oneme.ru
@@ -1304,6 +1325,7 @@ payload:
     - DOMAIN-SUFFIX,rabbitcounter.com
     - DOMAIN-SUFFIX,rabota.by
     - DOMAIN-SUFFIX,radar.imgsmail.ru
+    - DOMAIN-SUFFIX,radiosputnik.ria.ru
     - DOMAIN-SUFFIX,radiosputnik.ru
     - DOMAIN-SUFFIX,raiffeisen.ru
     - DOMAIN-SUFFIX,rambler.ru

@@ -87,6 +87,7 @@ payload:
     - DOMAIN,scholar.l.google.com
     - DOMAIN,t21.nikkei.co.jp
     - DOMAIN,t21ipau.nikkei.co.jp
+    - DOMAIN,ulrichsweb.serialssolutions.com
     - DOMAIN,wrds-www.wharton.upenn.edu
     - DOMAIN-SUFFIX,1lib.cloud
     - DOMAIN-SUFFIX,1lib.cz
@@ -167,17 +168,20 @@ payload:
     - DOMAIN-SUFFIX,brill.com
     - DOMAIN-SUFFIX,bvdinfo.com
     - DOMAIN-SUFFIX,cairn.info
+    - DOMAIN-SUFFIX,cam.ac.uk
     - DOMAIN-SUFFIX,cambridge.org
     - DOMAIN-SUFFIX,cambridgedigital.net
     - DOMAIN-SUFFIX,cambridgemaths.org
     - DOMAIN-SUFFIX,cambridgeschoolshakespeare.com
     - DOMAIN-SUFFIX,capitaliq.com
     - DOMAIN-SUFFIX,cas.org
+    - DOMAIN-SUFFIX,ccdc.cam.ac.uk
     - DOMAIN-SUFFIX,ceicdata.com
     - DOMAIN-SUFFIX,cell.com
     - DOMAIN-SUFFIX,chemnetbase.com
     - DOMAIN-SUFFIX,choicereviews.org
     - DOMAIN-SUFFIX,cios.org
+    - DOMAIN-SUFFIX,cityu.edu.hk
     - DOMAIN-SUFFIX,cityu.hk
     - DOMAIN-SUFFIX,clarivate.com
     - DOMAIN-SUFFIX,clinicalkey.com
@@ -186,7 +190,9 @@ payload:
     - DOMAIN-SUFFIX,computer.org
     - DOMAIN-SUFFIX,computingreviews.com
     - DOMAIN-SUFFIX,comsoc.org
+    - DOMAIN-SUFFIX,cpce-polyu.edu.hk
     - DOMAIN-SUFFIX,csrankings.org
+    - DOMAIN-SUFFIX,cuhk.edu.hk
     - DOMAIN-SUFFIX,cuhk.hk
     - DOMAIN-SUFFIX,datasheets360.com
     - DOMAIN-SUFFIX,de1lib.org
@@ -200,6 +206,7 @@ payload:
     - DOMAIN-SUFFIX,ebscohost.com
     - DOMAIN-SUFFIX,edu.hk
     - DOMAIN-SUFFIX,edu.ir
+    - DOMAIN-SUFFIX,eduhk.edu.hk
     - DOMAIN-SUFFIX,eduhk.hk
     - DOMAIN-SUFFIX,electrochem.org
     - DOMAIN-SUFFIX,elgaronline.com
@@ -233,10 +240,16 @@ payload:
     - DOMAIN-SUFFIX,highwirepress.com
     - DOMAIN-SUFFIX,hindawi.com
     - DOMAIN-SUFFIX,hk1lib.org
+    - DOMAIN-SUFFIX,hkbu.edu.hk
     - DOMAIN-SUFFIX,hkbu.hk
+    - DOMAIN-SUFFIX,hkcc-polyu.edu.hk
+    - DOMAIN-SUFFIX,hku.edu.hk
     - DOMAIN-SUFFIX,hku.hk
+    - DOMAIN-SUFFIX,hkust.edu.hk
     - DOMAIN-SUFFIX,hkust.hk
     - DOMAIN-SUFFIX,hotcrp.com
+    - DOMAIN-SUFFIX,iau.ac.ir
+    - DOMAIN-SUFFIX,ic.ac.uk
     - DOMAIN-SUFFIX,icevirtuallibrary.com
     - DOMAIN-SUFFIX,icsd.fiz-karlsruhe.de
     - DOMAIN-SUFFIX,ieee-aess.org
@@ -279,6 +292,7 @@ payload:
     - DOMAIN-SUFFIX,ieeeusa.org
     - DOMAIN-SUFFIX,igi-global.com
     - DOMAIN-SUFFIX,igpublish.com
+    - DOMAIN-SUFFIX,imperial.ac.uk
     - DOMAIN-SUFFIX,imperialbusiness.school
     - DOMAIN-SUFFIX,infolinker.com.tw
     - DOMAIN-SUFFIX,informs.org
@@ -307,6 +321,8 @@ payload:
     - DOMAIN-SUFFIX,libsolutions.domains
     - DOMAIN-SUFFIX,libsolutions.net
     - DOMAIN-SUFFIX,literatumonline.com
+    - DOMAIN-SUFFIX,liv.ac.uk
+    - DOMAIN-SUFFIX,liverpool.ac.uk
     - DOMAIN-SUFFIX,livinno.org
     - DOMAIN-SUFFIX,ma1lib.org
     - DOMAIN-SUFFIX,mdpi.com
@@ -336,6 +352,7 @@ payload:
     - DOMAIN-SUFFIX,oup.com
     - DOMAIN-SUFFIX,ouplaw.com
     - DOMAIN-SUFFIX,ovid.com
+    - DOMAIN-SUFFIX,ox.ac.uk
     - DOMAIN-SUFFIX,oxfordaasc.com
     - DOMAIN-SUFFIX,oxfordartonline.com
     - DOMAIN-SUFFIX,oxfordbibliographies.com
@@ -357,6 +374,7 @@ payload:
     - DOMAIN-SUFFIX,physiology.org
     - DOMAIN-SUFFIX,plos.org
     - DOMAIN-SUFFIX,pnas.org
+    - DOMAIN-SUFFIX,polyu.edu.hk
     - DOMAIN-SUFFIX,polyu.hk
     - DOMAIN-SUFFIX,princeton.edu
     - DOMAIN-SUFFIX,projecteuclid.org
@@ -403,6 +421,7 @@ payload:
     - DOMAIN-SUFFIX,singlelogin.re
     - DOMAIN-SUFFIX,singlelogin.site
     - DOMAIN-SUFFIX,sipriyearbook.org
+    - DOMAIN-SUFFIX,speed-polyu.edu.hk
     - DOMAIN-SUFFIX,spiedigitallibrary.org
     - DOMAIN-SUFFIX,springer.com
     - DOMAIN-SUFFIX,springerlink.com
@@ -439,6 +458,7 @@ payload:
     - DOMAIN-SUFFIX,wkap.nl
     - DOMAIN-SUFFIX,wolterskluwer.com
     - DOMAIN-SUFFIX,worldscientific.com
+    - DOMAIN-SUFFIX,xn----fr0b94b15d2ue8q7a1o3e.xn--wcvs22d.xn--j6w193g
     - DOMAIN-SUFFIX,xn--fiq80y.hk
     - DOMAIN-SUFFIX,xn--fiq80y.xn--j6w193g
     - DOMAIN-SUFFIX,xn--fiq80y3xbiwr.hk

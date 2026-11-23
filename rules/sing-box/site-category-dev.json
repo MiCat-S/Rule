@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -21,8 +21,10 @@
         "cdn2.apple-mapkit.com",
         "cdn3.apple-mapkit.com",
         "cdn4.apple-mapkit.com",
+        "copilot-proxy.githubusercontent.com",
         "copilot-telemetry-service.githubusercontent.com",
         "copilot-telemetry.githubusercontent.com",
+        "copilot-workspace.githubnext.com",
         "copilotprodattachments.blob.core.windows.net",
         "crashlyticsreports-pa.googleapis.com",
         "d29vzk4ow07wi7.cloudfront.net",
@@ -57,6 +59,8 @@
         "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
         "github-production-user-asset-6210df.s3.amazonaws.com",
         "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        "homebrew.bintray.com",
+        "nix-community.github.io",
         "notary-submissions-prod.s3-accelerate.amazonaws.com",
         "notary-submissions-prod.s3.us-west-2.amazonaws.com",
         "p-events-delivery.akamaized.net",
@@ -325,6 +329,7 @@
         "grafana.net",
         "graphengine.io",
         "grazie.ai",
+        "grazie.aws.intellij.net",
         "greenend.org.uk",
         "hacklang.org",
         "hashicorp.com",
@@ -491,6 +496,7 @@
         "pcre.org",
         "perf-events.cloud.unity3d.com",
         "perf.cloud.unity3d.com",
+        "perl.apache.org",
         "perl.org",
         "phantomjs.org",
         "php.net",
@@ -536,8 +542,11 @@
         "redis.io",
         "redislabs.com",
         "regex101.com",
+        "registry.gitlab.com",
+        "registry.k8s.io",
         "remirepo.net",
         "renderingtoolkit.org",
+        "replit.com",
         "repo.new",
         "researchandcare.org",
         "researchkit.cn",
@@ -624,6 +633,7 @@
         "timestamp.apple.com",
         "tmimgcdn.com",
         "topcoder.com",
+        "tortoisegit.org",
         "ubuntu-touch.io",
         "ubuntu.com",
         "ubuntu.net",
@@ -696,7 +706,8 @@
         "youtrack.cloud",
         "ziglang.org",
         "zsh.org"
-      ]
+      ],
+      "domain_regex": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
     }
   ]
 }

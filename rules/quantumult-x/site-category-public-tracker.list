@@ -18,6 +18,7 @@ host,a.leopard-raws.org,proxy
 host,aboutbeautifulgallopinghorsesinthegreenpasture.online,proxy
 host,academic-p2p.appspot.com,proxy
 host,aegir.sexy,proxy
+host,all4nothin.net,proxy
 host,alltorrents.net,proxy
 host,amigacity.xyz,proxy
 host,anidex.moe,proxy
@@ -76,6 +77,7 @@ host,denis.stalker.upeer.me,proxy
 host,deviloid.net,proxy
 host,ed2k.vip,proxy
 host,ehtracker.org,proxy
+host,elitezones.ro,proxy
 host,epider.me,proxy
 host,evan.im,proxy
 host,exodus.desync.com,proxy
@@ -84,6 +86,7 @@ host,extracker.dahrkael.net,proxy
 host,fh2.cmp-gaming.com,proxy
 host,finbytes.org,proxy
 host,free.publictracker.xyz,proxy
+host,freerainbowtables.com,proxy
 host,funfile.org,proxy
 host,git.vulnix.sh,proxy
 host,h4.trakx.nibba.trade,proxy
@@ -109,6 +112,8 @@ host,mixfiend.com,proxy
 host,moonburrow.club,proxy
 host,movies.zsw.ca,proxy
 host,music-torrent.net,proxy
+host,mvgforumtracker.mvgroup.org,proxy
+host,mvgroup.org,proxy
 host,new-line.net,proxy
 host,nyaa.tracker.wf,proxy
 host,odd-hd.fr,proxy
@@ -342,6 +347,7 @@ host,tracker.thinelephant.org,proxy
 host,tracker.tiny-vps.com,proxy
 host,tracker.tntvillage.scambioetico.org,proxy
 host,tracker.token.ro,proxy
+host,tracker.torrent.eu.org,proxy
 host,tracker.torrentbytes.net,proxy
 host,tracker.torrentleech.org,proxy
 host,tracker.torrentsnows.com,proxy

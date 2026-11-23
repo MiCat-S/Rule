@@ -1,8 +1,11 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
-      "domain": "fbcdn-a.akamaihd.net",
+      "domain": [
+        "developers.facebook.com",
+        "fbcdn-a.akamaihd.net"
+      ],
       "domain_suffix": [
         "aboutfacebook.com",
         "accessfacebookfromschool.com",

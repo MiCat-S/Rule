@@ -47,6 +47,9 @@ payload:
     - DOMAIN-SUFFIX,icloudsecure.net
     - DOMAIN-SUFFIX,icloudsetup.com
     - DOMAIN-SUFFIX,ios-icloud.com
+    - DOMAIN-SUFFIX,mask-api.icloud.com
+    - DOMAIN-SUFFIX,mask-h2.icloud.com
+    - DOMAIN-SUFFIX,mask.icloud.com
     - DOMAIN-SUFFIX,me.com
     - DOMAIN-SUFFIX,myicloud.net
     - DOMAIN-SUFFIX,mylcloud.net

@@ -1,6 +1,10 @@
 host-suffix,cht.com.tw,proxy
 host-suffix,chtf.org.tw,proxy
+host-suffix,eca.hinet.net,proxy
 host-suffix,emome.net,proxy
 host-suffix,gtlsca.nat.gov.tw,proxy
 host-suffix,hinet.net,proxy
+host-suffix,pki.hinet.net,proxy
+host-suffix,publicca.hinet.net,proxy
+host-suffix,tls.hinet.net,proxy
 host-suffix,xuite.net,proxy

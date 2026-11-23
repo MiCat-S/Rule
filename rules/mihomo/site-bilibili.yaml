@@ -1,4 +1,5 @@
 payload:
+    - DOMAIN,manga.bilibili.com
     - DOMAIN,upos-hz-mirrorakam.akamaized.net
     - DOMAIN-SUFFIX,b23.tv
     - DOMAIN-SUFFIX,bili22.cn

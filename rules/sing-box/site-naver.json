@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -16,6 +16,7 @@
         "line-scdn.net",
         "line.biz",
         "line.me",
+        "line.naver.jp",
         "linecorp.com",
         "linefriends.com",
         "linefriends.com.tw",

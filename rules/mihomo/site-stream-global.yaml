@@ -2,6 +2,7 @@ payload:
     - DOMAIN,abematv.akamaized.net
     - DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
     - DOMAIN,aod-pod-uk-live.akamaized.net
+    - DOMAIN,api-p.videomarket.jp
     - DOMAIN,api.viu.now.com
     - DOMAIN,apple-tv-plus-press.apple.com
     - DOMAIN,as-dash-uk-live.akamaized.net
@@ -15,13 +16,18 @@ payload:
     - DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
     - DOMAIN,ds-linear-abematv.akamaized.net
     - DOMAIN,ds-vod-abematv.akamaized.net
+    - DOMAIN,espn.api.edge.bamgrid.com
     - DOMAIN,espn.hb.omtrdc.net
     - DOMAIN,espndotcom.tt.omtrdc.net
     - DOMAIN,foxnewsplayer-a.akamaihd.net
+    - DOMAIN,gamer-cds.cdn.hinet.net
+    - DOMAIN,gamer2-cds.cdn.hinet.net
     - DOMAIN,hls-amt.itunes.apple.com
     - DOMAIN,hls.itunes.apple.com
+    - DOMAIN,hulu.playback.edge.bamgrid.com
     - DOMAIN,itvpnpmobile-a.akamaihd.net
     - DOMAIN,linear-abematv.akamaized.net
+    - DOMAIN,linear.tv.apple.com
     - DOMAIN,np-edge.itunes.apple.com
     - DOMAIN,ocvideo.apple.com
     - DOMAIN,play-edge.itunes.apple.com
@@ -48,6 +54,10 @@ payload:
     - DOMAIN-SUFFIX,20thcenturystudios.com.br
     - DOMAIN-SUFFIX,20thcenturystudios.jp
     - DOMAIN-SUFFIX,4gtv.tv
+    - DOMAIN-SUFFIX,4gtvfreepc-cds.cdn.hinet.net
+    - DOMAIN-SUFFIX,4gtvfreepcvod-cds.cdn.hinet.net
+    - DOMAIN-SUFFIX,4gtvpc-cds.cdn.hinet.net
+    - DOMAIN-SUFFIX,4gtvpcvod-cds.cdn.hinet.net
     - DOMAIN-SUFFIX,71.am
     - DOMAIN-SUFFIX,71edge.com
     - DOMAIN-SUFFIX,abc-studios.com
@@ -71,6 +81,7 @@ payload:
     - DOMAIN-SUFFIX,amebaownd.com
     - DOMAIN-SUFFIX,amebaowndme.com
     - DOMAIN-SUFFIX,ameblo.jp
+    - DOMAIN-SUFFIX,ana.video.friday.tw
     - DOMAIN-SUFFIX,animestore.docomo.ne.jp
     - DOMAIN-SUFFIX,atv-ext-eu.amazon.com
     - DOMAIN-SUFFIX,atv-ext-fe.amazon.com
@@ -256,6 +267,7 @@ payload:
     - DOMAIN-SUFFIX,espn.net
     - DOMAIN-SUFFIX,espncdn.com
     - DOMAIN-SUFFIX,espnqa.com
+    - DOMAIN-SUFFIX,fanza.jp
     - DOMAIN-SUFFIX,fast.com
     - DOMAIN-SUFFIX,findyourlimits.com
     - DOMAIN-SUFFIX,forthethrone.com
@@ -474,6 +486,7 @@ payload:
     - DOMAIN-SUFFIX,nomadlandmovie.ch
     - DOMAIN-SUFFIX,nowe.com
     - DOMAIN-SUFFIX,nowestatic.com
+    - DOMAIN-SUFFIX,ntd-tgc.cdn.hinet.net
     - DOMAIN-SUFFIX,originalhulu.com
     - DOMAIN-SUFFIX,overcast.fm
     - DOMAIN-SUFFIX,pandora.com
@@ -525,6 +538,10 @@ payload:
     - DOMAIN-SUFFIX,spaindisney.com
     - DOMAIN-SUFFIX,star-brasil.com
     - DOMAIN-SUFFIX,star-latam.com
+    - DOMAIN-SUFFIX,star.api.edge.bamgrid.com
+    - DOMAIN-SUFFIX,star.connections.edge.bamgrid.com
+    - DOMAIN-SUFFIX,star.content.edge.bamgrid.com
+    - DOMAIN-SUFFIX,star.playback.edge.bamgrid.com
     - DOMAIN-SUFFIX,starott.com
     - DOMAIN-SUFFIX,starplus.com
     - DOMAIN-SUFFIX,starwars.com
@@ -533,6 +550,7 @@ payload:
     - DOMAIN-SUFFIX,stream.ne.jp
     - DOMAIN-SUFFIX,streamingdisney.net
     - DOMAIN-SUFFIX,telasa.jp
+    - DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net
     - DOMAIN-SUFFIX,thehulubraintrust.com
     - DOMAIN-SUFFIX,themarvelexperiencetour.com
     - DOMAIN-SUFFIX,thestationbymaker.com
@@ -746,3 +764,9 @@ payload:
     - DOMAIN-SUFFIX,youtubemobilesupport.com
     - DOMAIN-SUFFIX,yt.be
     - DOMAIN-SUFFIX,ytimg.com
+    - DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+    - DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+    - DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+    - DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+    - DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
+    - DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$

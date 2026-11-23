@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
         "ads-twitter.com",
         "cms-twdigitalassets.com",
         "grok.com",
+        "grok.x.com",
         "grokbot.com",
         "grokipedia.com",
         "periscope.tv",

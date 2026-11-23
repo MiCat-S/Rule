@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -29,7 +29,8 @@
         "openai.org",
         "sora.com",
         "turn.livekit.cloud"
-      ]
+      ],
+      "domain_regex": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
     }
   ]
 }

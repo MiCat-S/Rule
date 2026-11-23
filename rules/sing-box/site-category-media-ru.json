@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -68,6 +68,7 @@
         "pravoslavie.ru",
         "premiumlive.site",
         "pressria.ru",
+        "radiosputnik.ria.ru",
         "radiosputnik.ru",
         "rambler.ru",
         "rbth.com",

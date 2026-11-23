@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -40,6 +40,11 @@
         "xboxlive.cn",
         "xn--mts47c3w9b1qr.cn",
         "yostar.cn"
+      ],
+      "domain_regex": [
+        "^.+-mihayo\\.akamaized\\.net$",
+        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
       ]
     }
   ]

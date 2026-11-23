@@ -1,3 +1,5 @@
+host,edu.tinkoff.ru,proxy
+host,education.tbank.ru,proxy
 host-suffix,2w.ru,proxy
 host-suffix,4c.ru,proxy
 host-suffix,4epenaxa.com,proxy

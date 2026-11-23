@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -739,7 +739,8 @@
         "z.gds.cnzz.com",
         "zhihu-web-analytics.zhihu.com",
         "zz.bdstatic.com"
-      ]
+      ],
+      "domain_regex": "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
     }
   ]
 }

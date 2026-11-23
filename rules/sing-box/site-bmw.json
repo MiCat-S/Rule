@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
@@ -731,7 +731,8 @@
         "trmini.com",
         "troisrivieresmini.com",
         "vancouverbmwretailers.ca",
-        "washingtondcbmw.com"
+        "washingtondcbmw.com",
+        "yours-customised.mini.com"
       ]
     }
   ]

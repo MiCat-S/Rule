@@ -1,6 +1,16 @@
 payload:
+    - DOMAIN,d1v5ir2lpwr8os.cloudfront.net
+    - DOMAIN,d22qjgkvxw22r6.cloudfront.net
+    - DOMAIN,d25xi40x97liuc.cloudfront.net
+    - DOMAIN,d27xxe7juh1us6.cloudfront.net
+    - DOMAIN,dmqdd6hw24ucf.cloudfront.net
     - DOMAIN,images-cn-8.ssl-images-amazon.com
     - DOMAIN,images-cn.ssl-images-amazon.com
+    - DOMAIN,images-eu.ssl-images-amazon.com
+    - DOMAIN,images-fe.ssl-images-amazon.com
+    - DOMAIN,images-na.ssl-images-amazon.com
+    - DOMAIN,msh.amazon.co.uk
+    - DOMAIN,static.siege-amazon.com
     - DOMAIN-SUFFIX,a2z.com
     - DOMAIN-SUFFIX,a2z.org.cn
     - DOMAIN-SUFFIX,aboutamazon.cn
@@ -137,6 +147,8 @@ payload:
     - DOMAIN-SUFFIX,aws-border.cn
     - DOMAIN-SUFFIX,aws-icp-domain-manager.cn
     - DOMAIN-SUFFIX,aws-iot-hackathon.com
+    - DOMAIN-SUFFIX,aws.a2z.com
+    - DOMAIN-SUFFIX,aws.amazon.com
     - DOMAIN-SUFFIX,aws.com
     - DOMAIN-SUFFIX,aws.dev
     - DOMAIN-SUFFIX,awsapprunner.com
@@ -212,6 +224,7 @@ payload:
     - DOMAIN-SUFFIX,primevideo.info
     - DOMAIN-SUFFIX,primevideo.org
     - DOMAIN-SUFFIX,primevideo.tv
+    - DOMAIN-SUFFIX,prod.service.minerva.devices.a2z.com
     - DOMAIN-SUFFIX,pv-cdn.net
     - DOMAIN-SUFFIX,route53.cn
     - DOMAIN-SUFFIX,sagemaker.com.cn
@@ -236,3 +249,6 @@ payload:
     - DOMAIN-SUFFIX,yamaxun.com
     - DOMAIN-SUFFIX,z.cn
     - DOMAIN-SUFFIX,zappos
+    - DOMAIN-REGEX,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
+    - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
+    - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$

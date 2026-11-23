@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
@@ -333,7 +333,8 @@
         "xn--zcka2bjc9dzp.jp",
         "xnfz.seu.edu.cn",
         "yournetspeed.com"
-      ]
+      ],
+      "domain_regex": "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
     }
   ]
 }

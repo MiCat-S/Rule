@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": "api-p.videomarket.jp",
@@ -11,6 +11,7 @@
         "dmm.com",
         "dmmapis.com",
         "dmmrex.com",
+        "fanza.jp",
         "fout.jp",
         "gmossp-sp.jp",
         "i-mobile.co.jp",

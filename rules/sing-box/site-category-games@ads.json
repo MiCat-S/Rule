@@ -1,9 +1,10 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain_suffix": [
         "insights-collector.gog.com",
+        "kurogames-ads.com",
         "log-upload-os.hoyoverse.com",
         "log-upload.mihoyo.com"
       ]

@@ -1,8 +1,11 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
-      "domain": "ecapi-pchome.cdn.hinet.net",
+      "domain": [
+        "ecapi-pchome.cdn.hinet.net",
+        "pchomeonline.com.tw"
+      ],
       "domain_suffix": [
         "ecimg.tw",
         "pchome.com.tw",

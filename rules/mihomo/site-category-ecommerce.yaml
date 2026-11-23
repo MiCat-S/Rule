@@ -24,6 +24,7 @@ payload:
     - DOMAIN,marketing-info.wildberries.ru
     - DOMAIN,marketplace-sentry.wb.ru
     - DOMAIN,new-adv.ozon.ru
+    - DOMAIN,pchomeonline.com.tw
     - DOMAIN,prodvizhenie-adv.ozon.ru
     - DOMAIN,questions-adv.ozon.ru
     - DOMAIN,sentry.ozon.ru
@@ -569,6 +570,7 @@ payload:
     - DOMAIN-SUFFIX,ewisdom.us.kg
     - DOMAIN-SUFFIX,expertmaker.com
     - DOMAIN-SUFFIX,fairmarket.com
+    - DOMAIN-SUFFIX,fanza.jp
     - DOMAIN-SUFFIX,farfetch-apps.com
     - DOMAIN-SUFFIX,farfetch-contents.com
     - DOMAIN-SUFFIX,farfetch.cn
@@ -1103,6 +1105,7 @@ payload:
     - DOMAIN-SUFFIX,rwbautomation.ru
     - DOMAIN-SUFFIX,rwbautomation.tech
     - DOMAIN-SUFFIX,rwbgeo.ru
+    - DOMAIN-SUFFIX,s-bid.rmp.rakuten.com
     - DOMAIN-SUFFIX,sale-nikeshoes.com
     - DOMAIN-SUFFIX,sfunpay.com
     - DOMAIN-SUFFIX,shop.app

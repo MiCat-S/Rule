@@ -1,5 +1,6 @@
 ip-cidr,41.63.192.0/18,proxy
 ip-cidr,41.85.204.0/22,proxy
+ip-cidr,41.87.176.0/21,proxy
 ip-cidr,41.182.0.0/16,proxy
 ip-cidr,41.190.84.0/22,proxy
 ip-cidr,41.190.96.0/19,proxy
@@ -26,6 +27,9 @@ ip-cidr,66.96.123.64/26,proxy
 ip-cidr,74.118.126.160/30,proxy
 ip-cidr,77.220.0.0/20,proxy
 ip-cidr,84.254.171.0/24,proxy
+ip-cidr,94.192.73.110/31,proxy
+ip-cidr,94.192.75.110/31,proxy
+ip-cidr,94.192.77.110/31,proxy
 ip-cidr,96.62.197.0/24,proxy
 ip-cidr,102.69.212.0/22,proxy
 ip-cidr,102.201.111.0/24,proxy
@@ -36,7 +40,6 @@ ip-cidr,102.206.108.0/22,proxy
 ip-cidr,102.209.196.0/22,proxy
 ip-cidr,102.209.244.0/22,proxy
 ip-cidr,102.213.184.0/22,proxy
-ip-cidr,102.214.132.0/22,proxy
 ip-cidr,102.214.212.0/22,proxy
 ip-cidr,102.215.104.0/22,proxy
 ip-cidr,104.28.12.12/31,proxy
@@ -60,6 +63,9 @@ ip-cidr,104.28.232.59/32,proxy
 ip-cidr,104.28.232.60/30,proxy
 ip-cidr,104.28.232.64/31,proxy
 ip-cidr,104.28.232.66/32,proxy
+ip-cidr,104.29.196.67/32,proxy
+ip-cidr,104.29.196.68/31,proxy
+ip-cidr,104.29.196.70/32,proxy
 ip-cidr,104.30.169.146/32,proxy
 ip-cidr,104.30.171.131/32,proxy
 ip-cidr,105.232.0.0/16,proxy
@@ -73,6 +79,7 @@ ip-cidr,140.248.61.159/32,proxy
 ip-cidr,140.248.62.159/32,proxy
 ip-cidr,140.248.63.159/32,proxy
 ip-cidr,141.98.59.0/24,proxy
+ip-cidr,143.246.176.162/32,proxy
 ip-cidr,146.75.168.150/31,proxy
 ip-cidr,146.75.182.48/31,proxy
 ip-cidr,146.75.185.150/31,proxy
@@ -91,7 +98,6 @@ ip-cidr,160.242.66.0/24,proxy
 ip-cidr,160.242.68.0/24,proxy
 ip-cidr,160.242.70.0/24,proxy
 ip-cidr,160.242.72.0/21,proxy
-ip-cidr,160.242.80.0/20,proxy
 ip-cidr,160.242.96.0/21,proxy
 ip-cidr,160.242.104.0/22,proxy
 ip-cidr,160.242.108.0/23,proxy
@@ -116,15 +122,7 @@ ip-cidr,196.43.120.0/22,proxy
 ip-cidr,196.44.128.0/19,proxy
 ip-cidr,196.46.28.0/24,proxy
 ip-cidr,196.47.64.0/20,proxy
-ip-cidr,196.48.143.0/24,proxy
 ip-cidr,196.49.2.0/24,proxy
-ip-cidr,196.56.143.0/24,proxy
-ip-cidr,196.57.143.0/24,proxy
-ip-cidr,196.58.143.0/24,proxy
-ip-cidr,196.196.143.0/24,proxy
-ip-cidr,196.197.143.0/24,proxy
-ip-cidr,196.198.143.0/24,proxy
-ip-cidr,196.199.143.0/24,proxy
 ip-cidr,196.216.32.0/20,proxy
 ip-cidr,196.216.62.0/23,proxy
 ip-cidr,196.216.164.0/22,proxy
@@ -155,14 +153,17 @@ ip6-cidr,2001:43f8:80::/48,proxy
 ip6-cidr,2001:43f8:3b0::/48,proxy
 ip6-cidr,2001:43f8:980::/47,proxy
 ip6-cidr,2400:cb00:764::/48,proxy
-ip6-cidr,2401:3620:231:a4::/64,proxy
+ip6-cidr,2401:3620:232:a4::/64,proxy
 ip6-cidr,2605:59c0:5900::/40,proxy
 ip6-cidr,2606:54c0:4ca0::/45,proxy
+ip6-cidr,2606:54c1:1:10c::/64,proxy
 ip6-cidr,2606:54c3:0:13d3::/64,proxy
 ip6-cidr,2620:0:876:5300::/56,proxy
 ip6-cidr,2a00:ca0:2003:f000::/52,proxy
 ip6-cidr,2a00:ca0:203a:8000::/50,proxy
-ip6-cidr,2a02:26f7:cb40::/48,proxy
+ip6-cidr,2a02:26f7:cb40:4000::/64,proxy
+ip6-cidr,2a02:26f7:cb40:cf80::/62,proxy
+ip6-cidr,2a02:26f7:cb40:cf84::/64,proxy
 ip6-cidr,2a02:26f7:cb41:4000::/64,proxy
 ip6-cidr,2a02:26f7:cb44:4000::/64,proxy
 ip6-cidr,2a02:26f7:cb44:cf80::/62,proxy
@@ -172,6 +173,9 @@ ip6-cidr,2a02:26f7:cb48:4000::/64,proxy
 ip6-cidr,2a02:26f7:cb48:cf80::/62,proxy
 ip6-cidr,2a02:26f7:cb48:cf84::/64,proxy
 ip6-cidr,2a02:26f7:cb49:4000::/64,proxy
+ip6-cidr,2a04:4e41:80:ab00::/56,proxy
+ip6-cidr,2a04:4e41:84:ab00::/56,proxy
+ip6-cidr,2a04:4e41:88:ab00::/56,proxy
 ip6-cidr,2a04:4e41:1e0::/48,proxy
 ip6-cidr,2a04:4e41:1618::/48,proxy
 ip6-cidr,2a04:4e41:4019:f000::/52,proxy
@@ -203,7 +207,6 @@ ip6-cidr,2a0a:6044:6ae0::/47,proxy
 ip6-cidr,2a0a:6044:6ae2::/48,proxy
 ip6-cidr,2a0b:4e07:3:5160::/60,proxy
 ip6-cidr,2a0e:cbc0:162::/48,proxy
-ip6-cidr,2a14:67c2:81d::/48,proxy
 ip6-cidr,2c0f:dc0::/32,proxy
 ip6-cidr,2c0f:2d40::/32,proxy
 ip6-cidr,2c0f:6b40::/32,proxy

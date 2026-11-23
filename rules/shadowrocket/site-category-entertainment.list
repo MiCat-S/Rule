@@ -12,6 +12,7 @@ DOMAIN,amp-api.music.apple.com
 DOMAIN,amp-api.podcasts.apple.com
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
+DOMAIN,api.viu.now.com
 DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,apple-tv-plus-press.apple.com
 DOMAIN,apptrailers.itunes.apple.com
@@ -110,6 +111,7 @@ DOMAIN,ea.tt.omtrdc.net
 DOMAIN,eaassets-a.akamaihd.net
 DOMAIN,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net
 DOMAIN,entitlements-edge.itunes.apple.com
+DOMAIN,espn.api.edge.bamgrid.com
 DOMAIN,espn.hb.omtrdc.net
 DOMAIN,espndotcom.tt.omtrdc.net
 DOMAIN,f3b7q2p3.ssl.hwcdn.net
@@ -126,7 +128,10 @@ DOMAIN,hb.imgix.net
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,heads4-ak-spotify-com.akamaized.net
+DOMAIN,hls-amt.itunes.apple.com
 DOMAIN,hls-hamivideo.cdn.hinet.net
+DOMAIN,hls.itunes.apple.com
+DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN,i.jeded.com
 DOMAIN,images-eu.ssl-images-amazon.com
 DOMAIN,images-fe.ssl-images-amazon.com
@@ -200,6 +205,7 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN,rtm.tnt-ea.com
 DOMAIN,scc-hamivideo.cdn.hinet.net
 DOMAIN,scc.ott.hinet.net
 DOMAIN,se-edge.itunes.apple.com
@@ -212,6 +218,7 @@ DOMAIN,spectator.ppy.sh
 DOMAIN,speedysub.music.apple.com
 DOMAIN,spotify.map.fastly.net
 DOMAIN,spotify.map.fastlylb.net
+DOMAIN,ssl-lvlt.cdn.ea.com
 DOMAIN,static-hamivideo.cdn.hinet.net
 DOMAIN,static.siege-amazon.com
 DOMAIN,steambroadcast.akamaized.net
@@ -239,6 +246,7 @@ DOMAIN,thumbnail-hamivideo.cdn.hinet.net
 DOMAIN,tlmr-hamivideo2.cdn.hinet.net
 DOMAIN,tmdb-image-prod.b-cdn.net
 DOMAIN,tmdb-web-image-prod.b-cdn.net
+DOMAIN,tv.applemusic.com
 DOMAIN,tvcastlive-hamivideo.cdn.hinet.net
 DOMAIN,ubisoft-orbit-savegames.s3.amazonaws.com
 DOMAIN,ubisoft-uplay-savegames.s3.amazonaws.com
@@ -269,6 +277,7 @@ DOMAIN,ubistatic8-a.akamaihd.net
 DOMAIN,ubistatic9-a.akamaihd.net
 DOMAIN,universal-activity-service.itunes.apple.com
 DOMAIN,upp.itunes.apple.com
+DOMAIN,uts-api.itunes.apple.com
 DOMAIN,videos-rockstargames-com.akamaized.net
 DOMAIN,vod-abematv.akamaized.net
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
@@ -369,6 +378,7 @@ DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,ao3.org
 DOMAIN-SUFFIX,apexlegends.com
+DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
 DOMAIN-SUFFIX,appget.com
 DOMAIN-SUFFIX,apple-itunes.cn
 DOMAIN-SUFFIX,applemusic.berlin
@@ -443,6 +453,7 @@ DOMAIN-SUFFIX,blox.com
 DOMAIN-SUFFIX,blubrry.com
 DOMAIN-SUFFIX,bluearchive-cn.com
 DOMAIN-SUFFIX,bluearchive.jp
+DOMAIN-SUFFIX,bluearchive.nexon.com
 DOMAIN-SUFFIX,blz-contentstack.com
 DOMAIN-SUFFIX,bnxz.net
 DOMAIN-SUFFIX,bohemia.net
@@ -705,6 +716,7 @@ DOMAIN-SUFFIX,dungeonkeeper.cn
 DOMAIN-SUFFIX,dungeonkeeper.com
 DOMAIN-SUFFIX,dungeonkeeper.com.cn
 DOMAIN-SUFFIX,dzcdn.net
+DOMAIN-SUFFIX,e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com
 DOMAIN-SUFFIX,ea-anz-press.com
 DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,eaaccess.com
@@ -1378,6 +1390,7 @@ DOMAIN-SUFFIX,olevod.io
 DOMAIN-SUFFIX,olevod.tv
 DOMAIN-SUFFIX,olevodtv.com
 DOMAIN-SUFFIX,omobi.cc
+DOMAIN-SUFFIX,omotenashi.cygames.jp
 DOMAIN-SUFFIX,onlinegamer.jp
 DOMAIN-SUFFIX,op.gg
 DOMAIN-SUFFIX,openbook.org.tw
@@ -1663,6 +1676,10 @@ DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN-SUFFIX,star-brasil.com
 DOMAIN-SUFFIX,star-conflict.com
 DOMAIN-SUFFIX,star-latam.com
+DOMAIN-SUFFIX,star.api.edge.bamgrid.com
+DOMAIN-SUFFIX,star.connections.edge.bamgrid.com
+DOMAIN-SUFFIX,star.content.edge.bamgrid.com
+DOMAIN-SUFFIX,star.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starcraft2.com
 DOMAIN-SUFFIX,starfox.com

@@ -1,12 +1,13 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
       "domain": [
         "account-cn.alibabacloud.com",
         "api.alibabacloud.com",
         "cn.alibabacloud.com",
-        "status.alibabacloud.com"
+        "status.alibabacloud.com",
+        "ykimg.alicdn.com"
       ],
       "domain_suffix": [
         "11222.cn",
@@ -465,6 +466,7 @@
         "yowhale.com",
         "yunos-inc.com",
         "yunos.com",
+        "yunpan.aliyun.com",
         "yushanfang.com",
         "z.gds.cnzz.com",
         "zhisheng.com",

@@ -6231,6 +6231,8 @@ host-suffix,asset3.djicdn.com,proxy
 host-suffix,asset4.djicdn.com,proxy
 host-suffix,asset5.djicdn.com,proxy
 host-suffix,assets.djicdn.com,proxy
+host-suffix,assets.razerzone.com,proxy
+host-suffix,assets2.razerzone.com,proxy
 host-suffix,assyrb.com,proxy
 host-suffix,asterfusion.com,proxy
 host-suffix,astestech.com,proxy
@@ -6424,6 +6426,7 @@ host-suffix,avadairy.com,proxy
 host-suffix,avanzacorp.com,proxy
 host-suffix,avaryholding.com,proxy
 host-suffix,avatamveda.com,proxy
+host-suffix,avatar.razerzone.com,proxy
 host-suffix,avatarmind.com,proxy
 host-suffix,avatr.com,proxy
 host-suffix,avc-mr.com,proxy
@@ -6489,6 +6492,8 @@ host-suffix,axisfluid.com,proxy
 host-suffix,axjm-ex.com,proxy
 host-suffix,axjx.com,proxy
 host-suffix,axmro.com,proxy
+host-suffix,axon-assets-cdn.razerzone.com,proxy
+host-suffix,axon-download-cdn.razerzone.com,proxy
 host-suffix,axqqq.com,proxy
 host-suffix,axshuyuan.com,proxy
 host-suffix,axuer.com,proxy
@@ -11660,6 +11665,7 @@ host-suffix,cmzd.com,proxy
 host-suffix,cmzj.net,proxy
 host-suffix,cn-ab.com,proxy
 host-suffix,cn-aci.com,proxy
+host-suffix,cn-argo-sdc200.blurdev.com,proxy
 host-suffix,cn-bldc.com,proxy
 host-suffix,cn-bowei.com,proxy
 host-suffix,cn-boxing.com,proxy
@@ -11672,6 +11678,7 @@ host-suffix,cn-cg.com,proxy
 host-suffix,cn-chenguang.com,proxy
 host-suffix,cn-comfort.com,proxy
 host-suffix,cn-cr.com,proxy
+host-suffix,cn-dlmgr-sdc.blurdev.com,proxy
 host-suffix,cn-elite.com,proxy
 host-suffix,cn-em.com,proxy
 host-suffix,cn-ferment.com,proxy
@@ -11692,6 +11699,7 @@ host-suffix,cn-mingda.com,proxy
 host-suffix,cn-natural.com,proxy
 host-suffix,cn-only.com,proxy
 host-suffix,cn-orient.com,proxy
+host-suffix,cn-otaproxy-sdc.blurdev.com,proxy
 host-suffix,cn-roofexpert.com,proxy
 host-suffix,cn-school.com,proxy
 host-suffix,cn-sdf.com,proxy
@@ -14052,6 +14060,7 @@ host-suffix,d-innovation.com,proxy
 host-suffix,d-robotics.cc,proxy
 host-suffix,d-techs.com,proxy
 host-suffix,d-wolves.com,proxy
+host-suffix,d.codata.lenovo.com,proxy
 host-suffix,d.design,proxy
 host-suffix,d1f25004011021.beer,proxy
 host-suffix,d1ld.com,proxy
@@ -14354,6 +14363,8 @@ host-suffix,de1919.com,proxy
 host-suffix,deadnine.com,proxy
 host-suffix,deafchina.com,proxy
 host-suffix,deahu.com,proxy
+host-suffix,deals-assets-cdn.razerzone.com,proxy
+host-suffix,deals-images-cdn.razerzone.com,proxy
 host-suffix,dealsmake.com,proxy
 host-suffix,deansys.com,proxy
 host-suffix,dear520dear.com,proxy
@@ -22688,6 +22699,7 @@ host-suffix,gzxyh.com,proxy
 host-suffix,gzxyprint.com,proxy
 host-suffix,gzxzjy.com,proxy
 host-suffix,gzyangai.com,proxy
+host-suffix,gzyat.relmeetingapp.lenovo.com,proxy
 host-suffix,gzybao.com,proxy
 host-suffix,gzycdy.com,proxy
 host-suffix,gzych.vip,proxy
@@ -36808,6 +36820,8 @@ host-suffix,mobibrw.com,proxy
 host-suffix,mobike.com,proxy
 host-suffix,mobile.dlms.lenovo.com,proxy
 host-suffix,mobileanjian.com,proxy
+host-suffix,mobileapp-assets-staging.razerzone.com,proxy
+host-suffix,mobileapp-assets.razerzone.com,proxy
 host-suffix,mobiledissector.com,proxy
 host-suffix,mobilegamebase.com,proxy
 host-suffix,mobileppp.com,proxy
@@ -39845,6 +39859,7 @@ host-suffix,oswdj.com,proxy
 host-suffix,osx.cx,proxy
 host-suffix,osxxy.com,proxy
 host-suffix,osyunwei.com,proxy
+host-suffix,ota-cn-sdc.blurdev.com,proxy
 host-suffix,otc-china.com,proxy
 host-suffix,otcgd.com,proxy
 host-suffix,otcms.com,proxy
@@ -40715,6 +40730,7 @@ host-suffix,pinfangw.com,proxy
 host-suffix,pinfeng.group,proxy
 host-suffix,pinfun.com,proxy
 host-suffix,ping-jia.net,proxy
+host-suffix,ping.ubnt.com,proxy
 host-suffix,ping99.com,proxy
 host-suffix,pingan.com,proxy
 host-suffix,pinganfang.com,proxy
@@ -42910,6 +42926,8 @@ host-suffix,raystek-p.com,proxy
 host-suffix,raytoon.net,proxy
 host-suffix,rayvision.com,proxy
 host-suffix,raywit.com,proxy
+host-suffix,razerid-assets-staging.razerzone.com,proxy
+host-suffix,razerid-assets.razerzone.com,proxy
 host-suffix,razersynapse.com,proxy
 host-suffix,razerzone.com,proxy
 host-suffix,razrlele.com,proxy
@@ -43647,6 +43665,7 @@ host-suffix,rzaide.com,proxy
 host-suffix,rzbxgc.com,proxy
 host-suffix,rzcdc.com,proxy
 host-suffix,rzcdz2.com,proxy
+host-suffix,rzcsassets.razerzone.com,proxy
 host-suffix,rzfanyi.com,proxy
 host-suffix,rzfyu.com,proxy
 host-suffix,rzglgc.com,proxy
@@ -48782,6 +48801,9 @@ host-suffix,symtc.com,proxy
 host-suffix,syn-tron.com,proxy
 host-suffix,syn029.com,proxy
 host-suffix,synacast.com,proxy
+host-suffix,synapse-x-assets-staging.razerzone.com,proxy
+host-suffix,synapse-x-assets.razerzone.com,proxy
+host-suffix,synapse3ui-common.razerzone.com,proxy
 host-suffix,synball.com,proxy
 host-suffix,syncozymes.com,proxy
 host-suffix,syngars.com,proxy
@@ -50049,6 +50071,8 @@ host-suffix,tesolsh.com,proxy
 host-suffix,tesoon.com,proxy
 host-suffix,test-cignacmb.com,proxy
 host-suffix,test-relay-service.djicdn.com,proxy
+host-suffix,test.codata.lenovo.com,proxy
+host-suffix,test.qi.lenovo.com,proxy
 host-suffix,testbird.com,proxy
 host-suffix,testcoo.com,proxy
 host-suffix,testeb.com,proxy
@@ -50560,6 +50584,7 @@ host-suffix,tillglance.com,proxy
 host-suffix,timanetworks.com,proxy
 host-suffix,timbrd.com,proxy
 host-suffix,time-weekly.com,proxy
+host-suffix,time.izatcloud.net,proxy
 host-suffix,time163.com,proxy
 host-suffix,timecha.com,proxy
 host-suffix,timedg.com,proxy
@@ -55393,10 +55418,12 @@ host-suffix,www-api.dji.com,proxy
 host-suffix,www-v1.dji.com,proxy
 host-suffix,www.cdnetworks.com,proxy
 host-suffix,www.cg,proxy
+host-suffix,www.dell-brand.com,proxy
 host-suffix,www.dji.com,proxy
 host-suffix,www.djivideos.com,proxy
 host-suffix,www.epsonconnect.com,proxy
 host-suffix,www.globalsign.com,proxy
+host-suffix,www.lenovo.net,proxy
 host-suffix,www.skypixel.com,proxy
 host-suffix,www1.djicdn.com,proxy
 host-suffix,www2.djicdn.com,proxy
@@ -64189,6 +64216,7 @@ host-suffix,zlwlhse.com,proxy
 host-suffix,zlxiang.com,proxy
 host-suffix,zlygjzx.com,proxy
 host-suffix,zlysgl.com,proxy
+host-suffix,zlzpdemo.cube.lenovo.com,proxy
 host-suffix,zlzscq.com,proxy
 host-suffix,zlzt.com,proxy
 host-suffix,zm0772.com,proxy
