@@ -1,2 +1,6 @@
 __pycache__/
 *.py[cod]
+web/node_modules/
+web/dist/
+web/public/data/catalog.json
+

@@ -52,6 +52,7 @@ https://raw.githubusercontent.com/MiCat-S/Rule/main/rules/surge/site-google.list
 | 上游 submodule | [`vendor/Yuu518/sing-box-rules`](vendor/Yuu518/sing-box-rules/) |
 | 转换和同步报告 | [`metadata`](metadata/) |
 | 脚本 | [`scripts`](scripts/) |
+| Web 前端目录 | [`web`](web/) |
 | 上游来源及许可说明 | [`ATTRIBUTION.md`](ATTRIBUTION.md) |
 
 包含上游规则的完整克隆方式：
@@ -87,6 +88,26 @@ RULE-SET,https://raw.githubusercontent.com/MiCat-S/Rule/main/source/no-convert/c
 ```
 
 其中 `Claude` 替换为你的策略名。以后新增需要保持原样的规则文件，直接放入 `source/no-convert/` 即可。
+
+## Web 前端
+
+[`web/`](web/) 提供面向 6 大客户端的交互式规则浏览与配置生成前端（Vite + React + TypeScript + Tailwind CSS），数据由 [`scripts/build_catalog.py`](scripts/build_catalog.py) 从 `rules/`、`source/no-convert/` 和 `metadata/` 自动索引生成：
+
+- **瞬时检索与筛选**：覆盖全部本地精选、原生保留与上游 `site-*` / `ip-*` 规则集，按来源、客户端可用性、兼容提示和规则数/体积排序。
+- **一键复制配置与链接**：支持自定义策略名、Raw 镜像源（GitHub Raw / jsDelivr / gh-proxy / 自定义前缀）与 `sing-box` `.srs`/`.json` 切换。
+- **规则内容在线预览**：支持文件内搜索、规则类型统计与高亮，并在 `claude` 等含原生伴随规则的条目中给出 Surge 合并提示。
+- **批量导出器（规则篮子）**：多选规则集并按需覆写单条策略，一键复制或下载合并配置文件。
+- **同步与转换报告**：直观查看上游同步 commit、`skipped_domain_regex`、`local-unsupported` 与 `binary_only` 明细。
+
+本地开发：
+
+```bash
+cd web
+pnpm install
+pnpm run dev
+```
+
+仓库内置了 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)，在 GitHub 仓库 Settings → Pages 中将 Source 设为 **GitHub Actions** 后即可自动部署到 GitHub Pages，并在每日规则同步后自动刷新站点。
 
 ## 本地验证
 
