@@ -68,6 +68,7 @@ git clone --recurse-submodules https://github.com/MiCat-S/Rule.git
 - Mihomo 文件使用 `behavior: classical` 和 `format: yaml`。
 - Quantumult X 使用 `proxy` 作为占位策略，建议通过 `filter_remote` 的 `force-policy` 覆盖。
 - sing-box 同时保留上游 `.json` 和 `.srs`。本地源规则里的 `IP-ASN` 无法写入 sing-box source rule-set，具体条目记录在 [`metadata/local-unsupported.json`](metadata/local-unsupported.json)。
+- 上游的域名正则 `domain_regex` 在 Mihomo 产物中写为 `DOMAIN-REGEX`，sing-box 保留上游文件。Surge、Loon、Shadowrocket 和 Quantumult X 产物省略这些条目，各规则集省略的数量记录在 [`metadata/upstream-conversion.json`](metadata/upstream-conversion.json) 的 `skipped_domain_regex` 字段。只含域名正则的规则集仅为 Mihomo 和 sing-box 提供文件。
 - 上游当前有 2 个只有 `.srs`、没有 JSON 源的规则集，因此无法转换成另外五种文本格式，记录在 [`metadata/upstream-conversion.json`](metadata/upstream-conversion.json)。
 
 源文件中夹带的策略名（例如 `DIRECT`）会被去除，以免覆盖引用方选择的策略。`extended-matching` 只在 Surge 中保留；其他客户端没有完全等价的逐条选项。
