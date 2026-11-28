@@ -184,7 +184,6 @@ host-suffix,cpan.ip-connect.vn.ua,proxy
 host-suffix,cpan.lagoon.nc,proxy
 host-suffix,cpan.lnx.sk,proxy
 host-suffix,cpan.metacpan.org,proxy
-host-suffix,cpan.mines-albi.fr,proxy
 host-suffix,cpan.mmgdesigns.com.ar,proxy
 host-suffix,cpan.pair.com,proxy
 host-suffix,cpan.pesat.net.id,proxy
@@ -574,7 +573,6 @@ host-suffix,ftp.kddilabs.jp,proxy
 host-suffix,ftp.kddlabs.co.jp,proxy
 host-suffix,ftp.klid.dk,proxy
 host-suffix,ftp.kr.freebsd.org,proxy
-host-suffix,ftp.ktug.org,proxy
 host-suffix,ftp.lanet.kr,proxy
 host-suffix,ftp.leg.uct.ac.za,proxy
 host-suffix,ftp.linux.cz,proxy
@@ -997,7 +995,6 @@ host-suffix,mirror.lchost.net,proxy
 host-suffix,mirror.leitecastro.com,proxy
 host-suffix,mirror.letscloud.io,proxy
 host-suffix,mirror.level66.network,proxy
-host-suffix,mirror.library.ucy.ac.cy,proxy
 host-suffix,mirror.limda.net,proxy
 host-suffix,mirror.linkdata.com,proxy
 host-suffix,mirror.linux-ia64.org,proxy
@@ -1031,7 +1028,6 @@ host-suffix,mirror.nbtelecom.com.br,proxy
 host-suffix,mirror.neftm.ru,proxy
 host-suffix,mirror.neolabs.kz,proxy
 host-suffix,mirror.netcologne.de,proxy
-host-suffix,mirror.netcologne.de.org,proxy
 host-suffix,mirror.netone.nl,proxy
 host-suffix,mirror.netsite.dk,proxy
 host-suffix,mirror.netspace.net.au,proxy
@@ -1125,7 +1121,6 @@ host-suffix,mirror.tefexia.net,proxy
 host-suffix,mirror.tejas101k.workers.dev,proxy
 host-suffix,mirror.telepoint.bg,proxy
 host-suffix,mirror.thegigabit.com,proxy
-host-suffix,mirror.thunderhosting.cloud,proxy
 host-suffix,mirror.timeweb.ru,proxy
 host-suffix,mirror.tngnet.com,proxy
 host-suffix,mirror.tochlab.net,proxy

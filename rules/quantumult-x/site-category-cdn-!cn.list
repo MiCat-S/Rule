@@ -329,7 +329,6 @@ host-suffix,assets.mastercard.com,proxy
 host-suffix,assets.matters.news,proxy
 host-suffix,assets.maxon.net,proxy
 host-suffix,assets.mayoclinic.org,proxy
-host-suffix,assets.mcp.corespeed.io,proxy
 host-suffix,assets.media-platform.com,proxy
 host-suffix,assets.monei.com,proxy
 host-suffix,assets.monetizationos.com,proxy
@@ -703,6 +702,7 @@ host-suffix,cdn-public-apis.moonlock.com,proxy
 host-suffix,cdn-public.sociabble.com,proxy
 host-suffix,cdn-raw.modrinth.com,proxy
 host-suffix,cdn-rdstaticassets.readdle.com,proxy
+host-suffix,cdn-resize-prod-com.500px.cloud,proxy
 host-suffix,cdn-seo.airdroid.com,proxy
 host-suffix,cdn-service.jp.sumologic.com,proxy
 host-suffix,cdn-share-sprites.flaticon.com,proxy
@@ -1075,6 +1075,7 @@ host-suffix,cdn.prod.ext.web.purview.azure.com,proxy
 host-suffix,cdn.prod.www.spiegel.de,proxy
 host-suffix,cdn.promo.capcomusa.com,proxy
 host-suffix,cdn.promotekit.com,proxy
+host-suffix,cdn.protect.clerk.com,proxy
 host-suffix,cdn.prowritingaid.com,proxy
 host-suffix,cdn.pubnub.com,proxy
 host-suffix,cdn.quadpay.com,proxy
@@ -1709,7 +1710,6 @@ host-suffix,dreamsparkuat.download.prss.microsoft.com,proxy
 host-suffix,drivecdn.com,proxy
 host-suffix,drop.ndtv.com,proxy
 host-suffix,dropboxstatic.com,proxy
-host-suffix,drscdn.500px.org,proxy
 host-suffix,drtst.com,proxy
 host-suffix,dsc.cloud,proxy
 host-suffix,dtci-pe-vp-image-resizer.platform.edgedatg.com,proxy
@@ -2984,7 +2984,6 @@ host-suffix,media.giphy.com,proxy
 host-suffix,media.glassdoor.com,proxy
 host-suffix,media.graphassets.com,proxy
 host-suffix,media.hachyderm.io,proxy
-host-suffix,media.hentaifreak.org,proxy
 host-suffix,media.identity.ui.com,proxy
 host-suffix,media.infosec.exchange,proxy
 host-suffix,media.inhumanity.com,proxy
@@ -3267,7 +3266,6 @@ host-suffix,p16-hera-sg.larksuitecdn.com,proxy
 host-suffix,p16-hera-va.larksuitecdn.com,proxy
 host-suffix,p2.bahamut.com.tw,proxy
 host-suffix,pa1.aninoapps.com,proxy
-host-suffix,pacdn.500px.org,proxy
 host-suffix,packages.jetbrains.team,proxy
 host-suffix,packd.liuxingbaoyu.xyz,proxy
 host-suffix,pagecdn.io,proxy
@@ -3500,8 +3498,6 @@ host-suffix,r2.1hanime.com,proxy
 host-suffix,r2.dejavu.moe,proxy
 host-suffix,r2.gear4music.com,proxy
 host-suffix,r2.leadsy.ai,proxy
-host-suffix,r2cdn.c7d.dev,proxy
-host-suffix,r2cdn.corespeed.io,proxy
 host-suffix,r2cdn.myshopline.com,proxy
 host-suffix,r2cdn.perplexity.ai,proxy
 host-suffix,r34xyz.b-cdn.net,proxy
@@ -3697,7 +3693,6 @@ host-suffix,sc-cdn.com,proxy
 host-suffix,scache.vzw.com,proxy
 host-suffix,scache1.vzw.com,proxy
 host-suffix,scache2.vzw.com,proxy
-host-suffix,scdn.clerk.com,proxy
 host-suffix,scdn.line-apps.com,proxy
 host-suffix,scene7.com,proxy
 host-suffix,schema-cf.bc0a.com,proxy
@@ -3751,7 +3746,6 @@ host-suffix,seed-sequoia.siri.apple.com,proxy
 host-suffix,seed-swallow.siri.apple.com,proxy
 host-suffix,seed.siri.apple.com,proxy
 host-suffix,seeusercontent.com,proxy
-host-suffix,segapi.clerk.com,proxy
 host-suffix,segment.digitalocean.com,proxy
 host-suffix,sellon.shiprocket.in,proxy
 host-suffix,sendspace.com,proxy
@@ -3790,7 +3784,6 @@ host-suffix,shoplineimg.com,proxy
 host-suffix,shoppulse88.store,proxy
 host-suffix,shortpixel.ai,proxy
 host-suffix,shots.codepen.io,proxy
-host-suffix,showcase.abovemarket.com,proxy
 host-suffix,sig.grumpybumpers.com,proxy
 host-suffix,sigma9.scpwikicn.com,proxy
 host-suffix,signal.cdnbye.com,proxy
@@ -3856,7 +3849,6 @@ host-suffix,spcdn.incartupsell.com,proxy
 host-suffix,speedmedia2.jfrog.com,proxy
 host-suffix,splunkcloud.com,proxy
 host-suffix,spoprod-a.akamaihd.net,proxy
-host-suffix,spotlightimage.biggo.com,proxy
 host-suffix,spreadshirtmedia.com,proxy
 host-suffix,sprig.figma.com,proxy
 host-suffix,sqspcdn.com,proxy
@@ -4240,7 +4232,6 @@ host-suffix,static.wwto.net,proxy
 host-suffix,static.xgroovy.com,proxy
 host-suffix,static.xns.one,proxy
 host-suffix,static.xxxshake.com,proxy
-host-suffix,static.yfsp.tv,proxy
 host-suffix,static.zanmei.ai,proxy
 host-suffix,static.zaobao.com,proxy
 host-suffix,static.zaobao.com.sg,proxy
@@ -4607,7 +4598,6 @@ host-suffix,unavatar.io,proxy
 host-suffix,ungh.cc,proxy
 host-suffix,ungrounded.net,proxy
 host-suffix,unleash.codeium.com,proxy
-host-suffix,unlimited-cdn.waifu2x.net,proxy
 host-suffix,unpkg.co,proxy
 host-suffix,unpkg.com,proxy
 host-suffix,unsplash.it,proxy

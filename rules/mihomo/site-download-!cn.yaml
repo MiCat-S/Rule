@@ -185,7 +185,6 @@ payload:
     - DOMAIN-SUFFIX,cpan.lagoon.nc
     - DOMAIN-SUFFIX,cpan.lnx.sk
     - DOMAIN-SUFFIX,cpan.metacpan.org
-    - DOMAIN-SUFFIX,cpan.mines-albi.fr
     - DOMAIN-SUFFIX,cpan.mmgdesigns.com.ar
     - DOMAIN-SUFFIX,cpan.pair.com
     - DOMAIN-SUFFIX,cpan.pesat.net.id
@@ -575,7 +574,6 @@ payload:
     - DOMAIN-SUFFIX,ftp.kddlabs.co.jp
     - DOMAIN-SUFFIX,ftp.klid.dk
     - DOMAIN-SUFFIX,ftp.kr.freebsd.org
-    - DOMAIN-SUFFIX,ftp.ktug.org
     - DOMAIN-SUFFIX,ftp.lanet.kr
     - DOMAIN-SUFFIX,ftp.leg.uct.ac.za
     - DOMAIN-SUFFIX,ftp.linux.cz
@@ -998,7 +996,6 @@ payload:
     - DOMAIN-SUFFIX,mirror.leitecastro.com
     - DOMAIN-SUFFIX,mirror.letscloud.io
     - DOMAIN-SUFFIX,mirror.level66.network
-    - DOMAIN-SUFFIX,mirror.library.ucy.ac.cy
     - DOMAIN-SUFFIX,mirror.limda.net
     - DOMAIN-SUFFIX,mirror.linkdata.com
     - DOMAIN-SUFFIX,mirror.linux-ia64.org
@@ -1032,7 +1029,6 @@ payload:
     - DOMAIN-SUFFIX,mirror.neftm.ru
     - DOMAIN-SUFFIX,mirror.neolabs.kz
     - DOMAIN-SUFFIX,mirror.netcologne.de
-    - DOMAIN-SUFFIX,mirror.netcologne.de.org
     - DOMAIN-SUFFIX,mirror.netone.nl
     - DOMAIN-SUFFIX,mirror.netsite.dk
     - DOMAIN-SUFFIX,mirror.netspace.net.au
@@ -1126,7 +1122,6 @@ payload:
     - DOMAIN-SUFFIX,mirror.tejas101k.workers.dev
     - DOMAIN-SUFFIX,mirror.telepoint.bg
     - DOMAIN-SUFFIX,mirror.thegigabit.com
-    - DOMAIN-SUFFIX,mirror.thunderhosting.cloud
     - DOMAIN-SUFFIX,mirror.timeweb.ru
     - DOMAIN-SUFFIX,mirror.tngnet.com
     - DOMAIN-SUFFIX,mirror.tochlab.net
