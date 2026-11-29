@@ -45,6 +45,7 @@ host-suffix,apache.uvigo.es,proxy
 host-suffix,apache.website-solution.net,proxy
 host-suffix,api-updates.orbstack.dev,proxy
 host-suffix,app-updates.agilebits.com,proxy
+host-suffix,apt.armbian.com,proxy
 host-suffix,apt.izzysoft.de,proxy
 host-suffix,apt.tetaneutral.net,proxy
 host-suffix,apt.xpipe.io,proxy
@@ -72,6 +73,7 @@ host-suffix,autoupdate.termius.com,proxy
 host-suffix,autoupdatesvc.delivery.autodesk.com,proxy
 host-suffix,az764295.vo.msecnd.net,proxy
 host-suffix,b2.mcarchive.net,proxy
+host-suffix,beta.armbian.com,proxy
 host-suffix,bigfiles.virustotal.com,proxy
 host-suffix,binaries.prisma.sh,proxy
 host-suffix,blizzard.gcdn.cloudn.co.kr,proxy
@@ -688,6 +690,7 @@ host-suffix,gimp.astra.in.ua,proxy
 host-suffix,gimp.ca,proxy
 host-suffix,gimp.ip-connect.info,proxy
 host-suffix,gimp.ip-connect.vn.ua,proxy
+host-suffix,github.armbian.com,proxy
 host-suffix,glua.ua.pt,proxy
 host-suffix,gnu.askapache.com,proxy
 host-suffix,gnu.c3sl.ufpr.br,proxy
@@ -1811,6 +1814,7 @@ host-suffix,s3.us-west-002.backblazeb2.com,proxy
 host-suffix,s3.us-west-1.amazonaws.com,proxy
 host-suffix,s3.us-west-2.amazonaws.com,proxy
 host-suffix,s3.yandex.net,proxy
+host-suffix,sbcmirror.org,proxy
 host-suffix,searchcpan.org,proxy
 host-suffix,security.debian.org,proxy
 host-suffix,security.ubuntu.com,proxy
