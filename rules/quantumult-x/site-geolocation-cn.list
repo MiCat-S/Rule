@@ -136,8 +136,6 @@ host-suffix,123860.com,proxy
 host-suffix,123912.com,proxy
 host-suffix,123952.com,proxy
 host-suffix,123957.com,proxy
-host-suffix,123juzi.com,proxy
-host-suffix,123juzi.net,proxy
 host-suffix,123pan.cn,proxy
 host-suffix,123pan.com,proxy
 host-suffix,123panpay.com,proxy
@@ -832,6 +830,7 @@ host-suffix,alibabacloud.com.hk,proxy
 host-suffix,alibabacloud.com.my,proxy
 host-suffix,alibabacloud.com.sg,proxy
 host-suffix,alibabacloud.com.tw,proxy
+host-suffix,alibabacloudsso.com,proxy
 host-suffix,alibabacorp.com,proxy
 host-suffix,alibabadesign.com,proxy
 host-suffix,alibabadns.com,proxy
@@ -1919,6 +1918,9 @@ host-suffix,chatdrama.net,proxy
 host-suffix,chatglm.cn,proxy
 host-suffix,chatqidian.cn,proxy
 host-suffix,chatqidian.net,proxy
+host-suffix,chatterfly.cn,proxy
+host-suffix,chatterfly.tencent.com,proxy
+host-suffix,chatterflycdn.com,proxy
 host-suffix,chattext.cn,proxy
 host-suffix,chatwrite.net,proxy
 host-suffix,chatxiaoxiang.com,proxy
@@ -3501,6 +3503,7 @@ host-suffix,gitcode.net,proxy
 host-suffix,gitdrone.cn,proxy
 host-suffix,gitee.com,proxy
 host-suffix,gitee.io,proxy
+host-suffix,giteeusercontent.com,proxy
 host-suffix,gitv.cn,proxy
 host-suffix,gitv.tv,proxy
 host-suffix,gjgbdszt.cn,proxy
@@ -8047,6 +8050,7 @@ host-suffix,wooyun.org,proxy
 host-suffix,woozooo.com,proxy
 host-suffix,woread.com.cn,proxy
 host-suffix,workbuddy.cn,proxy
+host-suffix,workbuddy.host,proxy
 host-suffix,workercn.cn,proxy
 host-suffix,worktile.com,proxy
 host-suffix,worldofship.cn,proxy
