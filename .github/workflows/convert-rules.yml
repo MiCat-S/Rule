@@ -33,6 +33,7 @@ jobs:
           repository: MiCat-S/rules-generate
           ref: d7f8d65c4af551e92ef18a588f455fc2f5ffce33
           path: tools/rules-generate
+          ssh-key: ${{ secrets.RULES_GENERATE_DEPLOY_KEY }}
 
       - uses: actions/setup-python@v7
         with:
