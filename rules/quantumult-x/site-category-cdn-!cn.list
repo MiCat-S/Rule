@@ -1889,6 +1889,7 @@ host-suffix,fesdk.nexon.com,proxy
 host-suffix,ffzy888.com,proxy
 host-suffix,fiddle.fastly.dev,proxy
 host-suffix,fiddle.jshell.net,proxy
+host-suffix,file-paa.zoom.us,proxy
 host-suffix,file.ahu.moe,proxy
 host-suffix,file.izanm.org,proxy
 host-suffix,file.zoom.us,proxy
@@ -2469,6 +2470,7 @@ host-suffix,img.atom.com,proxy
 host-suffix,img.atwiki.jp,proxy
 host-suffix,img.badgesize.io,proxy
 host-suffix,img.biguz.net,proxy
+host-suffix,img.cf.47news.jp,proxy
 host-suffix,img.clerk.com,proxy
 host-suffix,img.community.ui.com,proxy
 host-suffix,img.connatix.com,proxy

@@ -37,6 +37,7 @@ host-suffix,izuiyou.com,proxy
 host-suffix,jiayuan.com,proxy
 host-suffix,jike.city,proxy
 host-suffix,jikecdn.com,proxy
+host-suffix,jyimg.com,proxy
 host-suffix,krcom.cn,proxy
 host-suffix,laiyagushi.com,proxy
 host-suffix,log.mix.sina.com.cn,proxy
@@ -68,6 +69,7 @@ host-suffix,sbeacon.sina.com.cn,proxy
 host-suffix,sdkclick.mobile.sina.cn,proxy
 host-suffix,sg.weibo.com,proxy
 host-suffix,shihuo.cn,proxy
+host-suffix,shihuocdn.cn,proxy
 host-suffix,sina,proxy
 host-suffix,sina.cn,proxy
 host-suffix,sina.com,proxy
@@ -95,6 +97,7 @@ host-suffix,uneed.com,proxy
 host-suffix,uneedx.com,proxy
 host-suffix,us.weibo.com,proxy
 host-suffix,videoself.cn,proxy
+host-suffix,vipbaihe.com,proxy
 host-suffix,vzuu.com,proxy
 host-suffix,wapwbclick.mobile.sina.cn,proxy
 host-suffix,wbclick.mobile.sina.cn,proxy

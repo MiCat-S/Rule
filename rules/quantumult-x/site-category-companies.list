@@ -1251,9 +1251,11 @@ host-suffix,affinity.studio,proxy
 host-suffix,aggresmart.com,proxy
 host-suffix,ai-robotics.gmo,proxy
 host-suffix,ai-web3.gmo,proxy
+host-suffix,ai.meta.com,proxy
 host-suffix,ai.studio,proxy
 host-suffix,aicode.googleapis.com,proxy
 host-suffix,aida.googleapis.com,proxy
+host-suffix,aidemos.meta.com,proxy
 host-suffix,air-watch.com,proxy
 host-suffix,airgonetworks.com,proxy
 host-suffix,airgunstudio.com,proxy
@@ -7660,6 +7662,7 @@ host-suffix,vezet.ru,proxy
 host-suffix,vfabric.net,proxy
 host-suffix,vfsforgit.com,proxy
 host-suffix,vfsforgit.org,proxy
+host-suffix,vibes.ai,proxy
 host-suffix,videobreakdown.com,proxy
 host-suffix,videochampion.com,proxy
 host-suffix,videoindexer.ai,proxy
@@ -8287,6 +8290,7 @@ host-suffix,yastatic.net,proxy
 host-suffix,yb-payment.ru,proxy
 host-suffix,yccdn.ru,proxy
 host-suffix,yclients.com,proxy
+host-suffix,yclients.ru,proxy
 host-suffix,ydb.tech,proxy
 host-suffix,yho.com,proxy
 host-suffix,yimg.com,proxy

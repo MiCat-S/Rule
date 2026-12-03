@@ -377,6 +377,7 @@ host-suffix,download.cdp.bethesda.net,proxy
 host-suffix,download.clashverge.dev,proxy
 host-suffix,download.cnet.com,proxy
 host-suffix,download.cpuid.com,proxy
+host-suffix,download.cue.im,proxy
 host-suffix,download.cypress.io,proxy
 host-suffix,download.delta.chat,proxy
 host-suffix,download.dlsite.com,proxy
@@ -1460,6 +1461,7 @@ host-suffix,release-assets.githubusercontent.com,proxy
 host-suffix,release.arcboxcdn.com,proxy
 host-suffix,release.runcloud.io,proxy
 host-suffix,releases.arc.net,proxy
+host-suffix,releases.astral.sh,proxy
 host-suffix,releases.claude.com,proxy
 host-suffix,releases.grapheneos.org,proxy
 host-suffix,releases.hashicorp.com,proxy

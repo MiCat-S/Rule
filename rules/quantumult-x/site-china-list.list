@@ -1529,8 +1529,6 @@ host-suffix,123haiwai.com,proxy
 host-suffix,123hala.com,proxy
 host-suffix,123hao.com,proxy
 host-suffix,123huaiyun.com,proxy
-host-suffix,123juzi.com,proxy
-host-suffix,123juzi.net,proxy
 host-suffix,123kanfang.com,proxy
 host-suffix,123langlang.com,proxy
 host-suffix,123lm.com,proxy
@@ -8616,6 +8614,7 @@ host-suffix,95shubao.info,proxy
 host-suffix,95xiu.com,proxy
 host-suffix,95ye.com,proxy
 host-suffix,95yijing.com,proxy
+host-suffix,95ykf.com,proxy
 host-suffix,960123.com,proxy
 host-suffix,960638.com,proxy
 host-suffix,96090090.com,proxy
@@ -19918,6 +19917,7 @@ host-suffix,chatnos.com,proxy
 host-suffix,chatopera.com,proxy
 host-suffix,chatppt.com,proxy
 host-suffix,chatqp.net,proxy
+host-suffix,chatterflycdn.com,proxy
 host-suffix,chatvgx.com,proxy
 host-suffix,chatyygpt.com,proxy
 host-suffix,chawo.com,proxy
@@ -20945,6 +20945,7 @@ host-suffix,chinahorse.org,proxy
 host-suffix,chinahosesupply.com,proxy
 host-suffix,chinahotelgz.com,proxy
 host-suffix,chinahpa.org,proxy
+host-suffix,chinahpsy.com,proxy
 host-suffix,chinahqjjw.com,proxy
 host-suffix,chinahr.com,proxy
 host-suffix,chinahrt.com,proxy
@@ -63766,6 +63767,7 @@ host-suffix,meiyue.com,proxy
 host-suffix,meiyujt.net,proxy
 host-suffix,meiyuko.com,proxy
 host-suffix,meiyuwang.com,proxy
+host-suffix,meizgd.com,proxy
 host-suffix,meizhan.com,proxy
 host-suffix,meizhandian.com,proxy
 host-suffix,meizhanggui.cc,proxy
@@ -73251,7 +73253,9 @@ host-suffix,qifeizn.com,proxy
 host-suffix,qifeng-safety.com,proxy
 host-suffix,qifeng.com,proxy
 host-suffix,qifenxiao.com,proxy
+host-suffix,qifu.com,proxy
 host-suffix,qifu.me,proxy
+host-suffix,qifu.tech,proxy
 host-suffix,qifuip.com,proxy
 host-suffix,qigonggate.com,proxy
 host-suffix,qigongworld.net,proxy
@@ -83439,6 +83443,7 @@ host-suffix,stylechina.com,proxy
 host-suffix,styles-sys.com,proxy
 host-suffix,stzc.com,proxy
 host-suffix,stztz.com,proxy
+host-suffix,stzy.com,proxy
 host-suffix,stzzx.com,proxy
 host-suffix,su-jiao.com,proxy
 host-suffix,su-long.com,proxy
@@ -91289,6 +91294,7 @@ host-suffix,victorybio.com,proxy
 host-suffix,viczz.com,proxy
 host-suffix,vid12060hl.com,proxy
 host-suffix,viday.org,proxy
+host-suffix,vidda.tv,proxy
 host-suffix,videaba.com,proxy
 host-suffix,videasoft.com,proxy
 host-suffix,video-study.com,proxy

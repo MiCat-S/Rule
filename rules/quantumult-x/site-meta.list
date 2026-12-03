@@ -10,6 +10,8 @@ host-suffix,acheter-followers-instagram.com,proxy
 host-suffix,acheterdesfollowersinstagram.com,proxy
 host-suffix,acheterfollowersinstagram.com,proxy
 host-suffix,advancediddetection.com,proxy
+host-suffix,ai.meta.com,proxy
+host-suffix,aidemos.meta.com,proxy
 host-suffix,analytics.facebook.com,proxy
 host-suffix,askfacebook.net,proxy
 host-suffix,askfacebook.org,proxy
@@ -529,6 +531,7 @@ host-suffix,theinstagramhack.com,proxy
 host-suffix,threads.com,proxy
 host-suffix,threads.net,proxy
 host-suffix,toplayerserver.com,proxy
+host-suffix,vibes.ai,proxy
 host-suffix,viewpointsfromfacebook.com,proxy
 host-suffix,wa.me,proxy
 host-suffix,web-instagram.net,proxy

@@ -1,5 +1,6 @@
 host,end-api.shallow.ink,proxy
 host,end.shallow.ink,proxy
+host-suffix,123u.com,proxy
 host-suffix,17173.com,proxy
 host-suffix,17173cdn.com,proxy
 host-suffix,17roco.com,proxy
@@ -47,6 +48,7 @@ host-suffix,66rpg.com,proxy
 host-suffix,71acg.com,proxy
 host-suffix,71acg.net,proxy
 host-suffix,7k7k.com,proxy
+host-suffix,7road.com,proxy
 host-suffix,9game.cn,proxy
 host-suffix,9xgame.com,proxy
 host-suffix,abdf002.com,proxy
@@ -128,6 +130,7 @@ host-suffix,herogame.com,proxy
 host-suffix,hg-cdn.com,proxy
 host-suffix,hgto.cc,proxy
 host-suffix,hkgcloudcs.com,proxy
+host-suffix,huanle.com,proxy
 host-suffix,hycdn.cn,proxy
 host-suffix,hycdn.com,proxy
 host-suffix,hypergryph.cn,proxy
@@ -142,6 +145,8 @@ host-suffix,img4399.com,proxy
 host-suffix,jiaoyimao.cn,proxy
 host-suffix,jiaoyimao.com,proxy
 host-suffix,juequling.com,proxy
+host-suffix,juwan.com,proxy
+host-suffix,ku25.com,proxy
 host-suffix,kurobbs.com,proxy
 host-suffix,kurogame-service.com,proxy
 host-suffix,kurogame.com,proxy
@@ -156,9 +161,11 @@ host-suffix,laohu.com,proxy
 host-suffix,ledu.com,proxy
 host-suffix,levelinfinite.com,proxy
 host-suffix,leyuansu.com,proxy
+host-suffix,lezi.com,proxy
 host-suffix,lingxigames.com,proxy
 host-suffix,log-upload.mihoyo.com,proxy
 host-suffix,longtugame.com,proxy
+host-suffix,lovengame.com,proxy
 host-suffix,ludosuperstar.cn,proxy
 host-suffix,ludoworld.net,proxy
 host-suffix,mahjongai.net,proxy
@@ -213,6 +220,8 @@ host-suffix,roblox.cn,proxy
 host-suffix,roblox.qq.com,proxy
 host-suffix,robloxdev.cn,proxy
 host-suffix,roco.qq.com,proxy
+host-suffix,ruyi.cn,proxy
+host-suffix,sanguosha.cn,proxy
 host-suffix,sanguosha.com,proxy
 host-suffix,sccreator.cn,proxy
 host-suffix,sccreators.cn,proxy
@@ -266,6 +275,7 @@ host-suffix,vrzwk.com,proxy
 host-suffix,vrzwk.net,proxy
 host-suffix,vrzwk.top,proxy
 host-suffix,wahlap.net,proxy
+host-suffix,wan.com,proxy
 host-suffix,wanmei.com,proxy
 host-suffix,wanwan4399.com,proxy
 host-suffix,wcbygame.com,proxy
@@ -296,6 +306,7 @@ host-suffix,yeyoucdn.com,proxy
 host-suffix,ygduoyi.com,proxy
 host-suffix,yingxiong.com,proxy
 host-suffix,yjwujian.cn,proxy
+host-suffix,yokagames.com,proxy
 host-suffix,yokaverse.com,proxy
 host-suffix,youba.com,proxy
 host-suffix,yuanshen.com,proxy
@@ -311,4 +322,6 @@ host-suffix,zcjbgame.com,proxy
 host-suffix,zhuoyou.com,proxy
 host-suffix,zhuoyuegame.com,proxy
 host-suffix,zjshulong.com,proxy
+host-suffix,zt-g.com,proxy
+host-suffix,ztgame.com,proxy
 host-suffix,zx.com,proxy

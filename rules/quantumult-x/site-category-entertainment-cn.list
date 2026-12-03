@@ -24,6 +24,7 @@ host,upos-hz-mirrorakam.akamaized.net,proxy
 host,wlog.kuaishou.com,proxy
 host,ykimg.alicdn.com,proxy
 host-suffix,11222.cn,proxy
+host-suffix,123u.com,proxy
 host-suffix,13a.com,proxy
 host-suffix,17173.com,proxy
 host-suffix,17173cdn.com,proxy
@@ -86,6 +87,7 @@ host-suffix,71acg.com,proxy
 host-suffix,71acg.net,proxy
 host-suffix,71edge.com,proxy
 host-suffix,7k7k.com,proxy
+host-suffix,7road.com,proxy
 host-suffix,91q.com,proxy
 host-suffix,97ting.com,proxy
 host-suffix,9game.cn,proxy
@@ -219,6 +221,7 @@ host-suffix,chattext.cn,proxy
 host-suffix,chatwrite.net,proxy
 host-suffix,chatxiaoxiang.com,proxy
 host-suffix,chatyuewen.cn,proxy
+host-suffix,chinahpsy.com,proxy
 host-suffix,chuapp.com,proxy
 host-suffix,chunithm.wahlap.com,proxy
 host-suffix,cibn.cc,proxy
@@ -384,6 +387,7 @@ host-suffix,gamemei.com,proxy
 host-suffix,gameres.com,proxy
 host-suffix,gamersky.com,proxy
 host-suffix,gamewower.com,proxy
+host-suffix,gaoshouyou.com,proxy
 host-suffix,gcloudcs.com,proxy
 host-suffix,gcloudcstest.com,proxy
 host-suffix,gcloudcstestonly.com,proxy
@@ -436,6 +440,7 @@ host-suffix,hongshu.com,proxy
 host-suffix,hongxiu.com,proxy
 host-suffix,hotread.com,proxy
 host-suffix,huajiao.com,proxy
+host-suffix,huanle.com,proxy
 host-suffix,hunaniptv.com,proxy
 host-suffix,hunantv.com,proxy
 host-suffix,huoshan.com,proxy
@@ -507,6 +512,8 @@ host-suffix,jiaoyimao.com,proxy
 host-suffix,jiuyue919.com,proxy
 host-suffix,jjwxc.net,proxy
 host-suffix,juequling.com,proxy
+host-suffix,juwan.com,proxy
+host-suffix,juxia.com,proxy
 host-suffix,jvcsmart.cn,proxy
 host-suffix,jvcsmart.com.cn,proxy
 host-suffix,kajicam.com,proxy
@@ -522,6 +529,7 @@ host-suffix,ksapisrv.com,proxy
 host-suffix,kskwai.com,proxy
 host-suffix,kspkg.com,proxy
 host-suffix,ktv.com,proxy
+host-suffix,ku25.com,proxy
 host-suffix,ku6.com,proxy
 host-suffix,ku6cdn.com,proxy
 host-suffix,ku6img.com,proxy
@@ -581,6 +589,7 @@ host-suffix,letvcdn.com,proxy
 host-suffix,letvimg.com,proxy
 host-suffix,levelinfinite.com,proxy
 host-suffix,leyuansu.com,proxy
+host-suffix,lezi.com,proxy
 host-suffix,lifexue.com,proxy
 host-suffix,lingxigames.com,proxy
 host-suffix,lizhi.fm,proxy
@@ -590,6 +599,7 @@ host-suffix,log-upload.mihoyo.com,proxy
 host-suffix,log.hunantv.com,proxy
 host-suffix,log.v2.hunantv.com,proxy
 host-suffix,longtugame.com,proxy
+host-suffix,lovengame.com,proxy
 host-suffix,lrts.me,proxy
 host-suffix,lsplayer.com,proxy
 host-suffix,lstat.youku.com,proxy
@@ -737,7 +747,9 @@ host-suffix,rongshuxia.com,proxy
 host-suffix,rrmj.plus,proxy
 host-suffix,rrsp.app,proxy
 host-suffix,rrsp.com.cn,proxy
+host-suffix,ruyi.cn,proxy
 host-suffix,s-adashx.ut.youku.com,proxy
+host-suffix,sanguosha.cn,proxy
 host-suffix,sanguosha.com,proxy
 host-suffix,sao.cn,proxy
 host-suffix,saolife.com,proxy
@@ -752,6 +764,7 @@ host-suffix,seasungames.com,proxy
 host-suffix,seasunwbl.com,proxy
 host-suffix,sfacg.com,proxy
 host-suffix,sgamer.com,proxy
+host-suffix,shengfm.cn,proxy
 host-suffix,shengqugames.com,proxy
 host-suffix,shoutanjjj.com,proxy
 host-suffix,showstart.com,proxy
@@ -836,6 +849,7 @@ host-suffix,vrzwk.net,proxy
 host-suffix,vrzwk.top,proxy
 host-suffix,vsread.com,proxy
 host-suffix,wahlap.net,proxy
+host-suffix,wan.com,proxy
 host-suffix,wanmei.com,proxy
 host-suffix,wanwan4399.com,proxy
 host-suffix,wasu.cn,proxy
@@ -902,6 +916,7 @@ host-suffix,yjwujian.cn,proxy
 host-suffix,yk-ssp.ad.youku.com,proxy
 host-suffix,ykad-data.youku.com,proxy
 host-suffix,ykimg.com,proxy
+host-suffix,yokagames.com,proxy
 host-suffix,yokaverse.com,proxy
 host-suffix,youba.com,proxy
 host-suffix,youku.com,proxy
@@ -938,4 +953,6 @@ host-suffix,zhuoyou.com,proxy
 host-suffix,zhuoyuegame.com,proxy
 host-suffix,zjshulong.com,proxy
 host-suffix,zongheng.com,proxy
+host-suffix,zt-g.com,proxy
+host-suffix,ztgame.com,proxy
 host-suffix,zx.com,proxy
