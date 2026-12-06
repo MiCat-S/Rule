@@ -462,6 +462,7 @@ host-suffix,attachments.office.net,proxy
 host-suffix,audio.rfa.org,proxy
 host-suffix,aurora-customization-usw2.lithium.com,proxy
 host-suffix,auth.split.io,proxy
+host-suffix,avatar.erome.com,proxy
 host-suffix,avatar.freepik.com,proxy
 host-suffix,avatar.stefanjudis.com,proxy
 host-suffix,avatar.tangled.sh,proxy
@@ -2337,6 +2338,7 @@ host-suffix,images.applegamingwiki.com,proxy
 host-suffix,images.arcpublishing.com,proxy
 host-suffix,images.arigatotravel.com,proxy
 host-suffix,images.axios.com,proxy
+host-suffix,images.barrons.com,proxy
 host-suffix,images.bfmtv.com,proxy
 host-suffix,images.blackmagicdesign.com,proxy
 host-suffix,images.blockscan.com,proxy
@@ -3563,6 +3565,7 @@ host-suffix,resize.yandex.net,proxy
 host-suffix,resizing.flixster.com,proxy
 host-suffix,resource-accel.fs.com,proxy
 host-suffix,resource.akashic.coe.nicovideo.jp,proxy
+host-suffix,resource.flomoapp.com,proxy
 host-suffix,resource.fs.com,proxy
 host-suffix,resource.logitech.com,proxy
 host-suffix,resource.logitechg.com,proxy
@@ -3680,6 +3683,7 @@ host-suffix,s3media.squarespace.com,proxy
 host-suffix,s4.anilist.co,proxy
 host-suffix,s4.freebeacon.com,proxy
 host-suffix,s4.itho.me,proxy
+host-suffix,s53.erome.com,proxy
 host-suffix,s8.maxstream.org,proxy
 host-suffix,safebrowsing.apple,proxy
 host-suffix,safebrowsing.brave.com,proxy

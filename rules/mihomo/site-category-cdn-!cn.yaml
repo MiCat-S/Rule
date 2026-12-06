@@ -463,6 +463,7 @@ payload:
     - DOMAIN-SUFFIX,audio.rfa.org
     - DOMAIN-SUFFIX,aurora-customization-usw2.lithium.com
     - DOMAIN-SUFFIX,auth.split.io
+    - DOMAIN-SUFFIX,avatar.erome.com
     - DOMAIN-SUFFIX,avatar.freepik.com
     - DOMAIN-SUFFIX,avatar.stefanjudis.com
     - DOMAIN-SUFFIX,avatar.tangled.sh
@@ -2338,6 +2339,7 @@ payload:
     - DOMAIN-SUFFIX,images.arcpublishing.com
     - DOMAIN-SUFFIX,images.arigatotravel.com
     - DOMAIN-SUFFIX,images.axios.com
+    - DOMAIN-SUFFIX,images.barrons.com
     - DOMAIN-SUFFIX,images.bfmtv.com
     - DOMAIN-SUFFIX,images.blackmagicdesign.com
     - DOMAIN-SUFFIX,images.blockscan.com
@@ -3564,6 +3566,7 @@ payload:
     - DOMAIN-SUFFIX,resizing.flixster.com
     - DOMAIN-SUFFIX,resource-accel.fs.com
     - DOMAIN-SUFFIX,resource.akashic.coe.nicovideo.jp
+    - DOMAIN-SUFFIX,resource.flomoapp.com
     - DOMAIN-SUFFIX,resource.fs.com
     - DOMAIN-SUFFIX,resource.logitech.com
     - DOMAIN-SUFFIX,resource.logitechg.com
@@ -3681,6 +3684,7 @@ payload:
     - DOMAIN-SUFFIX,s4.anilist.co
     - DOMAIN-SUFFIX,s4.freebeacon.com
     - DOMAIN-SUFFIX,s4.itho.me
+    - DOMAIN-SUFFIX,s53.erome.com
     - DOMAIN-SUFFIX,s8.maxstream.org
     - DOMAIN-SUFFIX,safebrowsing.apple
     - DOMAIN-SUFFIX,safebrowsing.brave.com
