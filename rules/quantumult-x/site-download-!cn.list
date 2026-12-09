@@ -479,6 +479,7 @@ host-suffix,file.io,proxy
 host-suffix,filebin.net,proxy
 host-suffix,files.1drv.com,proxy
 host-suffix,files.ghostty.org,proxy
+host-suffix,files.vmpal.com,proxy
 host-suffix,files2.freedownloadmanager.org,proxy
 host-suffix,filters.cdn.skk.moe,proxy
 host-suffix,finkmirrors.net,proxy

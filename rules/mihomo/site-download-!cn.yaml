@@ -480,6 +480,7 @@ payload:
     - DOMAIN-SUFFIX,filebin.net
     - DOMAIN-SUFFIX,files.1drv.com
     - DOMAIN-SUFFIX,files.ghostty.org
+    - DOMAIN-SUFFIX,files.vmpal.com
     - DOMAIN-SUFFIX,files2.freedownloadmanager.org
     - DOMAIN-SUFFIX,filters.cdn.skk.moe
     - DOMAIN-SUFFIX,finkmirrors.net
