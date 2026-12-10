@@ -607,6 +607,8 @@ host-suffix,activity05.com,proxy
 host-suffix,activitybyte.com,proxy
 host-suffix,acwifi.net,proxy
 host-suffix,acwing.com,proxy
+host-suffix,ad-cdn.qingting.fm,proxy
+host-suffix,ad-cdn.qtfm.cn,proxy
 host-suffix,ad.api.3g.youku.com,proxy
 host-suffix,ad.api.mobile.youku.com,proxy
 host-suffix,ad.api.moji.com,proxy
@@ -616,7 +618,9 @@ host-suffix,ad.intl.xiaomi.com,proxy
 host-suffix,ad.m.iqiyi.com,proxy
 host-suffix,ad.mi.com,proxy
 host-suffix,ad.mobile.youku.com,proxy
+host-suffix,ad.qingting.fm,proxy
 host-suffix,ad.qq.com,proxy
+host-suffix,ad.qtfm.cn,proxy
 host-suffix,ad.qun.qq.com,proxy
 host-suffix,ad.sina.com.cn,proxy
 host-suffix,ad.tencentmusic.com,proxy
@@ -648,6 +652,8 @@ host-suffix,adhuanxiao.com,proxy
 host-suffix,adimg.mobile.sina.cn,proxy
 host-suffix,adimg.uve.weibo.com,proxy
 host-suffix,adkwai.com,proxy
+host-suffix,adlaunch.qingting.fm,proxy
+host-suffix,adlaunch.qtfm.cn,proxy
 host-suffix,admin5.com,proxy
 host-suffix,admincdn.com,proxy
 host-suffix,admob.xiaomi.com,proxy
@@ -6343,6 +6349,7 @@ host-suffix,qingsongchou.com,proxy
 host-suffix,qingstor.com,proxy
 host-suffix,qingting.fm,proxy
 host-suffix,qingtingai.net,proxy
+host-suffix,qingtingfm.com,proxy
 host-suffix,qingtingtrip.com,proxy
 host-suffix,qingzhouip.com,proxy
 host-suffix,qiniu.com,proxy
@@ -6437,8 +6444,6 @@ host-suffix,qwdjapp.com,proxy
 host-suffix,qweather.com,proxy
 host-suffix,qweather.net,proxy
 host-suffix,qweatherapi.com,proxy
-host-suffix,qwen.ai,proxy
-host-suffix,qwenlm.ai,proxy
 host-suffix,qwps.cn,proxy
 host-suffix,qy.net,proxy
 host-suffix,qyer.com,proxy
