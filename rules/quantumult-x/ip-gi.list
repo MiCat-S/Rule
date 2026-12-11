@@ -33,7 +33,6 @@ ip-cidr,94.26.98.0/23,proxy
 ip-cidr,94.26.101.0/24,proxy
 ip-cidr,94.26.103.0/24,proxy
 ip-cidr,94.26.109.0/24,proxy
-ip-cidr,94.131.0.0/24,proxy
 ip-cidr,94.131.1.16/28,proxy
 ip-cidr,94.131.1.32/27,proxy
 ip-cidr,94.131.1.64/26,proxy

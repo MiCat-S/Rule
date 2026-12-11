@@ -1499,7 +1499,6 @@ host-suffix,codeforces.org,proxy
 host-suffix,codepenassets.com,proxy
 host-suffix,coin-images.coingecko.com,proxy
 host-suffix,collaborate.download.prss.microsoft.com,proxy
-host-suffix,collaborateppe.download.prss.microsoft.com,proxy
 host-suffix,colliderimages.com,proxy
 host-suffix,combinatronics.io,proxy
 host-suffix,comm.res.easebar.com,proxy
@@ -3104,7 +3103,6 @@ host-suffix,mpnbenefits.download.prss.microsoft.com,proxy
 host-suffix,mpnbenefitsrtl.download.prss.microsoft.com,proxy
 host-suffix,mpnbenefitsrtluat.download.prss.microsoft.com,proxy
 host-suffix,mqcdn.com,proxy
-host-suffix,msdn.download.prss.microsoft.com,proxy
 host-suffix,msdprod-ad.download.prss.microsoft.com,proxy
 host-suffix,msftauthimages.net,proxy
 host-suffix,msftconnecttest.com,proxy
@@ -4365,7 +4363,6 @@ host-suffix,superhumanstatic.com,proxy
 host-suffix,support-china.apple-support.akadns.net,proxy
 host-suffix,support.apple.com,proxy
 host-suffix,support.content.office.net,proxy
-host-suffix,surface.download.prss.microsoft.com,proxy
 host-suffix,surface.downloads.prss.microsoft.com,proxy
 host-suffix,surge.sh,proxy
 host-suffix,surrit.com,proxy
