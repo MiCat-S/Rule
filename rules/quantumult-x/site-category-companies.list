@@ -4199,6 +4199,7 @@ host-suffix,g-ib.sg,proxy
 host-suffix,g-ib.us,proxy
 host-suffix,g-technology.com,proxy
 host-suffix,g-tun.com,proxy
+host-suffix,g.ai,proxy
 host-suffix,g.cn,proxy
 host-suffix,g.co,proxy
 host-suffix,g.dev,proxy
@@ -7446,6 +7447,7 @@ host-suffix,timelinestoryteller.com,proxy
 host-suffix,timestamp.apple.com,proxy
 host-suffix,timeweb.cloud,proxy
 host-suffix,timeweb.com,proxy
+host-suffix,timeweb.org,proxy
 host-suffix,timeweb.tech,proxy
 host-suffix,timewebcloud.kz,proxy
 host-suffix,tinkerboxapp.com,proxy
@@ -7510,6 +7512,9 @@ host-suffix,tv.apple.com,proxy
 host-suffix,tvappstore.net,proxy
 host-suffix,tvoyodbo.online,proxy
 host-suffix,tvpromise.com,proxy
+host-suffix,tw1.ru,proxy
+host-suffix,tw1.su,proxy
+host-suffix,twc1.net,proxy
 host-suffix,twcstorage.ru,proxy
 host-suffix,tweakadmin.com,proxy
 host-suffix,tweakfilms.com,proxy
@@ -7853,6 +7858,7 @@ host-suffix,webobjects.net,proxy
 host-suffix,webpass.net,proxy
 host-suffix,webpkgcache.com,proxy
 host-suffix,webrtc.org,proxy
+host-suffix,webtm.ru,proxy
 host-suffix,webtoons.com,proxy
 host-suffix,webtoonscorp.com,proxy
 host-suffix,webvisor.com,proxy
@@ -8323,6 +8329,7 @@ host-suffix,yourmonsterbeats.com,proxy
 host-suffix,yourvserver.net,proxy
 host-suffix,youtu.be,proxy
 host-suffix,youtube,proxy
+host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube-ui.l.google.com,proxy
 host-suffix,youtube.ae,proxy

@@ -459,7 +459,6 @@ host-suffix,cupid.iqiyi.com,proxy
 host-suffix,cxhub.ru,proxy
 host-suffix,da.hunantv.com,proxy
 host-suffix,da.mgtv.com,proxy
-host-suffix,data.flurry.com,proxy
 host-suffix,data.microsoft.com,proxy
 host-suffix,data.mistat.india.xiaomi.com,proxy
 host-suffix,data.mistat.intl.xiaomi.com,proxy
@@ -512,6 +511,7 @@ host-suffix,fclog.baidu.com,proxy
 host-suffix,fcmatch.google.com,proxy
 host-suffix,fenxi.360.cn,proxy
 host-suffix,fenxi.com,proxy
+host-suffix,flurry.com,proxy
 host-suffix,fourier.taobao.com,proxy
 host-suffix,fout.jp,proxy
 host-suffix,fpb.sohu.com,proxy

@@ -324,6 +324,7 @@ host-suffix,albank.ru,proxy
 host-suffix,alefbank.com,proxy
 host-suffix,alfa.me,proxy
 host-suffix,alfabank.ru,proxy
+host-suffix,alfabank.sale,proxy
 host-suffix,alfabank.st,proxy
 host-suffix,alfadirect.ru,proxy
 host-suffix,algoritmika.org,proxy
@@ -694,6 +695,9 @@ host-suffix,eaptechka.online,proxy
 host-suffix,eapteka.ru,proxy
 host-suffix,ebs.ru,proxy
 host-suffix,edadeal.ru,proxy
+host-suffix,edna.id,proxy
+host-suffix,edna.io,proxy
+host-suffix,edna.ru,proxy
 host-suffix,edu-74.ru,proxy
 host-suffix,edu.ru,proxy
 host-suffix,edu22.info,proxy
@@ -1127,6 +1131,7 @@ host-suffix,kurganobl.ru,proxy
 host-suffix,kursk.ru,proxy
 host-suffix,kurskduma.ru,proxy
 host-suffix,kuzbank.ru,proxy
+host-suffix,kvantora.ai,proxy
 host-suffix,lamoda.ru,proxy
 host-suffix,lanta.ru,proxy
 host-suffix,lenobl.ru,proxy
@@ -1870,6 +1875,7 @@ host-suffix,t-investlab.ru,proxy
 host-suffix,t-j.ru,proxy
 host-suffix,t-ofp.ru,proxy
 host-suffix,t-pulse.ru,proxy
+host-suffix,t-static-wv.ru,proxy
 host-suffix,t-static.ru,proxy
 host-suffix,t-stekovka.ru,proxy
 host-suffix,t-tech.dev,proxy
@@ -1903,6 +1909,7 @@ host-suffix,taxiguru.org,proxy
 host-suffix,taxitax.org,proxy
 host-suffix,taxsee.com,proxy
 host-suffix,tb-esim.ru,proxy
+host-suffix,tb.ru,proxy
 host-suffix,tbank-online.com,proxy
 host-suffix,tbank.ru,proxy
 host-suffix,tconf.ru,proxy
@@ -1929,6 +1936,7 @@ host-suffix,time-messenger.ru,proxy
 host-suffix,timerbank.ru,proxy
 host-suffix,timeweb.cloud,proxy
 host-suffix,timeweb.com,proxy
+host-suffix,timeweb.org,proxy
 host-suffix,timeweb.tech,proxy
 host-suffix,timewebcloud.kz,proxy
 host-suffix,tinkoff-edu.ru,proxy
@@ -1944,6 +1952,7 @@ host-suffix,tinsurance.ru,proxy
 host-suffix,tinsurancefuture.ru,proxy
 host-suffix,tips.tips,proxy
 host-suffix,tischenko.su,proxy
+host-suffix,tiwi.pro,proxy
 host-suffix,tkbbank.ru,proxy
 host-suffix,tmiaf.ru,proxy
 host-suffix,tochka-tech.com,proxy
@@ -1953,6 +1962,7 @@ host-suffix,tokenator.top,proxy
 host-suffix,tom.ru,proxy
 host-suffix,tomedu.ru,proxy
 host-suffix,tomsk.ru,proxy
+host-suffix,tomyo.app,proxy
 host-suffix,top-fwz1.mail.ru,proxy
 host-suffix,toyota-bank.ru,proxy
 host-suffix,tpension.ru,proxy
@@ -1979,6 +1989,9 @@ host-suffix,tver.ru,proxy
 host-suffix,tverreg.ru,proxy
 host-suffix,tvigle.ru,proxy
 host-suffix,tvoyodbo.online,proxy
+host-suffix,tw1.ru,proxy
+host-suffix,tw1.su,proxy
+host-suffix,twc1.net,proxy
 host-suffix,twcstorage.ru,proxy
 host-suffix,tyumen-city.ru,proxy
 host-suffix,tyumen.ru,proxy
@@ -2177,6 +2190,7 @@ host-suffix,wbstatic.ru,proxy
 host-suffix,wbtek.ru,proxy
 host-suffix,wbwh.ru,proxy
 host-suffix,wbwh.tech,proxy
+host-suffix,webtm.ru,proxy
 host-suffix,webtypikon.ru,proxy
 host-suffix,webvisor.com,proxy
 host-suffix,webvisor.org,proxy

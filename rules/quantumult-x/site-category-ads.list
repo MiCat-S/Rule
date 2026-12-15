@@ -161,7 +161,6 @@ host,xapi.ozonru.me,proxy
 host,xray.mail.ru,proxy
 host-suffix,2mdn-cn.net,proxy
 host-suffix,2mdn.net,proxy
-host-suffix,51.la,proxy
 host-suffix,51y5.net,proxy
 host-suffix,a.adtng.com,proxy
 host-suffix,a.alimama.cn,proxy
@@ -434,7 +433,6 @@ host-suffix,cupid.iqiyi.com,proxy
 host-suffix,cxhub.ru,proxy
 host-suffix,da.hunantv.com,proxy
 host-suffix,da.mgtv.com,proxy
-host-suffix,data.flurry.com,proxy
 host-suffix,data.mistat.india.xiaomi.com,proxy
 host-suffix,data.mistat.intl.xiaomi.com,proxy
 host-suffix,data.mistat.rus.xiaomi.com,proxy

@@ -484,6 +484,7 @@ host-suffix,foofle.com,proxy
 host-suffix,froogle.com,proxy
 host-suffix,fuchsia.dev,proxy
 host-suffix,g-tun.com,proxy
+host-suffix,g.ai,proxy
 host-suffix,g.cn,proxy
 host-suffix,g.co,proxy
 host-suffix,g.dev,proxy
@@ -799,6 +800,7 @@ host-suffix,xn--qcka1pmc,proxy
 host-suffix,xplr.co,proxy
 host-suffix,youtu.be,proxy
 host-suffix,youtube,proxy
+host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube-ui.l.google.com,proxy
 host-suffix,youtube.ae,proxy

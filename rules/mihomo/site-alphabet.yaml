@@ -487,6 +487,7 @@ payload:
     - DOMAIN-SUFFIX,froogle.com
     - DOMAIN-SUFFIX,fuchsia.dev
     - DOMAIN-SUFFIX,g-tun.com
+    - DOMAIN-SUFFIX,g.ai
     - DOMAIN-SUFFIX,g.cn
     - DOMAIN-SUFFIX,g.co
     - DOMAIN-SUFFIX,g.dev
@@ -806,6 +807,7 @@ payload:
     - DOMAIN-SUFFIX,xplr.co
     - DOMAIN-SUFFIX,youtu.be
     - DOMAIN-SUFFIX,youtube
+    - DOMAIN-SUFFIX,youtube-3rd-party.com
     - DOMAIN-SUFFIX,youtube-nocookie.com
     - DOMAIN-SUFFIX,youtube-ui.l.google.com
     - DOMAIN-SUFFIX,youtube.ae
