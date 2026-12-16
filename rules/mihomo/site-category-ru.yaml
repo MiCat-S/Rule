@@ -235,6 +235,7 @@ payload:
     - DOMAIN,xapi.ozon.ru
     - DOMAIN,xapi.ozonru.me
     - DOMAIN,xray.mail.ru
+    - DOMAIN-SUFFIX,1440.space
     - DOMAIN-SUFFIX,1917live.red
     - DOMAIN-SUFFIX,1c-bitrix.ru
     - DOMAIN-SUFFIX,1prime.ru
@@ -952,6 +953,7 @@ payload:
     - DOMAIN-SUFFIX,ilovesakura.ru
     - DOMAIN-SUFFIX,iltumen.ru
     - DOMAIN-SUFFIX,imgsmail.ru
+    - DOMAIN-SUFFIX,imob.is
     - DOMAIN-SUFFIX,in-bank.ru
     - DOMAIN-SUFFIX,inbox.ru
     - DOMAIN-SUFFIX,ingobank.ru
