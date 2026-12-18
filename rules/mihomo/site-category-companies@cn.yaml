@@ -18,6 +18,7 @@ payload:
     - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
     - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
     - DOMAIN,amp-api-edge.apps.apple.com
+    - DOMAIN,amp-api-edge.media.apple.com
     - DOMAIN,amp-api-edge.music.apple.com
     - DOMAIN,amp-api-search-edge.apps.apple.com
     - DOMAIN,amp-api-updates.apps.apple.com
@@ -435,6 +436,7 @@ payload:
     - DOMAIN,s5.mzstatic.com
     - DOMAIN,safebrowsing-cache.google.com
     - DOMAIN,safebrowsing.googleapis.com
+    - DOMAIN,sandbox.itunes.apple.com
     - DOMAIN,scanservice1.qcpp1.net
     - DOMAIN,sdx.microsoft.com
     - DOMAIN,se-edge.itunes.apple.com

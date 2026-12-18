@@ -76,6 +76,7 @@ host,amc.yandex.ru,proxy
 host,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,proxy
 host,amp-api-edge-lb.itunes-apple.com.akadns.net,proxy
 host,amp-api-edge.apps.apple.com,proxy
+host,amp-api-edge.media.apple.com,proxy
 host,amp-api-edge.music.apple.com,proxy
 host,amp-api-search-edge.apps.apple.com,proxy
 host,amp-api-updates.apps.apple.com,proxy
@@ -689,6 +690,7 @@ host,s5.mzstatic.com,proxy
 host,sa78gs.wpc.edgecastcdn.net,proxy
 host,safebrowsing-cache.google.com,proxy
 host,safebrowsing.googleapis.com,proxy
+host,sandbox.itunes.apple.com,proxy
 host,scanservice1.qcpp1.net,proxy
 host,scholar.google.ae,proxy
 host,scholar.google.at,proxy

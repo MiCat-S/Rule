@@ -3,7 +3,6 @@ host,res-2.cdn.office.net,proxy
 host,res-h3.public.cdn.office.net,proxy
 host,res.cdn.office.net,proxy
 host,statics.teams.cdn.office.net,proxy
-host-suffix,0x0.st,proxy
 host-suffix,1a-1791.com,proxy
 host-suffix,1passwordusercontent.ca,proxy
 host-suffix,1passwordusercontent.com,proxy
@@ -3733,7 +3732,6 @@ host-suffix,sdk.qikify.com,proxy
 host-suffix,sdk.snapkit.com,proxy
 host-suffix,sdk.split.io,proxy
 host-suffix,sdks.automizely.com,proxy
-host-suffix,sdx.microsoft.com,proxy
 host-suffix,seadn.io,proxy
 host-suffix,seal-newyork.bbb.org,proxy
 host-suffix,searchanise-ef84.kxcdn.com,proxy
@@ -4871,7 +4869,6 @@ host-suffix,xingcdn.com,proxy
 host-suffix,xlog.app,proxy
 host-suffix,xm-apps-static.com,proxy
 host-suffix,xnxx-cdn.com,proxy
-host-suffix,xp.apple.com,proxy
 host-suffix,xpaywalletcdn.azureedge.net,proxy
 host-suffix,xvideos-cdn.com,proxy
 host-suffix,y.yarn.co,proxy
