@@ -3879,6 +3879,7 @@ host-suffix,hismarttv.com,proxy
 host-suffix,hitevision-solutions.com,proxy
 host-suffix,hitv.com,proxy
 host-suffix,hiu58.cn,proxy
+host-suffix,hivoice.cn,proxy
 host-suffix,hiyd.com,proxy
 host-suffix,hjapi.com,proxy
 host-suffix,hjfile.cn,proxy
@@ -5405,6 +5406,7 @@ host-suffix,markji.com,proxy
 host-suffix,marscode.cn,proxy
 host-suffix,marscode.com,proxy
 host-suffix,marscode.com.cn,proxy
+host-suffix,marvis.qq.com,proxy
 host-suffix,mashangfangxin.com,proxy
 host-suffix,mashort.cn,proxy
 host-suffix,matpool.com,proxy
@@ -5550,6 +5552,8 @@ host-suffix,mijia.tech,proxy
 host-suffix,mijisou.com,proxy
 host-suffix,mikecrm.com,proxy
 host-suffix,mil.cn,proxy
+host-suffix,mimo.mi.com,proxy
+host-suffix,mimo.xiaomi.com,proxy
 host-suffix,minapp.com,proxy
 host-suffix,mindspore.cn,proxy
 host-suffix,mingxuan.store,proxy
@@ -6960,6 +6964,7 @@ host-suffix,stcn.com,proxy
 host-suffix,stdaily.com,proxy
 host-suffix,steam302.xyz,proxy
 host-suffix,steampp.net,proxy
+host-suffix,stepfun.com,proxy
 host-suffix,stkfanli.com,proxy
 host-suffix,sto-express.cn,proxy
 host-suffix,sto-express.com,proxy
@@ -7686,6 +7691,7 @@ host-suffix,uniscan.cn,proxy
 host-suffix,unisdigital.com,proxy
 host-suffix,unisemicon.com,proxy
 host-suffix,unisoc.com,proxy
+host-suffix,unisound.com,proxy
 host-suffix,unispc.com,proxy
 host-suffix,uniswdc.com,proxy
 host-suffix,unity.cn,proxy
@@ -8081,6 +8087,7 @@ host-suffix,wenxiaozhan.cn,proxy
 host-suffix,wenxiaozhan.com,proxy
 host-suffix,wenxiaozhan.net,proxy
 host-suffix,wenxin-ge.com,proxy
+host-suffix,wenxin.baidu.com,proxy
 host-suffix,werepository.com.cn,proxy
 host-suffix,west.cn,proxy
 host-suffix,west95582.com,proxy
@@ -8561,7 +8568,6 @@ host-suffix,yiwan.com,proxy
 host-suffix,yiwanzhushou.com,proxy
 host-suffix,yixc.com,proxy
 host-suffix,yixi.tv,proxy
-host-suffix,yiyan.baidu.com,proxy
 host-suffix,yiyaojd.com,proxy
 host-suffix,yiyouliao.com,proxy
 host-suffix,yizhibo.com,proxy
@@ -8727,6 +8733,7 @@ host-suffix,yunxindns.com,proxy
 host-suffix,yunxinfw.com,proxy
 host-suffix,yunxiu.com,proxy
 host-suffix,yunzhijia.com,proxy
+host-suffix,yunzhisheng.cn,proxy
 host-suffix,yunzhuxue.com,proxy
 host-suffix,yupao.com,proxy
 host-suffix,yupaowang.com,proxy
