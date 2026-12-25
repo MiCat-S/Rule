@@ -3,13 +3,17 @@ host,2mdn-cn.net,proxy
 host,2mdn.net,proxy
 host,admob-cn.com,proxy
 host,adservice.google.com,proxy
-host,ai.google.dev,proxy
 host,aicode.clients.google.com,proxy
 host,aicode.clients6.google.com,proxy
+host,aicode.googleapis.com,proxy
+host,aida.googleapis.com,proxy
+host,aisandbox-pa.googleapis.com,proxy
 host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
 host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
+host,alkalimakersuiteapplets.pa.clients.google.com,proxy
+host,alkalimakersuiteapplets.pa.clients6.google.com,proxy
 host,alt1-mtalk.google.com,proxy
 host,alt2-mtalk.google.com,proxy
 host,alt3-mtalk.google.com,proxy
@@ -88,8 +92,10 @@ host,g0.gstatic.com,proxy
 host,g1.gstatic.com,proxy
 host,g2.gstatic.com,proxy
 host,g3.gstatic.com,proxy
+host,geller-pa.googleapis.com,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
+host,generativelanguage.googleapis.com,proxy
 host,go.corp.google.com,proxy
 host,gonglchuangl.net,proxy
 host,gongyichuangyi.net,proxy
@@ -119,6 +125,7 @@ host,gtm.oasisfeng.com,proxy
 host,i.pki.goog,proxy
 host,imasdk.googleapis.com,proxy
 host,l2-uberproxy.corp.google.com,proxy
+host,labstailwind.pa.googleapis.com,proxy
 host,logger-dev.corp.google.com,proxy
 host,logger.corp.google.com,proxy
 host,login.corp.google.com,proxy
@@ -136,6 +143,7 @@ host,performanceparameters.googleapis.com,proxy
 host,pki-goog.l.google.com,proxy
 host,pki.google.com,proxy
 host,preprod-publicca.googleapis.com,proxy
+host,proactivebackend-pa.googleapis.com,proxy
 host,prod-controlbe.floonet.goog,proxy
 host,prod-databe.floonet.goog,proxy
 host,prod.databe.floonet.goog,proxy
@@ -162,6 +170,7 @@ host,redirector.gvt1.com,proxy
 host,redirector.offline-maps.gvt1.com,proxy
 host,redirector.snap.gvt1.com,proxy
 host,redirector.xn--ngstr-lra8j.com,proxy
+host,robinfrontend-pa.googleapis.com,proxy
 host,safebrowsing-cache.google.com,proxy
 host,safebrowsing.googleapis.com,proxy
 host,scanservice1.qcpp1.net,proxy
@@ -296,10 +305,9 @@ host-suffix,advertiserscommunity.com,proxy
 host-suffix,adwords-community.com,proxy
 host-suffix,adwords.com,proxy
 host-suffix,adwordsexpress.com,proxy
+host-suffix,ai.dev,proxy
+host-suffix,ai.google.dev,proxy
 host-suffix,ai.studio,proxy
-host-suffix,aicode.googleapis.com,proxy
-host-suffix,aida.googleapis.com,proxy
-host-suffix,aisandbox-pa.googleapis.com,proxy
 host-suffix,aistudio.google.com,proxy
 host-suffix,analytics-alv.google.com,proxy
 host-suffix,android,proxy
@@ -492,13 +500,11 @@ host-suffix,g.page,proxy
 host-suffix,gateway.dev,proxy
 host-suffix,gbiz,proxy
 host-suffix,gcr.io,proxy
-host-suffix,geller-pa.googleapis.com,proxy
 host-suffix,gemini.google,proxy
 host-suffix,gemini.google.com,proxy
 host-suffix,gemini.gstatic.com,proxy
 host-suffix,gemma.ai,proxy
 host-suffix,generativeai.google,proxy
-host-suffix,generativelanguage.googleapis.com,proxy
 host-suffix,gerritcodereview.com,proxy
 host-suffix,get.app,proxy
 host-suffix,get.dev,proxy
@@ -647,7 +653,6 @@ host-suffix,keytransparency.foo,proxy
 host-suffix,keytransparency.org,proxy
 host-suffix,labs.google,proxy
 host-suffix,labs.google.com,proxy
-host-suffix,labstailwind.pa.googleapis.com,proxy
 host-suffix,lanternal.com,proxy
 host-suffix,like.com,proxy
 host-suffix,madewithcode.com,proxy
@@ -708,7 +713,6 @@ host-suffix,polymer-project.org,proxy
 host-suffix,polymerproject.org,proxy
 host-suffix,postini.com,proxy
 host-suffix,privacysandbox.com,proxy
-host-suffix,proactivebackend-pa.googleapis.com,proxy
 host-suffix,projectara.com,proxy
 host-suffix,projectbaseline.com,proxy
 host-suffix,pub.dev,proxy
@@ -719,7 +723,6 @@ host-suffix,quiksee.com,proxy
 host-suffix,registry.google,proxy
 host-suffix,revolv.com,proxy
 host-suffix,ridepenguin.com,proxy
-host-suffix,robinfrontend-pa.googleapis.com,proxy
 host-suffix,run.app,proxy
 host-suffix,savethedate.foo,proxy
 host-suffix,saynow.com,proxy

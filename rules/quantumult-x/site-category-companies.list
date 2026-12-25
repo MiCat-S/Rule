@@ -56,13 +56,17 @@ host,adservice.google.com,proxy
 host,adv.rustore.ru,proxy
 host,adv.vk.ru,proxy
 host,advk.vk.ru,proxy
-host,ai.google.dev,proxy
 host,aicode.clients.google.com,proxy
 host,aicode.clients6.google.com,proxy
+host,aicode.googleapis.com,proxy
+host,aida.googleapis.com,proxy
+host,aisandbox-pa.googleapis.com,proxy
 host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
 host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
+host,alkalimakersuiteapplets.pa.clients.google.com,proxy
+host,alkalimakersuiteapplets.pa.clients6.google.com,proxy
 host,alt-r.my.com,proxy
 host,alt1-mtalk.google.com,proxy
 host,alt2-mtalk.google.com,proxy
@@ -339,8 +343,10 @@ host,g0.gstatic.com,proxy
 host,g1.gstatic.com,proxy
 host,g2.gstatic.com,proxy
 host,g3.gstatic.com,proxy
+host,geller-pa.googleapis.com,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
+host,generativelanguage.googleapis.com,proxy
 host,gigabyte2.azureedge.net,proxy
 host,github-api.arkoselabs.com,proxy
 host,github-cloud.s3.amazonaws.com,proxy
@@ -483,6 +489,7 @@ host,ksn-url.geoksn.kaspersky.com,proxy
 host,ksn-verdict-geo.kaspersky-labs.com,proxy
 host,ksn-verdict.geoksn.kaspersky.com,proxy
 host,l2-uberproxy.corp.google.com,proxy
+host,labstailwind.pa.googleapis.com,proxy
 host,lex.download.prss.microsoft.com,proxy
 host,lexuat.download.prss.microsoft.com,proxy
 host,lgelectronics.122.2o7.net,proxy
@@ -596,6 +603,7 @@ host,podcasts.itunes.apple.com,proxy
 host,poshtestgallery.cloudapp.net,proxy
 host,practivate.adobe.com,proxy
 host,preprod-publicca.googleapis.com,proxy
+host,proactivebackend-pa.googleapis.com,proxy
 host,probe.siri.apple.com,proxy
 host,prod-controlbe.floonet.goog,proxy
 host,prod-databe.floonet.goog,proxy
@@ -658,6 +666,7 @@ host,refresh-bkg.activation-v2.kaspersky.com,proxy
 host,reklama.mail.ru,proxy
 host,report.ap.yandex-net.ru,proxy
 host,rink.hockeyapp.net,proxy
+host,robinfrontend-pa.googleapis.com,proxy
 host,rs.mail.ru,proxy
 host,rsm.download.prss.microsoft.com,proxy
 host,rt.services.visualstudio.com,proxy
@@ -1259,10 +1268,10 @@ host-suffix,affinity.studio,proxy
 host-suffix,aggresmart.com,proxy
 host-suffix,ai-robotics.gmo,proxy
 host-suffix,ai-web3.gmo,proxy
+host-suffix,ai.dev,proxy
+host-suffix,ai.google.dev,proxy
 host-suffix,ai.meta.com,proxy
 host-suffix,ai.studio,proxy
-host-suffix,aicode.googleapis.com,proxy
-host-suffix,aida.googleapis.com,proxy
 host-suffix,aidemos.meta.com,proxy
 host-suffix,air-watch.com,proxy
 host-suffix,airgonetworks.com,proxy
@@ -1276,7 +1285,6 @@ host-suffix,airtunes.info,proxy
 host-suffix,airtunes.net,proxy
 host-suffix,airwatchexpress.com,proxy
 host-suffix,airwatchqa.com,proxy
-host-suffix,aisandbox-pa.googleapis.com,proxy
 host-suffix,aistudio.google.com,proxy
 host-suffix,aiv-cdn.net,proxy
 host-suffix,aka.ms,proxy
@@ -4241,7 +4249,6 @@ host-suffix,geforce.co.kr,proxy
 host-suffix,geforce.co.uk,proxy
 host-suffix,geforce.com,proxy
 host-suffix,geforce.com.tw,proxy
-host-suffix,geller-pa.googleapis.com,proxy
 host-suffix,gemfire.net,proxy
 host-suffix,gemini.google,proxy
 host-suffix,gemini.google.com,proxy
@@ -4249,7 +4256,6 @@ host-suffix,gemini.gstatic.com,proxy
 host-suffix,gemini.yahoo.com,proxy
 host-suffix,gemma.ai,proxy
 host-suffix,generativeai.google,proxy
-host-suffix,generativelanguage.googleapis.com,proxy
 host-suffix,genetic-technologies.am,proxy
 host-suffix,geneticconstructor.com,proxy
 host-suffix,genotek.am,proxy
@@ -5574,7 +5580,6 @@ host-suffix,kynogon.com,proxy
 host-suffix,l-msedge.net,proxy
 host-suffix,labs.google,proxy
 host-suffix,labs.google.com,proxy
-host-suffix,labstailwind.pa.googleapis.com,proxy
 host-suffix,lanternal.com,proxy
 host-suffix,lasersawapp.com,proxy
 host-suffix,latampartneruniversity.com,proxy
@@ -6740,7 +6745,6 @@ host-suffix,printspots.com,proxy
 host-suffix,printspots.net,proxy
 host-suffix,prismlive.com,proxy
 host-suffix,privacysandbox.com,proxy
-host-suffix,proactivebackend-pa.googleapis.com,proxy
 host-suffix,prod-my.games,proxy
 host-suffix,prod.service.minerva.devices.a2z.com,proxy
 host-suffix,product.gmo,proxy
@@ -6903,7 +6907,6 @@ host-suffix,revitsucks.net,proxy
 host-suffix,revolv.com,proxy
 host-suffix,ridepenguin.com,proxy
 host-suffix,rk.com,proxy
-host-suffix,robinfrontend-pa.googleapis.com,proxy
 host-suffix,robobat.com,proxy
 host-suffix,robotoffice.com,proxy
 host-suffix,rocksdb.com,proxy
