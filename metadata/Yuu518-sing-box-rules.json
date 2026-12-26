@@ -1,12 +1,12 @@
 {
   "repository": "Yuu518/sing-box-rules",
   "branch": "rule_set",
-  "commit": "9f73409ef32eb4008c6bbf1fdc224c319dfd613e",
-  "source": "https://github.com/Yuu518/sing-box-rules/tree/9f73409ef32eb4008c6bbf1fdc224c319dfd613e",
-  "rule_sets": 2309,
-  "json_files": 2307,
-  "binary_files": 2309,
+  "commit": "b96ca604d3f386bc529ca8136ce35fda6919b98f",
+  "source": "https://github.com/Yuu518/sing-box-rules/tree/b96ca604d3f386bc529ca8136ce35fda6919b98f",
+  "rule_sets": 2311,
+  "json_files": 2309,
+  "binary_files": 2311,
   "binary_only": 2,
-  "files": 4616,
-  "bytes": 60006558
+  "files": 4620,
+  "bytes": 60023326
 }
