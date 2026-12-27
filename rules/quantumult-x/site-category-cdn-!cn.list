@@ -254,6 +254,7 @@ host-suffix,assets.cloudpilot.ai,proxy
 host-suffix,assets.cmcmarkets.com,proxy
 host-suffix,assets.codeguru.com,proxy
 host-suffix,assets.codepen.io,proxy
+host-suffix,assets.coderabbit.ai,proxy
 host-suffix,assets.coinbase.com,proxy
 host-suffix,assets.coingecko.com,proxy
 host-suffix,assets.context.ly,proxy
@@ -1760,6 +1761,7 @@ host-suffix,eep.io,proxy
 host-suffix,eggjs.org,proxy
 host-suffix,ehgt.org,proxy
 host-suffix,eightcha.com,proxy
+host-suffix,elfsightcdn.com,proxy
 host-suffix,els-cdn.com,proxy
 host-suffix,embed-audio.cnevids.com,proxy
 host-suffix,embed-cloudfront.wistia.com,proxy
@@ -2993,6 +2995,7 @@ host-suffix,media.infosec.exchange,proxy
 host-suffix,media.inhumanity.com,proxy
 host-suffix,media.invisioncic.com,proxy
 host-suffix,media.istockphoto.com,proxy
+host-suffix,media.jewelfeed.com,proxy
 host-suffix,media.karousell.com,proxy
 host-suffix,media.kit.com,proxy
 host-suffix,media.lantern.io,proxy
