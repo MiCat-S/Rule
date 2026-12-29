@@ -1,7 +1,7 @@
 {
-  "source_rule_sets": 2311,
-  "converted_rule_sets": 2309,
-  "rules": 1737835,
+  "source_rule_sets": 2314,
+  "converted_rule_sets": 2312,
+  "rules": 1739655,
   "binary_only": [
     "site-awavenue-ads",
     "site-category-ads-all-adguard"
