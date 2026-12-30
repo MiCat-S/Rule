@@ -28,7 +28,9 @@ host-suffix,alog.umeng.com,proxy
 host-suffix,alog.umengcloud.com,proxy
 host-suffix,alogs.umeng.com,proxy
 host-suffix,alogus.umeng.com,proxy
+host-suffix,analytics-sg.tiktok.com,proxy
 host-suffix,analytics.163.com,proxy
+host-suffix,analytics.tiktok.com,proxy
 host-suffix,applogcdn.com,proxy
 host-suffix,badjs.weixinbridge.com,proxy
 host-suffix,base.api.my7v.com,proxy

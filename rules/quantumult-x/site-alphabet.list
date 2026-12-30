@@ -555,6 +555,7 @@ host-suffix,google-access.net,proxy
 host-suffix,google-analytics-cn.com,proxy
 host-suffix,google-analytics.com,proxy
 host-suffix,google-syndication.com,proxy
+host-suffix,google.ai,proxy
 host-suffix,google.berlin,proxy
 host-suffix,google.com,proxy
 host-suffix,google.dev,proxy

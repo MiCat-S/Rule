@@ -183,10 +183,13 @@ host-suffix,admusicpic.music.126.net,proxy
 host-suffix,adnet.qq.com,proxy
 host-suffix,adping.qq.com,proxy
 host-suffix,adpm.app.qq.com,proxy
+host-suffix,ads-api.tiktok.com,proxy
+host-suffix,ads-sg.tiktok.com,proxy
 host-suffix,ads-union.jd.com,proxy
 host-suffix,ads.music.126.net,proxy
 host-suffix,ads.service.kugou.com,proxy
 host-suffix,ads.sina.com,proxy
+host-suffix,ads.tiktok.com,proxy
 host-suffix,ads.uc.cn,proxy
 host-suffix,ads.union.jd.com,proxy
 host-suffix,adsclick.qq.com,proxy
@@ -392,6 +395,7 @@ host-suffix,amemv.cn,proxy
 host-suffix,amemv.com,proxy
 host-suffix,amemv.net,proxy
 host-suffix,ami-alliance.org.cn,proxy
+host-suffix,analytics-sg.tiktok.com,proxy
 host-suffix,analytics.163.com,proxy
 host-suffix,analytics.tiktok.com,proxy
 host-suffix,anav.com,proxy
@@ -768,7 +772,9 @@ host-suffix,cainiaoyizhan.com,proxy
 host-suffix,caiyu.com,proxy
 host-suffix,capcut.cn,proxy
 host-suffix,capcut.com,proxy
+host-suffix,capcutapi.com,proxy
 host-suffix,capcutcdn-us.com,proxy
+host-suffix,capcutstatic.com,proxy
 host-suffix,ccb-life.com.cn,proxy
 host-suffix,ccb.cn,proxy
 host-suffix,ccb.com,proxy
@@ -1079,6 +1085,7 @@ host-suffix,cmpay.com,proxy
 host-suffix,cmread.com,proxy
 host-suffix,cmvideo.cn,proxy
 host-suffix,cn-beijing.aliyuncs.com,proxy
+host-suffix,cn-beijing.maas.aliyuncs.com,proxy
 host-suffix,cn-chengdu.aliyuncs.com,proxy
 host-suffix,cn-guangzhou.aliyuncs.com,proxy
 host-suffix,cn-ha.mqtt.io.mi.com,proxy
@@ -1168,6 +1175,7 @@ host-suffix,dailygn.com,proxy
 host-suffix,damai.cn,proxy
 host-suffix,danniao.com,proxy
 host-suffix,dao123.com,proxy
+host-suffix,dashscope.aliyuncs.com,proxy
 host-suffix,data.mistat.india.xiaomi.com,proxy
 host-suffix,data.mistat.intl.xiaomi.com,proxy
 host-suffix,data.mistat.rus.xiaomi.com,proxy
@@ -1288,6 +1296,7 @@ host-suffix,dothework.cn,proxy
 host-suffix,doticloud.com,proxy
 host-suffix,doubao-dev.com,proxy
 host-suffix,doubao.com,proxy
+host-suffix,doubao.link,proxy
 host-suffix,doubaoapps.com,proxy
 host-suffix,doubaocdn.com,proxy
 host-suffix,doubo03.com,proxy
@@ -2866,6 +2875,7 @@ host-suffix,tencentcloud.com,proxy
 host-suffix,tencentcloudapi.com,proxy
 host-suffix,tencentcloudclub.com,proxy
 host-suffix,tencentcloudcr.com,proxy
+host-suffix,tencentcloudmaas.com,proxy
 host-suffix,tencentcloudmarket.com,proxy
 host-suffix,tencentcloudns.com,proxy
 host-suffix,tencentcloudsec.com,proxy
@@ -2885,6 +2895,7 @@ host-suffix,tencentelasticsearch.com,proxy
 host-suffix,tencentgames.com,proxy
 host-suffix,tencentid.com,proxy
 host-suffix,tencentidentity.com,proxy
+host-suffix,tencentmaas.com,proxy
 host-suffix,tencentmiying.com,proxy
 host-suffix,tencentmusic.com,proxy
 host-suffix,tencentproxy.com,proxy

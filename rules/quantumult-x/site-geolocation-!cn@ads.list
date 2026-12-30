@@ -8,6 +8,7 @@ host,adblogger.vk.com,proxy
 host,adblogger.vk.ru,proxy
 host,adeventtracker.spotify.com,proxy
 host,adfstat.yandex.ru,proxy
+host,ads-api.twitter.com,proxy
 host,ads-gate.wildberries.ru,proxy
 host,ads-img.mozilla.org,proxy
 host,ads-integration.rustore.ru,proxy

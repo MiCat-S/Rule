@@ -58,10 +58,13 @@ host-suffix,admusicpic.music.126.net,proxy
 host-suffix,adnet.qq.com,proxy
 host-suffix,adping.qq.com,proxy
 host-suffix,adpm.app.qq.com,proxy
+host-suffix,ads-api.tiktok.com,proxy
+host-suffix,ads-sg.tiktok.com,proxy
 host-suffix,ads-union.jd.com,proxy
 host-suffix,ads.music.126.net,proxy
 host-suffix,ads.service.kugou.com,proxy
 host-suffix,ads.sina.com,proxy
+host-suffix,ads.tiktok.com,proxy
 host-suffix,ads.uc.cn,proxy
 host-suffix,ads.union.jd.com,proxy
 host-suffix,adsclick.qq.com,proxy
@@ -94,7 +97,6 @@ host-suffix,alog.umengcloud.com,proxy
 host-suffix,alogs.umeng.com,proxy
 host-suffix,alogus.umeng.com,proxy
 host-suffix,analytics.163.com,proxy
-host-suffix,analytics.tiktok.com,proxy
 host-suffix,ar.umeng.com,proxy
 host-suffix,aspect-upush.umeng.com,proxy
 host-suffix,atanx.alicdn.com,proxy

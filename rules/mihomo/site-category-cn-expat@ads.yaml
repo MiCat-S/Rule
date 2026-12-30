@@ -59,10 +59,13 @@ payload:
     - DOMAIN-SUFFIX,adnet.qq.com
     - DOMAIN-SUFFIX,adping.qq.com
     - DOMAIN-SUFFIX,adpm.app.qq.com
+    - DOMAIN-SUFFIX,ads-api.tiktok.com
+    - DOMAIN-SUFFIX,ads-sg.tiktok.com
     - DOMAIN-SUFFIX,ads-union.jd.com
     - DOMAIN-SUFFIX,ads.music.126.net
     - DOMAIN-SUFFIX,ads.service.kugou.com
     - DOMAIN-SUFFIX,ads.sina.com
+    - DOMAIN-SUFFIX,ads.tiktok.com
     - DOMAIN-SUFFIX,ads.uc.cn
     - DOMAIN-SUFFIX,ads.union.jd.com
     - DOMAIN-SUFFIX,adsclick.qq.com
@@ -95,7 +98,6 @@ payload:
     - DOMAIN-SUFFIX,alogs.umeng.com
     - DOMAIN-SUFFIX,alogus.umeng.com
     - DOMAIN-SUFFIX,analytics.163.com
-    - DOMAIN-SUFFIX,analytics.tiktok.com
     - DOMAIN-SUFFIX,ar.umeng.com
     - DOMAIN-SUFFIX,aspect-upush.umeng.com
     - DOMAIN-SUFFIX,atanx.alicdn.com

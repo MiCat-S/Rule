@@ -9,6 +9,7 @@ payload:
     - DOMAIN,adblogger.vk.ru
     - DOMAIN,adeventtracker.spotify.com
     - DOMAIN,adfstat.yandex.ru
+    - DOMAIN,ads-api.twitter.com
     - DOMAIN,ads-gate.wildberries.ru
     - DOMAIN,ads-img.mozilla.org
     - DOMAIN,ads-integration.rustore.ru

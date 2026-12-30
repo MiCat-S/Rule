@@ -553,6 +553,7 @@ payload:
     - DOMAIN-SUFFIX,google-analytics-cn.com
     - DOMAIN-SUFFIX,google-analytics.com
     - DOMAIN-SUFFIX,google-syndication.com
+    - DOMAIN-SUFFIX,google.ai
     - DOMAIN-SUFFIX,google.berlin
     - DOMAIN-SUFFIX,google.com
     - DOMAIN-SUFFIX,google.dev

@@ -75,7 +75,9 @@ payload:
     - DOMAIN-SUFFIX,adpm.app.qq.com
     - DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
     - DOMAIN-SUFFIX,ads-api-t.my7v.com
+    - DOMAIN-SUFFIX,ads-api.tiktok.com
     - DOMAIN-SUFFIX,ads-o.res.leiniao.com
+    - DOMAIN-SUFFIX,ads-sg.tiktok.com
     - DOMAIN-SUFFIX,ads-union.jd.com
     - DOMAIN-SUFFIX,ads-uo.api.leiniao.com
     - DOMAIN-SUFFIX,ads-ut.api.leiniao.com
@@ -84,6 +86,7 @@ payload:
     - DOMAIN-SUFFIX,ads.service.kugou.com
     - DOMAIN-SUFFIX,ads.sina.com
     - DOMAIN-SUFFIX,ads.sohu.com
+    - DOMAIN-SUFFIX,ads.tiktok.com
     - DOMAIN-SUFFIX,ads.uc.cn
     - DOMAIN-SUFFIX,ads.union.jd.com
     - DOMAIN-SUFFIX,ads.unitychina.cn
@@ -125,7 +128,6 @@ payload:
     - DOMAIN-SUFFIX,alogs.umeng.com
     - DOMAIN-SUFFIX,alogus.umeng.com
     - DOMAIN-SUFFIX,analytics.163.com
-    - DOMAIN-SUFFIX,analytics.tiktok.com
     - DOMAIN-SUFFIX,apidns.kwd.inkuai.com
     - DOMAIN-SUFFIX,apple.www.letv.com
     - DOMAIN-SUFFIX,ar.umeng.com

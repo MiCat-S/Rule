@@ -7,6 +7,9 @@ host,roovza.inapps.appsflyersdk.com,proxy
 host,roovza.launches.appsflyersdk.com,proxy
 host,roovza.skadsdk.appsflyersdk.com,proxy
 host,wetv.qq.com,proxy
+host-suffix,ads-api.tiktok.com,proxy
+host-suffix,ads-sg.tiktok.com,proxy
+host-suffix,ads.tiktok.com,proxy
 host-suffix,ae-ad-1.myhuaweicloud.com,proxy
 host-suffix,ae-rus.net,proxy
 host-suffix,aedns.ru,proxy
@@ -63,6 +66,7 @@ host-suffix,aliexpress.ru,proxy
 host-suffix,alihealth.hk,proxy
 host-suffix,alipay.hk,proxy
 host-suffix,alipaymo.com,proxy
+host-suffix,analytics-sg.tiktok.com,proxy
 host-suffix,analytics.tiktok.com,proxy
 host-suffix,anker-in.com,proxy
 host-suffix,anker.com,proxy
@@ -126,7 +130,9 @@ host-suffix,c.mi.com,proxy
 host-suffix,ca-east-201.myhuaweicloud.com,proxy
 host-suffix,ca.file.myqcloud.com,proxy
 host-suffix,capcut.com,proxy
+host-suffix,capcutapi.com,proxy
 host-suffix,capcutcdn-us.com,proxy
+host-suffix,capcutstatic.com,proxy
 host-suffix,ccbintl.com.hk,proxy
 host-suffix,ccbseoul.com,proxy
 host-suffix,chinatelecomglobal.com,proxy

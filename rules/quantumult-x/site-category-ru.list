@@ -486,6 +486,7 @@ host-suffix,blanc.ru,proxy
 host-suffix,bm-bank.ru,proxy
 host-suffix,bmwbank.ru,proxy
 host-suffix,boc.ru,proxy
+host-suffix,bonuscake.ru,proxy
 host-suffix,book-catalog.ru,proxy
 host-suffix,book1917.live,proxy
 host-suffix,booking-tec.ru,proxy
@@ -746,6 +747,7 @@ host-suffix,esrt.website,proxy
 host-suffix,etna.ai,proxy
 host-suffix,etradebook.ru,proxy
 host-suffix,eurasiadaily.su,proxy
+host-suffix,eventtrace.ru,proxy
 host-suffix,evrasia.rest,proxy
 host-suffix,evrofinance.ru,proxy
 host-suffix,ewisdom.us.kg,proxy
@@ -1144,6 +1146,7 @@ host-suffix,lenta.tech,proxy
 host-suffix,lerna.ru,proxy
 host-suffix,letai.ru,proxy
 host-suffix,lexgarant.com,proxy
+host-suffix,li.ru,proxy
 host-suffix,lifestyle-tec.ru,proxy
 host-suffix,ligadobra.ru,proxy
 host-suffix,ligastavok-csr.ru,proxy
@@ -1151,6 +1154,7 @@ host-suffix,ligastavok.ru,proxy
 host-suffix,lipetsk.ru,proxy
 host-suffix,list.ru,proxy
 host-suffix,litres.ru,proxy
+host-suffix,liveinternet.ru,proxy
 host-suffix,lockobank.ru,proxy
 host-suffix,log.dzen.ru,proxy
 host-suffix,lovina.app,proxy
@@ -1178,6 +1182,8 @@ host-suffix,mcc250.pub.3gppnetwork.org,proxy
 host-suffix,mcs.st,proxy
 host-suffix,mcx.ru,proxy
 host-suffix,medflex.ru,proxy
+host-suffix,mediametrics.ru,proxy
+host-suffix,mediascope.net,proxy
 host-suffix,mediumquality.ru,proxy
 host-suffix,medlock.ru,proxy
 host-suffix,medrocket.me,proxy
@@ -1558,6 +1564,7 @@ host-suffix,reg.com,proxy
 host-suffix,reg.ru,proxy
 host-suffix,regard.ru,proxy
 host-suffix,regionvideo.ru,proxy
+host-suffix,regprivate.ru,proxy
 host-suffix,relap.mail.ru,proxy
 host-suffix,rencapbank.ru,proxy
 host-suffix,rencredit.ru,proxy
@@ -1959,6 +1966,7 @@ host-suffix,tischenko.su,proxy
 host-suffix,tiwi.pro,proxy
 host-suffix,tkbbank.ru,proxy
 host-suffix,tmiaf.ru,proxy
+host-suffix,tns-counter.ru,proxy
 host-suffix,tochka-tech.com,proxy
 host-suffix,tochka.com,proxy
 host-suffix,tok.media,proxy
@@ -2171,6 +2179,7 @@ host-suffix,walderis.ru,proxy
 host-suffix,wallberis.ru,proxy
 host-suffix,warehouse.domains,proxy
 host-suffix,watchingthehawks.com,proxy
+host-suffix,wavesend.ru,proxy
 host-suffix,wb-bank.ru,proxy
 host-suffix,wb-basket.ru,proxy
 host-suffix,wb-cloud.ru,proxy
@@ -2350,6 +2359,9 @@ host-suffix,xn--p1ai,proxy
 host-suffix,ya.cc,proxy
 host-suffix,ya.ru,proxy
 host-suffix,yadi.sk,proxy
+host-suffix,yadro.com,proxy
+host-suffix,yadro.ru,proxy
+host-suffix,yadrocom.ru,proxy
 host-suffix,yads.tech,proxy
 host-suffix,yaklass.ru,proxy
 host-suffix,yakutia.ru,proxy
