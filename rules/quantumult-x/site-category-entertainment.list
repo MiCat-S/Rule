@@ -46,6 +46,7 @@ host,d1fijc56o1fzod.cloudfront.net,proxy
 host,d1g1f25tn8m2e6.cloudfront.net,proxy
 host,d1k2us671qcoau.cloudfront.net,proxy
 host,d1m7jfoe9zdc1j.cloudfront.net,proxy
+host,d1mgq2hv32qvw2.cloudfront.net,proxy
 host,d1mhjrowxxagfy.cloudfront.net,proxy
 host,d1ndex63qxojbr.cloudfront.net,proxy
 host,d1nu566dreq9vj.cloudfront.net,proxy
@@ -470,6 +471,7 @@ host-suffix,bluearchive-cn.com,proxy
 host-suffix,bluearchive.jp,proxy
 host-suffix,bluearchive.nexon.com,proxy
 host-suffix,blz-contentstack.com,proxy
+host-suffix,blzstatic.com,proxy
 host-suffix,bnxz.net,proxy
 host-suffix,bohemia.net,proxy
 host-suffix,boombeach.com,proxy
