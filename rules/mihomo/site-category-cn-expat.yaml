@@ -230,6 +230,7 @@ payload:
     - DOMAIN-SUFFIX,ai-guardrail.com
     - DOMAIN-SUFFIX,ai-guardrail.com.cn
     - DOMAIN-SUFFIX,ai-kaleidoscope.com
+    - DOMAIN-SUFFIX,aibank.com
     - DOMAIN-SUFFIX,aigc-cloud.com
     - DOMAIN-SUFFIX,aihst8.com
     - DOMAIN-SUFFIX,airchina.ae
@@ -963,6 +964,7 @@ payload:
     - DOMAIN-SUFFIX,cignacmbamc.com
     - DOMAIN-SUFFIX,citic
     - DOMAIN-SUFFIX,citic-prudential.com.cn
+    - DOMAIN-SUFFIX,citicaibank.cn
     - DOMAIN-SUFFIX,citicbank.com
     - DOMAIN-SUFFIX,citiccapital.com
     - DOMAIN-SUFFIX,citiciam.com
@@ -1244,6 +1246,7 @@ payload:
     - DOMAIN-SUFFIX,didichuxing.com
     - DOMAIN-SUFFIX,didiglobal.com
     - DOMAIN-SUFFIX,didimobility.co.jp
+    - DOMAIN-SUFFIX,didipayment.com.cn
     - DOMAIN-SUFFIX,didistatic.com
     - DOMAIN-SUFFIX,diditaxi.com.cn
     - DOMAIN-SUFFIX,dig.bdurl.net
@@ -1622,6 +1625,7 @@ payload:
     - DOMAIN-SUFFIX,hotfix-api.aliyuncs.com
     - DOMAIN-SUFFIX,hq-tracking.qq.com
     - DOMAIN-SUFFIX,hr-welink.com
+    - DOMAIN-SUFFIX,hstong.com
     - DOMAIN-SUFFIX,hsz71.cn
     - DOMAIN-SUFFIX,htrace.wetvinfo.com
     - DOMAIN-SUFFIX,huawei.cn
@@ -2214,12 +2218,14 @@ payload:
     - DOMAIN-SUFFIX,mioffice.cn
     - DOMAIN-SUFFIX,miot-spec.org
     - DOMAIN-SUFFIX,mipay.com
+    - DOMAIN-SUFFIX,mipay.net
     - DOMAIN-SUFFIX,misc.in.duokanbox.com
     - DOMAIN-SUFFIX,missjia.net
     - DOMAIN-SUFFIX,mitvos.com
     - DOMAIN-SUFFIX,miui.com
     - DOMAIN-SUFFIX,miwifi.com
     - DOMAIN-SUFFIX,mixer.sina.cn
+    - DOMAIN-SUFFIX,mixiaojin.com
     - DOMAIN-SUFFIX,mle5p.cn
     - DOMAIN-SUFFIX,mmarket.com
     - DOMAIN-SUFFIX,mmarket6.com
@@ -2340,6 +2346,7 @@ payload:
     - DOMAIN-SUFFIX,obriccloud.com
     - DOMAIN-SUFFIX,obricclouddw.com
     - DOMAIN-SUFFIX,oc.umeng.com
+    - DOMAIN-SUFFIX,occpay.com
     - DOMAIN-SUFFIX,oceancloudapi.com
     - DOMAIN-SUFFIX,oceanengine.com
     - DOMAIN-SUFFIX,octavedge.com
@@ -2550,6 +2557,7 @@ payload:
     - DOMAIN-SUFFIX,qiyukf.net.cn
     - DOMAIN-SUFFIX,qlivecdn.com
     - DOMAIN-SUFFIX,qlogo.cn
+    - DOMAIN-SUFFIX,qmail.com
     - DOMAIN-SUFFIX,qpic.cn
     - DOMAIN-SUFFIX,qq.cn.com
     - DOMAIN-SUFFIX,qq.com
@@ -2606,6 +2614,7 @@ payload:
     - DOMAIN-SUFFIX,rs.sinajs.cn
     - DOMAIN-SUFFIX,rsproxy.cn
     - DOMAIN-SUFFIX,rtx.com.cn
+    - DOMAIN-SUFFIX,rtxapp.com
     - DOMAIN-SUFFIX,ru-moscow-1.myhuaweicloud.com
     - DOMAIN-SUFFIX,ru-northwest-2.myhuaweicloud.com
     - DOMAIN-SUFFIX,ru-northwest-201.myhuaweicloud.com
@@ -2898,11 +2907,14 @@ payload:
     - DOMAIN-SUFFIX,tencentid.com
     - DOMAIN-SUFFIX,tencentidentity.com
     - DOMAIN-SUFFIX,tencentmaas.com
+    - DOMAIN-SUFFIX,tencentmeeting.cn
+    - DOMAIN-SUFFIX,tencentmeeting.com
     - DOMAIN-SUFFIX,tencentmiying.com
     - DOMAIN-SUFFIX,tencentmusic.com
     - DOMAIN-SUFFIX,tencentproxy.com
     - DOMAIN-SUFFIX,tencentrio.com
     - DOMAIN-SUFFIX,tencentstart.com
+    - DOMAIN-SUFFIX,tencentsuite.com
     - DOMAIN-SUFFIX,tencenttid.com
     - DOMAIN-SUFFIX,tencentwemeet.club
     - DOMAIN-SUFFIX,tencentwepark.com
@@ -3370,6 +3382,7 @@ payload:
     - DOMAIN-SUFFIX,wxgateway.com
     - DOMAIN-SUFFIX,wxlivecdn.com
     - DOMAIN-SUFFIX,wxmpurl.cn
+    - DOMAIN-SUFFIX,wxworklive.com
     - DOMAIN-SUFFIX,x9exk.cn
     - DOMAIN-SUFFIX,xck31.cn
     - DOMAIN-SUFFIX,xd.cn
@@ -3394,6 +3407,7 @@ payload:
     - DOMAIN-SUFFIX,xiaomi.cn
     - DOMAIN-SUFFIX,xiaomi.com
     - DOMAIN-SUFFIX,xiaomi.net
+    - DOMAIN-SUFFIX,xiaomiauto.com
     - DOMAIN-SUFFIX,xiaomicp.com
     - DOMAIN-SUFFIX,xiaomidns.cn
     - DOMAIN-SUFFIX,xiaomidns.com

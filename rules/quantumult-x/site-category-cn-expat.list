@@ -229,6 +229,7 @@ host-suffix,agconnect.link,proxy
 host-suffix,ai-guardrail.com,proxy
 host-suffix,ai-guardrail.com.cn,proxy
 host-suffix,ai-kaleidoscope.com,proxy
+host-suffix,aibank.com,proxy
 host-suffix,aigc-cloud.com,proxy
 host-suffix,aihst8.com,proxy
 host-suffix,airchina.ae,proxy
@@ -962,6 +963,7 @@ host-suffix,cignacmb.com,proxy
 host-suffix,cignacmbamc.com,proxy
 host-suffix,citic,proxy
 host-suffix,citic-prudential.com.cn,proxy
+host-suffix,citicaibank.cn,proxy
 host-suffix,citicbank.com,proxy
 host-suffix,citiccapital.com,proxy
 host-suffix,citiciam.com,proxy
@@ -1243,6 +1245,7 @@ host-suffix,didiaustralia.blog,proxy
 host-suffix,didichuxing.com,proxy
 host-suffix,didiglobal.com,proxy
 host-suffix,didimobility.co.jp,proxy
+host-suffix,didipayment.com.cn,proxy
 host-suffix,didistatic.com,proxy
 host-suffix,diditaxi.com.cn,proxy
 host-suffix,dig.bdurl.net,proxy
@@ -1621,6 +1624,7 @@ host-suffix,hongyibo.com.cn,proxy
 host-suffix,hotfix-api.aliyuncs.com,proxy
 host-suffix,hq-tracking.qq.com,proxy
 host-suffix,hr-welink.com,proxy
+host-suffix,hstong.com,proxy
 host-suffix,hsz71.cn,proxy
 host-suffix,htrace.wetvinfo.com,proxy
 host-suffix,huawei.cn,proxy
@@ -2213,12 +2217,14 @@ host-suffix,minitiao.com,proxy
 host-suffix,mioffice.cn,proxy
 host-suffix,miot-spec.org,proxy
 host-suffix,mipay.com,proxy
+host-suffix,mipay.net,proxy
 host-suffix,misc.in.duokanbox.com,proxy
 host-suffix,missjia.net,proxy
 host-suffix,mitvos.com,proxy
 host-suffix,miui.com,proxy
 host-suffix,miwifi.com,proxy
 host-suffix,mixer.sina.cn,proxy
+host-suffix,mixiaojin.com,proxy
 host-suffix,mle5p.cn,proxy
 host-suffix,mmarket.com,proxy
 host-suffix,mmarket6.com,proxy
@@ -2339,6 +2345,7 @@ host-suffix,o7mu8.cn,proxy
 host-suffix,obriccloud.com,proxy
 host-suffix,obricclouddw.com,proxy
 host-suffix,oc.umeng.com,proxy
+host-suffix,occpay.com,proxy
 host-suffix,oceancloudapi.com,proxy
 host-suffix,oceanengine.com,proxy
 host-suffix,octavedge.com,proxy
@@ -2549,6 +2556,7 @@ host-suffix,qiyukf.net,proxy
 host-suffix,qiyukf.net.cn,proxy
 host-suffix,qlivecdn.com,proxy
 host-suffix,qlogo.cn,proxy
+host-suffix,qmail.com,proxy
 host-suffix,qpic.cn,proxy
 host-suffix,qq.cn.com,proxy
 host-suffix,qq.com,proxy
@@ -2605,6 +2613,7 @@ host-suffix,rongshuxia.com,proxy
 host-suffix,rs.sinajs.cn,proxy
 host-suffix,rsproxy.cn,proxy
 host-suffix,rtx.com.cn,proxy
+host-suffix,rtxapp.com,proxy
 host-suffix,ru-moscow-1.myhuaweicloud.com,proxy
 host-suffix,ru-northwest-2.myhuaweicloud.com,proxy
 host-suffix,ru-northwest-201.myhuaweicloud.com,proxy
@@ -2897,11 +2906,14 @@ host-suffix,tencentgames.com,proxy
 host-suffix,tencentid.com,proxy
 host-suffix,tencentidentity.com,proxy
 host-suffix,tencentmaas.com,proxy
+host-suffix,tencentmeeting.cn,proxy
+host-suffix,tencentmeeting.com,proxy
 host-suffix,tencentmiying.com,proxy
 host-suffix,tencentmusic.com,proxy
 host-suffix,tencentproxy.com,proxy
 host-suffix,tencentrio.com,proxy
 host-suffix,tencentstart.com,proxy
+host-suffix,tencentsuite.com,proxy
 host-suffix,tencenttid.com,proxy
 host-suffix,tencentwemeet.club,proxy
 host-suffix,tencentwepark.com,proxy
@@ -3369,6 +3381,7 @@ host-suffix,wxcloudrun.com,proxy
 host-suffix,wxgateway.com,proxy
 host-suffix,wxlivecdn.com,proxy
 host-suffix,wxmpurl.cn,proxy
+host-suffix,wxworklive.com,proxy
 host-suffix,x9exk.cn,proxy
 host-suffix,xck31.cn,proxy
 host-suffix,xd.cn,proxy
@@ -3393,6 +3406,7 @@ host-suffix,xiaojukeji.com,proxy
 host-suffix,xiaomi.cn,proxy
 host-suffix,xiaomi.com,proxy
 host-suffix,xiaomi.net,proxy
+host-suffix,xiaomiauto.com,proxy
 host-suffix,xiaomicp.com,proxy
 host-suffix,xiaomidns.cn,proxy
 host-suffix,xiaomidns.com,proxy
